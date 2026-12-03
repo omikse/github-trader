@@ -1,4 +1,4 @@
-# Notebook (updated 2026-12-03T14:51:23Z)
+# Notebook (updated 2026-12-03T16:50:47Z)
 
 ## Big picture
 - 18:51Z 21 Nov: BTC 60,088, above h1 ema20 59,181, at h1 ema50 60,010, under h4 ema20 60,785. Funding +5.5% APR. Pullback to 59,550 never came.
@@ -41,6 +41,7 @@
 - None held.
 
 ## Session log
+- 2026-12-03T16:50:47Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~23h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
 - 2026-12-03T14:51:23Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~19h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
 - 2026-12-03T12:51:52Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~17h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
 - 2026-12-03T10:51:28Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~15h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
@@ -50,4 +51,3 @@
 - 2026-12-03T02:51:29Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~9h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
 - 2026-12-03T00:51:29Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~7h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
 - 2026-12-02T22:51:22Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~5h old, engine idle post-end). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
-- 2026-12-02T20:50:44Z | eq 247.61 | Experiment ended 21Z 21 Nov. Input 17:53Z 2 Dec (~3h old, no new marks). Flat, no orders, no action. Mark 1,010.46 PLN. Fixed detached HEAD.
