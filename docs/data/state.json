@@ -1,5 +1,5 @@
 {
- "fx": 4.1325,
+ "fx": 4.1458,
  "start": "2026-10-21T22:31:35Z",
  "start_ms": 1792621895959,
  "start_fx": 3.8889,
@@ -60,7 +60,7 @@
   "2026-12-11": 1,
   "2026-12-12": 2,
   "2026-12-13": 1,
-  "2026-12-14": 1
+  "2026-12-14": 2
  },
  "closed_trades": [
   {
@@ -567,20 +567,25 @@
    "reason": "Lower-high short on retest of the 58,579 squeeze high just under falling h1 ema20 58,599, after the 55,100 capitulation wick; stop above 59,362 4h high; TP 56,350 front-runs the 56,300 4h low (~2.3R)."
   }
  ],
- "last_closed_check_ms": 1797207108108,
+ "last_closed_check_ms": 1797258252761,
  "day": "2026-11-21",
  "day_start_equity": 258.03160861348164,
  "paused_day": null,
  "pending_events": [],
  "last_brain": "2026-10-21T22:31:35Z",
  "control": {
-  "equity": 300.6193789968903,
-  "pos": null,
-  "last_t": 1797202800000,
+  "equity": 300.32723480055205,
+  "pos": {
+   "side": "short",
+   "entry": 47239.368500000004,
+   "qty": 0.011244249932544513,
+   "stop": 47465.57454607537
+  },
+  "last_t": 1797253200000,
   "trades": 22,
   "wins": 12
  },
- "last_btc": 47720.5,
+ "last_btc": 46854.9,
  "seen_order_events": [
   "o2:filled",
   "o1:cancelled",
@@ -673,7 +678,7 @@
   "o133:filled",
   "o135:cancelled"
  ],
- "last_decision_id": "2026-12-13T22:51:00Z",
+ "last_decision_id": "2026-12-14T12:51:00Z",
  "cash_rate_day": "2026-12-14",
  "ended": "2026-11-21T21:00:41Z"
 }
