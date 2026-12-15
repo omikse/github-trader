@@ -1,4 +1,4 @@
-# Notebook (updated 2026-12-15T14:50:52Z)
+# Notebook (updated 2026-12-15T16:50:43Z)
 
 ## Big picture
 - 18:51Z 21 Nov: BTC 60,088, above h1 ema20 59,181, at h1 ema50 60,010, under h4 ema20 60,785. Funding +5.5% APR. Pullback to 59,550 never came.
@@ -41,6 +41,7 @@
 - None held.
 
 ## Session log
+- 2026-12-15T16:50:43Z | eq 247.97 | Experiment ended 21Z 21 Nov. Input 2026-12-15T11:37:52Z (~5.2h old, engine idle post-end). Flat, no orders, no action. Mark 1,029.43 PLN (-3.57% USD). Fixed detached HEAD.
 - 2026-12-15T14:50:52Z | eq 247.97 | Experiment ended 21Z 21 Nov. Input 2026-12-15T11:37:52Z (~3.2h old, engine idle post-end). Flat, no orders, no action. Mark 1,029.43 PLN (-3.57% USD). Fixed detached HEAD.
 - 2026-12-15T12:51:01Z | eq 247.97 | Experiment ended 21Z 21 Nov. Input 2026-12-15T11:37:52Z (~1.2h old; engine ran once). Flat, no orders, no action. Mark 1,029.43 PLN, but -3.57% in USD: the PLN gain is only the exchange rate.
 - 2026-12-15T10:50:47Z | eq 247.94 | Experiment ended 21Z 21 Nov. Input 2026-12-14T14:24:12Z (~20.4h old, engine idle post-end). Flat, no orders, no action. Mark 1,027.92 PLN. Fixed detached HEAD.
