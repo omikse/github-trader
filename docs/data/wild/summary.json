@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T21:14:07Z",
+ "updated": "2026-12-18T21:22:07Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 977.94,
- "return_pct": -1.9,
+ "equity_pln": 964.1,
+ "return_pct": -3.29,
  "max_drawdown_pct": 6.9,
- "control_pln": 977.33,
+ "control_pln": 979.67,
  "control_trades": 1,
- "hodl_pln": 1014.47,
+ "hodl_pln": 1016.53,
  "spx_pln": 1011.41,
  "positions": [],
  "closed_trades": [
@@ -31,30 +31,44 @@
  ],
  "trade_count": 1,
  "win_rate_pct": 0.0,
- "brain_calls_today": 7,
+ "brain_calls_today": 8,
  "last_decision": {
-  "time": "2026-12-18T19:22:07Z",
+  "time": "2026-12-18T21:22:07Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T19:21:30Z",
+  "decided_at": "2026-12-18T21:22:00Z",
   "model": "claude-opus-5-5",
   "equity_usd": 235.89,
   "equity_pln": 977.94,
-  "events": [],
-  "market_view": "Broad relief bounce: BTC 45.84k (4h +1.1%, current 4h high 45,947) pressing into h4 EMA50 46.17k / h1 EMA200 46.16k, the exact lower-high zone my 45,950 short order waits at. ETH 1,502 coiling under its 1,510 high. SOL leads the bounce (+3% 4h, back above h4 EMA50), so the 'weakest alt breakdown' short is dead.",
-  "watch_next": "Did the BTC 45,950 short fill and how did it react at 46.17k; 4h close > 46.2k cancels it. ETH 1,512 breakout fill. Avengers Friday number (Sat) for a bucket mispricing.",
-  "news": "No fresh crypto-specific catalyst found; macro backdrop still hawkish (Fed hiked Dec 9, Polymarket 0.82 on another Jan hike).",
+  "events": [
+   {
+    "type": "order_cancelled",
+    "id": "o2",
+    "symbol": "SOLUSDT",
+    "side": "short",
+    "status": "cancelled",
+    "trigger": 52.8,
+    "time": 1797621727443,
+    "detail": "cancelled by the brain"
+   }
+  ],
+  "market_view": "BTC 45.5k: relief bounce stalling under 45.95k with the resistance cluster (h4 EMA50/h1 EMA200 ~46.14k) overhead; bear regime intact. ETH coiling just under 1,510. Nothing new worth chasing mid-range; the resting orders already cover the three setups.",
+  "watch_next": "BTC reaction at 45.95-46.2k (short fill) or 4h close <43.7k; ETH 1,512 breakout; Avengers Saturday/Sunday estimates vs $360M bar.",
+  "news": "Avengers: Doomsday set a record $75M domestic preview (beats Spider-Man: Brand New Day's $72M, which opened to $360M); Boxoffice Pro forecasts a $370-400M opening. Fed projects more 2027 hikes, BTC heading for an annual loss.",
   "actions": [
    {
-    "type": "cancel_order",
-    "symbol": "SOLUSDT",
-    "reason": "SOL is leading the bounce (57.97, +3% 4h, above h4 EMA50 57.15, my 57.5 cancel line); breakdown trigger 52.8 is 9% away and the relative-weakness thesis no longer holds.",
+    "type": "predict",
+    "market": "678447",
+    "outcome": "Yes",
+    "stake_pct": 0.06,
+    "reason": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar.",
+    "invalidation": "Weekend estimates under $350M (heavy front-loading); sell immediately if so.",
     "result": "done",
-    "detail": "cancelled 1 order(s)"
+    "detail": "bought 28.3 Yes shares at 0.500 for 14.15 USD on 'Will Avengers: Doomsday have the best domestic opening weekend in 2026?' ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 235.887895,
+ "cash_usd": 220.319412,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -121,8 +135,23 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 0,
- "predictions": [],
+ "other_value_usd": 12.228451,
+ "predictions": [
+  {
+   "market": "678447",
+   "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+   "outcome": "Yes",
+   "entry": 0.5,
+   "mark": 0.432,
+   "end": "2027-02-01T04:59:00Z",
+   "opened": 1797628927428,
+   "shares": 28.3066,
+   "cost": 15.5686,
+   "value": 12.2285,
+   "pnl": -3.3402,
+   "reason": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar."
+  }
+ ],
  "pred_closed": [
   {
    "id": "p5",
