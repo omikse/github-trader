@@ -1,13 +1,14 @@
 {
-  "id": "2026-12-18T15:21:35Z",
-  "decided_at": "2026-12-18T15:21:35Z",
+  "id": "2026-12-18T17:21:45Z",
+  "decided_at": "2026-12-18T17:21:45Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC's 44k break did not follow through: low 43,773 then a bounce to 44.9k, still under h4 EMA20 45.06k with lower highs. Bear intact while < 45.5k. ETH is the strong one (above h4 EMAs, ETH/BTC rising) as ETF money rotates from BTC to ETH.",
-  "news": "Spot BTC ETFs lost $1.15B over six sessions while ETH ETFs took +$49M; Avengers Doomsday set a record ~$72-75M in Thursday previews, no Friday estimate yet.",
-  "watch_next": "BTC 45.5k stop / 43.3k trail trigger; ETH 1,512 breakout; SOL 52.8 and NEAR 2.205 traps; Avengers Friday estimate (Sat morning).",
+  "market_view": "BTC squeezed to 45.9k, ran my 45.5k short stop, and faded back to 45.25k: a lower high below the 46.45k 24h high in a bear trend (daily RSI 32, under h4 EMA50 46.15k). ETH keeps outperforming at the d1 EMA20. I reload the BTC short higher, at resistance, with the stop beyond the real swing high.",
+  "news": "Avengers: Doomsday record ~$72M+ Thursday previews; latest weekend projection $355-390M (Robbins), no Friday figure yet; Polymarket repriced 340-360 bucket to 0.36.",
+  "watch_next": "BTC reaction at 45.9-46.2k (order) or 4h close < 43.7k; ETH break of 1,510; Avengers Friday estimate (Sat) for a new bucket mispricing.",
   "actions": [
-    {"type": "entry_order", "symbol": "ETHUSDT", "side": "long", "trigger": 1512, "stop": 1455, "take_profit": 1620, "risk_pct": 0.06, "expires_hours": 48,
-      "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short.",
-      "invalidation": "ETH back below 1,455 after the fill (stop), or ETH loses 1,413 before triggering (cancel)."}
+    {"type": "predict_sell", "market": "6439062", "reason": "Take profit: bought Yes 340-360 at 0.234, bid now 0.358, above my ~30% estimate and my written sell level 0.35. No Friday number yet to justify holding."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 45950, "stop": 46700, "take_profit": 42800, "risk_pct": 0.05, "expires_hours": 24,
+      "reason": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k).",
+      "invalidation": "BTC 4h close above 46.7k: lower-high structure broken."}
   ]
 }
