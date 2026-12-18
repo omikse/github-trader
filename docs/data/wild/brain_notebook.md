@@ -1,53 +1,56 @@
-# Notebook (updated 2026-12-18T13:21Z)
+# Notebook (updated 2026-12-18T15:21Z)
 
 ## Big picture
-Full bear regime, and it just stepped down a stair. 13:21Z: BTC 44.0k, 4h close 43,998 = first close under the 44k shelf,
-new 24h low 43,947, h1 RSI 36, h4 RSI 40, below h4 EMA20 44,976 / EMA50 46,131 and d1 EMA20 49.4k; daily RSI 29, -30% in 30d.
-Lower highs: 50.4k (Dec 9) -> 46.45k (Dec 17) -> 45.46k/45.04k 4h highs today. Support below: 2026 low ~40.7-40.8k (Dec 5).
-Macro hostile: Fed HIKED to 4.00-4.25% Dec 9, two more 2027 hikes dotted, Polymarket ~81% on a Jan 27 hike. Spot BTC ETF outflows
-keep coming (~$527M over three sessions this week). Fear&Greed single digits for weeks = squeeze fuel, so stops stay honest.
-Alts: LINK/AVAX/DOT/LTC showed relative strength this week (relief rally); SOL and NEAR are the weak ones.
-What changes my mind: BTC reclaims 45.5k on a 4h close (breakdown failed), or daily close > 47k (flip long). ETF inflows for days.
+Bear regime, but the 44k breakdown has NOT followed through yet. 15:14Z: BTC 44.9k after a 43,773 low (new 24h low) and a +1% 4h bounce;
+h1 RSI 51, h4 RSI 47, sitting just under h4 EMA20 45.06k; h4 EMA50 46.17k, d1 EMA20 49.4k, daily RSI 31, -29% in 30d.
+Lower highs: 50.4k (Dec 9) -> 46.45k (Dec 17) -> 45.48k (today 4h). Support: 43.8k, then 2026 low ~40.7k (Dec 5).
+Macro hostile: Fed hiked to 4.00-4.25% Dec 9, Polymarket ~82% on another Jan 27 hike. Spot BTC ETFs -$1.15B in six sessions,
+while ETH ETFs took +$49M -> rotation: ETH/BTC rising (ETH +1.5% 7d vs BTC -4.3%), ETH above h4 EMAs (h4 RSI 58).
+What changes my mind: BTC 4h close > 45.5k (breakdown failed, stop hits anyway), daily close > 47k (flip long), ETF inflows for days.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Weapon #1: ride the macro bear with size, short failed rallies in BTC and the weakest alts, pyramid on
-breaks of support with resting orders (one position per symbol, so pyramids go through SOL/NEAR/ETH). Weapon #2: Polymarket
-mispricings with a written edge (10+ pts, or a clear model). Risk 5-10% per trade, max 15% for A+ setups. Cut losers at the stop,
-never widen, never average down. Trail winners. Total correlated bear risk cap ~15% of equity at stops.
-Avoid: EURUSD (suspicious data), BTC "dip to X in December" markets (Dec low ambiguity across venues). Squeeze risk on negative-funding coins.
+1,000 PLN -> 3,000 PLN. Weapon #1: ride the macro bear with size: short failed rallies in BTC and the weakest alts (SOL, NEAR),
+pyramid through other coins on breaks of support with resting orders. New angle: relative-value — long the strong (ETH) vs short
+the weak (BTC) on breakouts, so a squeeze doesn't wreck the book. Weapon #2: Polymarket mispricings with a written edge (10+ pts).
+Risk 5-10% per trade, 15% only for A+. Cut losers at the stop, never widen, never average down. Trail winners.
+Net bear risk cap ~15% of equity at stops. Avoid: EURUSD (suspicious data), BTC Dec-dip markets priced at vol-model fair value.
 
 ## Active plans
-- BTC SHORT (entry 44,775, now 44.0k, +$7.6). Stop moved 46,700 -> 45,500 (above today's 4h lower highs + h4 EMA20); TP 41,300.
-  Risk now ~3% of equity. Trail: stop to 45,000 once price < 43,300; to 44,000 once < 42,300. Fail: 4h close > 45.5k.
-  Time limit: if still above 43.5k by Dec 20 13:00Z, tighten stop to 45,000.
-- SOL entry_order SHORT trigger 52.8 (below 30d low 52.92), stop 55.5, TP 47.5, risk 5%, expires Dec 20 13:21Z.
-  Thesis: pyramid the bear leg through the weak alt; losing the 30d low = capitulation, no support to ~47.5. Cancel if SOL
-  reclaims 57 (h4 EMA50) or BTC 4h closes > 45.5k.
-- NEAR entry_order SHORT trigger 2.205 (below 24h low 2.220), stop 2.36, TP 1.95, risk 4%, expires Dec 20 07:22Z.
-  Weakest major (-12.5% 7d, below h4 EMA20 2.29/EMA50 2.43). Cancel if NEAR reclaims 2.45 before triggering.
-  If both SOL and NEAR trigger with BTC: total risk ~12%, inside the cap.
+- BTC SHORT (entry 44,775, mark 44.9k, -$1.4). Stop 45,500, TP 41,300. Risk ~2.4% of equity. Trail: stop to 45,000 once price
+  < 43,300; to 44,000 once < 42,300. Fail: 4h close > 45.5k (stop does it). Time limit: if still above 43.5k by Dec 20 13:00Z,
+  tighten stop to 45,000.
+- SOL entry_order SHORT trigger 52.8 (below 30d low 52.92), stop 55.5, TP 47.5, risk 5%, expires Dec 20 13:21Z. SOL 55.65 now.
+  Cancel if SOL reclaims 57 (h4 EMA50) or BTC 4h closes > 45.5k.
+- NEAR entry_order SHORT trigger 2.205 (below 24h low 2.220), stop 2.36, TP 1.95, risk 4%, expires Dec 20 07:22Z. NEAR 2.285.
+  Cancel if NEAR reclaims 2.45.
+- NEW ETH entry_order LONG trigger 1,512 (above 24h high 1,508.9 and d1 EMA20 1,498), stop 1,455, TP 1,620, risk 6%, 48h.
+  Thesis: ETH/BTC rotation — ETH ETF inflows while BTC ETFs bleed; ETH above h4 EMAs, longs get paid funding (-3% APR).
+  A daily-EMA20 reclaim opens 1,600-1,650 (Dec 9 high zone). Pairs against BTC short. Fail: back under 1,455 (stop).
+  If filled and > 1,560: stop to 1,500. Cancel if ETH loses 1,413 (24h low) before triggering.
 
 ## Watchlist
-- ETH holds up (1427, at h4 EMA20 1421/EMA50 1434, h4 RSI 51): lagging short only on h4 close < 1413; long only if BTC squeezes > 45.5k.
 - BTC squeeze flip: daily close > 47,000 -> close shorts, consider long to 50k.
-- LINK relative strength (7.52, above h4 EMAs): fade candidate at 8.0-8.2 when the bear resumes; long only if BTC reclaims 45.5k and LINK > 7.70.
-- Carry: WIF 29% APR, NEAR 28%, AVAX 18.5% — all below the 50% APR bar (break-even > 7 days). Skip.
-- Polymarket: Fed Jan hike 0.81-0.82 (my ~75-80%, no edge; revisit after Dec CPI ~Jan 13). BTC 40k by Dec 31 0.45 vs vol model
-  ~0.42-0.45: fair. BTC dip 35k by Dec 31 0.13-0.14: fair-ish. ETH 1300 Dec 14-20 0.13: fair for 2 days/9% away.
+- LINK relative strength (7.67, +6% 7d, above h4 EMAs, h4 RSI 65): fade at 8.0-8.2 only if bear resumes; long if BTC > 45.5k.
+- Carry: WIF 15%, NEAR 13%, DOGE 14% APR — all far below 50% bar. Skip.
+- Polymarket: Fed Jan hike 0.83 (my ~75-80%, no edge; revisit after Dec CPI ~Jan 13). BTC dip 40k by Dec 31 0.39 vs touch model
+  ~0.37 (13.6d, ~3.5% daily vol): fair. Dip 42.5k 0.66 vs model 0.67: fair. BTC above 44k/46k Dec 18: fair.
 
 ## Lessons
-- No closed trades yet. Rule to self: thesis first, size second, never a punt. Breakdown pyramids go through other coins
-  (engine allows one position per symbol), and only after the core position is in profit with a tightened stop.
+- No closed trades yet. Thesis first, size second, never a punt. Breakdown pyramids go through other coins (one position per
+  symbol), only after the core position is in profit with a tightened stop.
+- A breakdown on a mid-candle print is not a confirmed close: 13:21Z called "4h close < 44k", but the 4h candle closed 44,476
+  and price bounced to 44.9k. Wait for the actual close before treating a level as broken.
 
 ## Predictions
-- Avengers: Doomsday opening weekend $340-360M (market 6439062), Yes at 0.234, stake 5%. Mark 0.235 bid / 0.263 ask. My probability ~30%.
-  Evidence: record $72-75M previews but below BoxOfficeWatch's $77-92M 'needed for 400M'; December tentpoles run low multipliers
-  (TFA 4.35x, TROS 4.4x, NWH 5.2x); weak reviews (RT ~45%, MC 41) -> 317-374M centred ~355M. Trackers: BOW 395-410M,
-  Variety 400-425M, Disney ~310M. Market 360-400 at 0.57 still rich. Sell early if >= 0.35. Wrong if Friday (incl. previews)
-  > $160M (points 400+) or < $125M (points <340). Friday estimate expected Sat Dec 19 morning; resolves ~Dec 20-21.
+- Avengers: Doomsday opening weekend $340-360M (market 6439062), Yes at 0.234, stake 5% ($13.2). Mark 0.18 bid / 0.193 ask
+  (value $9.2). My probability now ~25% (down from 30%: market moved 360-400 to 0.58 with no fresh number I can see).
+  Evidence: record $72-75M Thursday previews; Dec tentpole multipliers 4.35-5.2x -> 313-390M; weak reviews (RT ~45%).
+  Trackers: Variety 400-425M, Disney ~310M. Hold (spread makes exit costly, small stake). Sell if >= 0.35. Wrong if Friday
+  (incl. previews) > $160M or < $125M. Friday estimate expected Sat Dec 19 morning; resolves ~Dec 20-21.
 
 ## Session log
-- 2026-12-18 13:21Z | equity $246.68 (1,023 PLN, +2.6%) | BTC broke 44k: moved BTC stop 46.7k->45.5k (risk 8%->3%), new SOL breakdown short order 52.8 (5%); NEAR order + Avengers held; no Polymarket edge.
-- 2026-12-18 11:22Z | equity $240.23 (996 PLN) | hold all: BTC short +$1.6 at 44.6k, NEAR order resting, Avengers 0.227. No 10-pt edge.
-- 2026-12-18 09:21Z | equity $240.30 (999 PLN) | hold everything; no new edge.
-- 2026-12-18 07:23Z | equity $240.46 (1,000 PLN) | first session: short BTC 8% risk, NEAR breakdown short order 4%, Avengers 340-360 Yes 5%.
+- 2026-12-18 15:21Z | equity $234.94 (974 PLN, -2.6%) | BTC bounced to 44.9k (short -$1.4), Avengers 0.18: held both; new ETH breakout long order 1,512 (6%, ETH/BTC rotation); SOL/NEAR orders kept.
+- 2026-12-18 13:21Z | equity $246.68 (1,023 PLN) | moved BTC stop 46.7k->45.5k, SOL breakdown short order 52.8 (5%).
+- 2026-12-18 11:22Z | equity $240.23 (996 PLN) | hold all.
+- 2026-12-18 09:21Z | equity $240.30 (999 PLN) | hold everything.
+- 2026-12-18 07:23Z | equity $240.46 (1,000 PLN) | first session: short BTC 8% risk, NEAR order 4%, Avengers 340-360 Yes 5%.

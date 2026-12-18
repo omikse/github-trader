@@ -1,29 +1,13 @@
 {
- "id": "2026-12-18T13:21:04Z",
- "decided_at": "2026-12-18T13:21:04Z",
- "model": "claude-opus-5-5",
- "market_view": "BTC broke the 44k shelf (4h close 43,998, new 24h low 43,947), h1 RSI 36, below every EMA: the bear leg toward 41k is live. Short is +$7.6; tighten the stop under the new lower high and set a SOL trap below its 30d low.",
- "news": "ETF outflows keep piling up ($527M over three sessions); Fed hawkish, Fear&Greed in single digits. No Avengers Friday estimate yet.",
- "watch_next": "BTC 43.5k (trail stop to 45,000 trigger), SOL 52.8 trap, NEAR 2.205 trap, Avengers Friday number (Sat morning).",
- "actions": [
-  {
-   "type": "move_stop",
-   "symbol": "BTCUSDT",
-   "stop": 45500,
-   "take_profit": 41300,
-   "reason": "Breakdown under 44k confirmed; last two 4h highs 45,457/45,038 and h4 EMA20 44,976 are the lid. A reclaim of 45.5k kills the breakdown, so cut risk from ~8% to ~3% and keep the 41.3k target."
-  },
-  {
-   "type": "entry_order",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "trigger": 52.8,
-   "stop": 55.5,
-   "take_profit": 47.5,
-   "risk_pct": 0.05,
-   "expires_hours": 48,
-   "reason": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser.",
-   "invalidation": "SOL reclaims 57 (h4 EMA50) or BTC daily close > 45.5k; cancel the order if so."
-  }
- ]
+  "id": "2026-12-18T15:21:35Z",
+  "decided_at": "2026-12-18T15:21:35Z",
+  "model": "claude-opus-5-5",
+  "market_view": "BTC's 44k break did not follow through: low 43,773 then a bounce to 44.9k, still under h4 EMA20 45.06k with lower highs. Bear intact while < 45.5k. ETH is the strong one (above h4 EMAs, ETH/BTC rising) as ETF money rotates from BTC to ETH.",
+  "news": "Spot BTC ETFs lost $1.15B over six sessions while ETH ETFs took +$49M; Avengers Doomsday set a record ~$72-75M in Thursday previews, no Friday estimate yet.",
+  "watch_next": "BTC 45.5k stop / 43.3k trail trigger; ETH 1,512 breakout; SOL 52.8 and NEAR 2.205 traps; Avengers Friday estimate (Sat morning).",
+  "actions": [
+    {"type": "entry_order", "symbol": "ETHUSDT", "side": "long", "trigger": 1512, "stop": 1455, "take_profit": 1620, "risk_pct": 0.06, "expires_hours": 48,
+      "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short.",
+      "invalidation": "ETH back below 1,455 after the fill (stop), or ETH loses 1,413 before triggering (cancel)."}
+  ]
 }
