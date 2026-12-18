@@ -1,63 +1,55 @@
-# Notebook (updated 2026-12-18T21:22Z)
+# Notebook (updated 2026-12-18T23:21Z)
 
 ## Big picture
-Bear regime, BTC chopping 43.8k-46.2k. 21:14Z: BTC 45.49k, relief bounce stalling under 45,947 (24h high) with the 4h candle red;
-resistance cluster h4 EMA50 46.14k / h1 EMA200 46.13k overhead. d1 EMA20 49.5k, daily RSI 33, -28% 30d. Lower highs:
-50.4k (Dec 9) -> 46.45k (Dec 17) -> 45.95k now? Support 43.8k, then 2026 low 40.7k (Dec 5). Macro hostile: Fed hiked to
-4.00-4.25% Dec 9 and projects more 2027 hikes; Polymarket 0.82 on a Jan hike. ETH 1,493 holding just under 1,510 high / d1 EMA20 1,501.
-Alts mostly flat-to-soft last 4h; LTC/DOT/LINK/AVAX +5-8% 7d; NEAR weakest 7d (-9.4%).
+Bear regime, BTC chopping 43.8k-46.2k. 23:14Z: BTC 45,696; it wicked 46,178 (24h high) and was rejected under h4 EMA50 46.15k /
+h1 EMA200 46.12k. Daily RSI 33, -27% 30d, d1 EMA20 49.5k. Lower highs 50.4k (Dec 9) -> 46.45k (Dec 17) -> 46.18k (Dec 18).
+Support 43.8k, then 2026 low 40.7k (Dec 5). Macro hostile: Fed hiked to 4.00-4.25% Dec 9, more 2027 hikes projected; Polymarket 0.82 Jan hike.
+ETH is the leader: 1,517 (+5.7% 24h, +4.7% 7d), above d1 EMA20 1,503, 24h high 1,537. Alts green 24h; LINK/LTC/DOT/AVAX strongest 7d; NEAR weakest (-8.8% 7d).
 What changes my mind: BTC 4h close > 46.7k (lower-high structure broken), daily close > 47k (flip long), ETF inflows for days.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Weapon #1: ride the macro bear with size: short FAILED RALLIES at real resistance (stop beyond the swing
-high, not inside the noise) and breakdowns in the weakest alts. Relative value: long the strong (ETH) vs short the weak (BTC).
-Weapon #2: Polymarket mispricings with a written edge (10+ pts); take profit at my estimate.
-Risk 5-10% per trade, 15% only for A+. Never widen, never average down. Trail winners. Net bear risk cap ~15% at stops.
-Avoid: EURUSD (suspicious data, funding 173% APR), BTC dip markets priced at vol-model fair value.
+1,000 PLN -> 3,000 PLN. Weapon #1: relative value + bear trend: long the leaders (ETH, maybe LINK) vs short BTC failed rallies and the
+weakest alts (NEAR). Shorts get stops beyond the real swing high. Weapon #2: Polymarket mispricings with 10+ pts edge; take profit at estimate.
+Risk 5-10% per trade, 15% only for A+. Never widen, never average down. Trail winners. Total risk at stops ~20% max while legs are hedged.
+Avoid: EURUSD (funding 169% APR, odd data), BTC level markets priced at vol-model fair value.
 
 ## Active plans
-- BTC entry_order SHORT trigger 45,950 (into h4 EMA50 46.14k resistance cluster), stop 46,700, TP 42,800, risk 5%, expires
-  Dec 19 17:22Z. Thesis: lower-high rejection in a bear (daily RSI 33, hawkish Fed). R ~4:1. If filled and < 44,500: stop to
-  45,600; < 43,500: stop to 44,600. Cancel if BTC 4h CLOSES > 46.2k before it fills, or breaks < 43.7k first (then breakdown short).
-  If filled and BTC 4h closes > 46.4k: thesis wrong, close (don't wait for the stop).
-- NEAR entry_order SHORT trigger 2.205 (below 24h low 2.220), stop 2.36, TP 1.95, risk 4%, expires Dec 20 07:22Z. NEAR 2.324.
-  Cancel if NEAR reclaims 2.45 (h4 EMA50 2.42).
-- ETH entry_order LONG trigger 1,512 (above 24h high 1,510 / d1 EMA20 1,501), stop 1,455, TP 1,620, risk 6%, exp Dec 20 15:22Z.
-  Thesis: ETH/BTC rotation, ETH above h4 EMAs (~1,440), d1 EMA20 reclaim opens 1,600-1,650. If filled and > 1,560: stop to
-  1,500. Cancel if ETH loses 1,413 before triggering. Pairs with the BTC short order.
-- Polymarket 678447 "Avengers: Doomsday best domestic opening 2026" YES, 6% stake (see Predictions).
+- ETH LONG 0.238 @ 1,512.45 (filled 21:54Z), stop 1,455, TP 1,620, risk ~5.7%. Thesis: ETH/BTC rotation (ETH ETF inflows vs BTC outflows),
+  d1 EMA20 reclaimed. Trail: > 1,560 -> stop 1,500; > 1,600 -> stop 1,550. Close if daily close back < 1,480 (reclaim failed). Time: by Dec 21 should be > 1,550 or tighten.
+- BTC SHORT 0.01485 @ 45,936 (filled 21:54Z), stop 46,700, TP 42,800, risk ~4.7%. Thesis: lower-high rejection at h4 EMA50 in bear. Trail: < 44,500 -> stop 45,600;
+  < 43,500 -> stop 44,600. Close manually if BTC 4h CLOSES > 46,400. Pair: ETH long vs BTC short = long ETH/BTC; both legs can win.
+- NEAR entry_order SHORT trigger 2.205 (below 24h low 2.222), stop 2.36, TP 1.95, risk 4%, exp Dec 20 07:22Z. NEAR 2.340. Cancel if NEAR reclaims 2.45.
+- NEW LINK entry_order LONG trigger 7.90 (above 24h high 7.856), stop 7.55, TP 8.70, risk 4%, exp Dec 19 23:21Z. Thesis: strongest large alt (+7.7% 7d,
+  above h4 EMA20/50 7.43/7.35, h4 RSI 67) and longs are PAID funding (-10.5% APR); breakout above 7.86 runs to 8.5-8.7. Cancel if LINK loses 7.40 first.
+  If filled and > 8.20: stop to 7.85.
+- Polymarket 678447 Avengers best 2026 opening YES (see Predictions).
 
 ## Watchlist
-- BTC breakdown: 4h CLOSE < 43,700 -> short (if rip-short not filled), stop above 44,900, target 41k.
-- BTC squeeze flip: daily close > 47,000 -> cancel shorts, consider long to 50k.
-- LINK strength (7.76, +7.3% 7d, h4 RSI 66, funding -2% so longs barely pay): long on 4h close > 7.85 if BTC stabilises.
-- SOL: if it fails back below 56 (h4 EMA20) after this bounce, re-arm a breakdown short under 54.6.
-- Carry: nothing positive above 50% APR except EURUSD (avoid). Skip.
-- Polymarket: Fed Jan hike 0.82 (my 75-80%, no edge; revisit after Dec CPI ~Jan 13). BTC dip 40k Dec 0.29 / 42.5k 0.535: fair.
-  BTC reach 48k Dec 14-20 at 0.18: touch model ~0.2-0.35 depending on vol, but it fights my bear thesis; skip.
-  Avengers buckets: re-check after Sat/Sun estimates; <400 at 0.93 is fair given 370-400 tracking.
+- BTC breakdown: 4h CLOSE < 43,700 -> add bear exposure via an alt short (BTC already held), target 41k.
+- BTC squeeze flip: daily close > 47,000 -> close BTC short, consider long to 50k.
+- SOL: if it loses 56 (h4 EMA20) re-arm breakdown short under 54.6. Funding +52% APR (longs crowded) supports a short.
+- PEPE funding +54% APR, +7.7% 7d: fade candidate if it rolls over (h1 close below h4 EMA20).
+- Carry: nothing clean > 50% APR except EURUSD (avoid). SOL/PEPE ~52-54% APR = break-even ~4 days, but funding unstable. Skip.
+- Polymarket: BTC > 46k on Dec 19 at 0.37 (my ~0.40-0.43, no 10-pt edge). Fed Jan hike 0.82 fair. Revisit Fed after Dec CPI (~Jan 13).
 
 ## Lessons
-- BTC short #1 (-$7.87): thesis fine, stop placement bad. 45.5k sat inside the noise (ATR h1 1.2% = ~560) right above h4 EMA20; a
-  45.9k wick ran it. Bear-rally shorts need the stop beyond the real swing/resistance (h4 EMA50, 24h high), OR enter higher.
+- BTC short #1 (-$7.87): stop inside the noise (ATR h1 ~560) got wicked. Stops go beyond the real swing/resistance. #2 used 46.7k and survived a 46,178 wick: rule works.
 - A breakdown on a mid-candle print is not a confirmed close. Wait for the actual 4h close.
-- Resting breakdown orders in "weak" alts go stale fast when the whole market bounces; re-check relative strength every session.
-- Pyramids go through other coins (one position per symbol), only after the core position is in profit with a tightened stop.
-- Polymarket: take the profit at my estimate. Avengers 340-360 bought 0.234, sold 0.357 (+$3.28; my est ~30%).
+- Resting breakdown orders in "weak" alts go stale when the market bounces; re-check relative strength every session.
+- Pyramids go through other coins (one position per symbol), only after the core is in profit with a tightened stop.
+- Polymarket: take the profit at my estimate. Avengers 340-360 bought 0.234, sold 0.357 (+$3.28).
 
 ## Predictions
-- 678447 Avengers: Doomsday best 2026 domestic opening, YES bought ~0.45 (6%). My P ~58-60%. Bar = Spider-Man: Brand New Day $360M
-  opening ($72M previews). Doomsday did a record $75M previews (Boxoffice Pro), BoxofficePro forecast $370-400M. Same 5.0x multiple
-  as BND = $375M. Risk: fan-rush front-loading (multiple < 4.8x). Sell when Sunday estimate is in: if est > $370M price should
-  jump to 0.8+, sell/hold to resolution; if est < $350M sell immediately. Resolves on actuals (Mon Dec 21-22).
-- Calibration: my pre-preview model centred ~355M; previews beat BND so moved up.
+- 678447 Avengers: Doomsday best 2026 domestic opening, YES 28.3 sh @ 0.50 ($15.6). Mark bid 0.599 / ask 0.683. My P ~65%.
+  Bar = Spider-Man: Brand New Day $360M. Facts: record $75M previews; Deadline Friday-evening estimate weekend $360-380M; Friday incl. previews
+  ~$180-190M (LaughingPlace, Dec 18 22:05Z). Front-loaded (~2.0x Fri->weekend) but centre ~$370M > bar. Sell if Saturday/Sunday estimate < $358M;
+  hold to resolution if Sunday est > $370M (price should go 0.85+). Resolves on actuals Mon Dec 21-22.
 
 ## Session log
-- 2026-12-18 21:22Z | equity $235.89 (978 PLN, -2.2%) | flat; kept 3 orders; Avengers best-2026-opening YES 6% at ~0.45 ($75M record previews vs BND $72M).
-- 2026-12-18 19:21Z | equity $235.89 (978 PLN, -2.2%) | flat; cancelled SOL breakdown order (SOL leading bounce); kept BTC 45,950 short, ETH 1,512 long, NEAR 2.205 short orders.
-- 2026-12-18 17:21Z | equity $237.77 (986 PLN) | BTC short stopped at 45.5k (-$7.9) on 45.9k wick; sold Avengers 340-360 at 0.357 (+$3.3); new BTC sell-the-rip order 45,950 (5%).
-- 2026-12-18 15:21Z | equity $234.94 (974 PLN) | held BTC short + Avengers; new ETH breakout long order 1,512 (6%).
-- 2026-12-18 13:21Z | equity $246.68 (1,023 PLN) | moved BTC stop 46.7k->45.5k, SOL breakdown short order 52.8 (5%).
-- 2026-12-18 11:22Z | equity $240.23 (996 PLN) | hold all.
-- 2026-12-18 09:21Z | equity $240.30 (999 PLN) | hold everything.
-- 2026-12-18 07:23Z | equity $240.46 (1,000 PLN) | first session: short BTC 8% risk, NEAR order 4%, Avengers 340-360 Yes 5%.
+- 2026-12-18 23:21Z | equity $241.33 (1,001 PLN, +0.4%) | ETH long + BTC short filled at 21:54Z, both green; held; new LINK breakout long order 7.90 (4%); kept NEAR order; held Avengers (Deadline $360-380M).
+- 2026-12-18 21:22Z | equity $235.89 (978 PLN) | flat; kept 3 orders; Avengers best-2026-opening YES 6% at ~0.45.
+- 2026-12-18 19:21Z | equity $235.89 | cancelled SOL breakdown order; kept BTC/ETH/NEAR orders.
+- 2026-12-18 17:21Z | equity $237.77 | BTC short stopped 45.5k (-$7.9) on wick; sold Avengers 340-360 at 0.357 (+$3.3); BTC 45,950 short order.
+- 2026-12-18 15:21Z | equity $234.94 | held BTC short + Avengers; ETH breakout long order 1,512.
+- 2026-12-18 13:21Z | equity $246.68 | BTC stop 46.7k->45.5k, SOL breakdown order 52.8.
+- 2026-12-18 07:23-11:22Z | equity ~$240 | first session: short BTC 8%, NEAR order, Avengers 340-360 Yes; then holds.
