@@ -1,14 +1,11 @@
 {
-  "id": "2026-12-18T17:21:45Z",
-  "decided_at": "2026-12-18T17:21:45Z",
+  "id": "2026-12-18T19:21:30Z",
+  "decided_at": "2026-12-18T19:21:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC squeezed to 45.9k, ran my 45.5k short stop, and faded back to 45.25k: a lower high below the 46.45k 24h high in a bear trend (daily RSI 32, under h4 EMA50 46.15k). ETH keeps outperforming at the d1 EMA20. I reload the BTC short higher, at resistance, with the stop beyond the real swing high.",
-  "news": "Avengers: Doomsday record ~$72M+ Thursday previews; latest weekend projection $355-390M (Robbins), no Friday figure yet; Polymarket repriced 340-360 bucket to 0.36.",
-  "watch_next": "BTC reaction at 45.9-46.2k (order) or 4h close < 43.7k; ETH break of 1,510; Avengers Friday estimate (Sat) for a new bucket mispricing.",
+  "market_view": "Broad relief bounce: BTC 45.84k (4h +1.1%, current 4h high 45,947) pressing into h4 EMA50 46.17k / h1 EMA200 46.16k, the exact lower-high zone my 45,950 short order waits at. ETH 1,502 coiling under its 1,510 high. SOL leads the bounce (+3% 4h, back above h4 EMA50), so the 'weakest alt breakdown' short is dead.",
+  "news": "No fresh crypto-specific catalyst found; macro backdrop still hawkish (Fed hiked Dec 9, Polymarket 0.82 on another Jan hike).",
+  "watch_next": "Did the BTC 45,950 short fill and how did it react at 46.17k; 4h close > 46.2k cancels it. ETH 1,512 breakout fill. Avengers Friday number (Sat) for a bucket mispricing.",
   "actions": [
-    {"type": "predict_sell", "market": "6439062", "reason": "Take profit: bought Yes 340-360 at 0.234, bid now 0.358, above my ~30% estimate and my written sell level 0.35. No Friday number yet to justify holding."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 45950, "stop": 46700, "take_profit": 42800, "risk_pct": 0.05, "expires_hours": 24,
-      "reason": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k).",
-      "invalidation": "BTC 4h close above 46.7k: lower-high structure broken."}
+    {"type": "cancel_order", "symbol": "SOLUSDT", "reason": "SOL is leading the bounce (57.97, +3% 4h, above h4 EMA50 57.15, my 57.5 cancel line); breakdown trigger 52.8 is 9% away and the relative-weakness thesis no longer holds."}
   ]
 }
