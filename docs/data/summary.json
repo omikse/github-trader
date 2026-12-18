@@ -1,18 +1,34 @@
 {
- "updated": "2026-12-18T14:43:55Z",
+ "updated": "2026-12-18T14:51:55Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1028.38,
- "return_pct": -3.53,
+ "equity_pln": 1027.96,
+ "return_pct": -3.57,
  "max_drawdown_pct": 13.94,
- "control_pln": 1348.89,
+ "control_pln": 1328.0,
  "control_trades": 24,
- "hodl_pln": 560.43,
+ "hodl_pln": 567.09,
  "spx_pln": 989.91,
- "positions": [],
+ "positions": [
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "size": 0.0033095,
+   "entry": 44986.5,
+   "mark": 44992.3,
+   "upnl": -0.01919510000000963,
+   "stop": 45700.0,
+   "tp": 43150.0,
+   "liq": null,
+   "leverage": null,
+   "opened": 1797605040000,
+   "reason": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6.",
+   "upnl_pln": -0.08
+  }
+ ],
  "closed_trades": [
   {
    "id": "t134",
@@ -596,7 +612,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 248.053573,
+ "cash_usd": 247.971826,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -627,19 +643,7 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [
-  {
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "trigger": 45000,
-   "direction": "above",
-   "stop": 45700.0,
-   "tp": 43150.0,
-   "qty": 0.0033095,
-   "expires": 1797684715592,
-   "note": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6."
-  }
- ],
+ "orders": [],
  "balance_warning": false,
  "other_value_usd": 0,
  "predictions": [],
