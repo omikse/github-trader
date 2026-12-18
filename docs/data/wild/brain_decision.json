@@ -1,9 +1,29 @@
 {
- "id": "2026-12-18T11:22:30Z",
- "decided_at": "2026-12-18T11:22:30Z",
+ "id": "2026-12-18T13:21:04Z",
+ "decided_at": "2026-12-18T13:21:04Z",
  "model": "claude-opus-5-5",
- "market_view": "BTC 44.6k grinding under h1/h4 EMAs after a fresh 24h low at 44,160 that was bought; bear trend intact, but Fear&Greed at 5 and slowing ETF outflows mean squeeze risk, so the stop stays above the Dec 17 lower high. NEAR still drifting toward its 2.22 breakdown level; ETH is the relative-strength coin.",
- "news": "Spot BTC ETFs -$89M on Dec 17 (smaller than -$250-293M on Dec 14-15), >$1B out this week; Fear&Greed 5; Avengers trackers still 395-425M vs record $72-75M previews and 45% RT.",
- "watch_next": "BTC 4h close < 44,000 (trail/pyramid plan) or > 46,450 (thesis broken); NEAR trigger 2.205; Avengers Friday estimate (sell 340-360 Yes if >= 0.35, cut if Friday > $160M).",
- "actions": []
+ "market_view": "BTC broke the 44k shelf (4h close 43,998, new 24h low 43,947), h1 RSI 36, below every EMA: the bear leg toward 41k is live. Short is +$7.6; tighten the stop under the new lower high and set a SOL trap below its 30d low.",
+ "news": "ETF outflows keep piling up ($527M over three sessions); Fed hawkish, Fear&Greed in single digits. No Avengers Friday estimate yet.",
+ "watch_next": "BTC 43.5k (trail stop to 45,000 trigger), SOL 52.8 trap, NEAR 2.205 trap, Avengers Friday number (Sat morning).",
+ "actions": [
+  {
+   "type": "move_stop",
+   "symbol": "BTCUSDT",
+   "stop": 45500,
+   "take_profit": 41300,
+   "reason": "Breakdown under 44k confirmed; last two 4h highs 45,457/45,038 and h4 EMA20 44,976 are the lid. A reclaim of 45.5k kills the breakdown, so cut risk from ~8% to ~3% and keep the 41.3k target."
+  },
+  {
+   "type": "entry_order",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "trigger": 52.8,
+   "stop": 55.5,
+   "take_profit": 47.5,
+   "risk_pct": 0.05,
+   "expires_hours": 48,
+   "reason": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser.",
+   "invalidation": "SOL reclaims 57 (h4 EMA50) or BTC daily close > 45.5k; cancel the order if so."
+  }
+ ]
 }
