@@ -1,5 +1,5 @@
 {
- "cash": 226.99568823503168,
+ "cash": 226.99570458530155,
  "positions": {
   "BTCUSDT": {
    "side": "short",
@@ -9,7 +9,7 @@
    "tp": 41300.0,
    "opened": 1797578577170,
    "entry_fee": 0.24284063140936168,
-   "mark": 45014.8,
+   "mark": 45103.4,
    "note": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support."
   }
  },
@@ -24,8 +24,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797607311960,
- "next_id": 3,
+ "last_ms": 1797607372055,
+ "next_id": 4,
  "orders": [
   {
    "id": "o1",
@@ -52,6 +52,19 @@
    "placed": 1797600112030,
    "expires": 1797772912030,
    "note": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser."
+  },
+  {
+   "id": "o3",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.238312,
+   "trigger": 1512,
+   "direction": "above",
+   "stop": 1455.0,
+   "tp": 1620.0,
+   "placed": 1797607372055,
+   "expires": 1797780172055,
+   "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
   }
  ],
  "order_events": [],
@@ -96,6 +109,6 @@
  "income": {
   "funding": -0.005501484574998003,
   "carry": 0.0,
-  "interest": 0.009440351015892749
+  "interest": 0.009456701285769843
  }
 }
