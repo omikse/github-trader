@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T13:16:51Z",
+ "updated": "2026-12-18T13:21:52Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1024.02,
- "return_pct": 2.72,
+ "equity_pln": 1022.03,
+ "return_pct": 2.52,
  "max_drawdown_pct": 1.58,
- "control_pln": 1015.67,
+ "control_pln": 1013.95,
  "control_trades": 0,
- "hodl_pln": 980.47,
+ "hodl_pln": 981.78,
  "spx_pln": 996.9,
  "positions": [
   {
@@ -18,36 +18,60 @@
    "side": "short",
    "size": 0.0098611,
    "entry": 44774.76354,
-   "mark": 43970.1,
-   "upnl": 7.934867634294013,
-   "stop": 46700.0,
+   "mark": 44028.9,
+   "upnl": 7.355034954293984,
+   "stop": 45500.0,
    "tp": 41300.0,
    "liq": null,
    "leverage": null,
    "opened": 1797578577170,
    "reason": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support.",
-   "upnl_pln": 32.9
+   "upnl_pln": 30.49
   }
  ],
  "closed_trades": [],
  "trade_count": 0,
  "win_rate_pct": null,
- "brain_calls_today": 3,
+ "brain_calls_today": 4,
  "last_decision": {
-  "time": "2026-12-18T11:21:57Z",
+  "time": "2026-12-18T13:21:52Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T11:22:30Z",
+  "decided_at": "2026-12-18T13:21:04Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 240.87,
-  "equity_pln": 998.58,
+  "equity_usd": 246.52,
+  "equity_pln": 1022.03,
   "events": [],
-  "market_view": "BTC 44.6k grinding under h1/h4 EMAs after a fresh 24h low at 44,160 that was bought; bear trend intact, but Fear&Greed at 5 and slowing ETF outflows mean squeeze risk, so the stop stays above the Dec 17 lower high. NEAR still drifting toward its 2.22 breakdown level; ETH is the relative-strength coin.",
-  "watch_next": "BTC 4h close < 44,000 (trail/pyramid plan) or > 46,450 (thesis broken); NEAR trigger 2.205; Avengers Friday estimate (sell 340-360 Yes if >= 0.35, cut if Friday > $160M).",
-  "news": "Spot BTC ETFs -$89M on Dec 17 (smaller than -$250-293M on Dec 14-15), >$1B out this week; Fear&Greed 5; Avengers trackers still 395-425M vs record $72-75M previews and 45% RT.",
-  "actions": []
+  "market_view": "BTC broke the 44k shelf (4h close 43,998, new 24h low 43,947), h1 RSI 36, below every EMA: the bear leg toward 41k is live. Short is +$7.6; tighten the stop under the new lower high and set a SOL trap below its 30d low.",
+  "watch_next": "BTC 43.5k (trail stop to 45,000 trigger), SOL 52.8 trap, NEAR 2.205 trap, Avengers Friday number (Sat morning).",
+  "news": "ETF outflows keep piling up ($527M over three sessions); Fed hawkish, Fear&Greed in single digits. No Avengers Friday estimate yet.",
+  "actions": [
+   {
+    "type": "move_stop",
+    "symbol": "BTCUSDT",
+    "stop": 45500,
+    "take_profit": 41300,
+    "reason": "Breakdown under 44k confirmed; last two 4h highs 45,457/45,038 and h4 EMA20 44,976 are the lid. A reclaim of 45.5k kills the breakdown, so cut risk from ~8% to ~3% and keep the 41.3k target.",
+    "result": "done",
+    "detail": "stop 45500.0, target 41300.0"
+   },
+   {
+    "type": "entry_order",
+    "symbol": "SOLUSDT",
+    "side": "short",
+    "trigger": 52.8,
+    "stop": 55.5,
+    "take_profit": 47.5,
+    "risk_pct": 0.05,
+    "expires_hours": 48,
+    "reason": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser.",
+    "invalidation": "SOL reclaims 57 (h4 EMA50) or BTC daily close > 45.5k; cancel the order if so.",
+    "result": "done",
+    "detail": "short 4.46908 when price goes below 52.8 (risk 5.0%, stop 55.5, target 47.5, expires in 48h) ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 226.993267,
+ "cash_usd": 226.993349,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -89,23 +113,34 @@
    "qty": 61.098,
    "expires": 1797751377170,
    "note": "Weakest-coin breakdown short: NEAR -11% 7d, -31% 30d, below h4 EMA20/50, daily RSI 31; losing the 24h low 2.22 opens the 30d low 2.11 and below in a hawkish-Fed bear market."
+  },
+  {
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "trigger": 52.8,
+   "direction": "below",
+   "stop": 55.5,
+   "tp": 47.5,
+   "qty": 4.46908,
+   "expires": 1797772912030,
+   "note": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser."
   }
  ],
  "balance_warning": false,
- "other_value_usd": 12.074481,
+ "other_value_usd": 12.177242,
  "predictions": [
   {
    "market": "6439062",
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
    "outcome": "Yes",
    "entry": 0.234,
-   "mark": 0.235,
+   "mark": 0.237,
    "end": "2026-12-20T12:00:00Z",
    "opened": 1797578577170,
    "shares": 51.3808,
    "cost": 13.2254,
-   "value": 12.0745,
-   "pnl": -1.1509,
+   "value": 12.1772,
+   "pnl": -1.0482,
    "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59)."
   }
  ],
