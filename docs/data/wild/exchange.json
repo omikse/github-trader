@@ -1,6 +1,29 @@
 {
- "cash": 220.31996188106658,
- "positions": {},
+ "cash": 219.74458458222526,
+ "positions": {
+  "ETHUSDT": {
+   "side": "long",
+   "qty": 0.238312,
+   "entry": 1512.4536,
+   "stop": 1455.0,
+   "tp": 1620.0,
+   "opened": 1797630840000,
+   "entry_fee": 0.19823971327776002,
+   "mark": 1529.23,
+   "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
+  },
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.0148472,
+   "entry": 45936.215000000004,
+   "stop": 46700.0,
+   "tp": 42800.0,
+   "opened": 1797630840000,
+   "entry_fee": 0.37511329424140005,
+   "mark": 45975.5,
+   "note": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k)."
+  }
+ },
  "closed": [
   {
    "id": "t4",
@@ -26,7 +49,7 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797630847338,
+ "last_ms": 1797631327329,
  "next_id": 7,
  "orders": [
   {
@@ -41,32 +64,6 @@
    "placed": 1797578577170,
    "expires": 1797751377170,
    "note": "Weakest-coin breakdown short: NEAR -11% 7d, -31% 30d, below h4 EMA20/50, daily RSI 31; losing the 24h low 2.22 opens the 30d low 2.11 and below in a hawkish-Fed bear market."
-  },
-  {
-   "id": "o3",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "qty": 0.238312,
-   "trigger": 1512,
-   "direction": "above",
-   "stop": 1455.0,
-   "tp": 1620.0,
-   "placed": 1797607372055,
-   "expires": 1797780172055,
-   "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
-  },
-  {
-   "id": "o6",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0148472,
-   "trigger": 45950,
-   "direction": "above",
-   "stop": 46700.0,
-   "tp": 42800.0,
-   "placed": 1797614572116,
-   "expires": 1797700972116,
-   "note": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k)."
   }
  ],
  "order_events": [
@@ -78,6 +75,24 @@
    "trigger": 52.8,
    "time": 1797621727443,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o3",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 1512,
+   "time": 1797630840000,
+   "detail": "filled at 1512.45"
+  },
+  {
+   "id": "o6",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "filled",
+   "trigger": 45950,
+   "time": 1797630840000,
+   "detail": "filled at 45936.2"
   }
  ],
  "funding_rates": {
@@ -108,12 +123,12 @@
    "shares": 28.3066,
    "entry": 0.5,
    "cost": 15.568629999999999,
-   "mark": 0.561,
+   "mark": 0.597,
    "end": "2027-02-01T04:59:00Z",
    "opened": 1797628927428,
    "note": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar.",
-   "yes_bid": 0.561,
-   "yes_ask": 0.638
+   "yes_bid": 0.597,
+   "yes_ask": 0.736
   }
  },
  "pred_closed": [
@@ -135,8 +150,8 @@
  ],
  "cash_rate": 0.04101,
  "income": {
-  "funding": -0.005345478942731279,
+  "funding": -0.007480780683680467,
   "carry": 0.0,
-  "interest": 0.016413532792148945
+  "interest": 0.0165245432109914
  }
 }
