@@ -1,26 +1,28 @@
-# Notebook (updated 2026-12-18T04:51:16Z)
+# Notebook (updated 2026-12-18T06:51:08Z)
 
 ## Big picture
-- Rebuilt from input 2026-12-18T00:39:58Z (4.2h stale at decision; engine bot commits sporadic, last 00:40Z).
-- BTC 45,189. d1 clearly bearish: -28% 30d (64.5k high -> 40.7k low), d1 ema20 49,467 / ema50 58,340, d1 RSI 32. After the late-Nov crash it has ranged 43-47.6k for ~2 weeks.
-- 4h: price at h4 ema20 45,230, under h4 ema50 46,372 (key resistance). h4 RSI 48. Range last 24h 44,250-46,455.
-- Alts bounced harder than BTC last 24h (ETH +5.8%, LINK/SUI/ADA/DOT +7-9%, WIF +10%): relief bounce in a downtrend, h4 RSIs 55-63, not stretched.
-- Funding: mostly positive (WIF 83%, NEAR 49%, DOGE 38%, LINK 33%, AVAX 32% APR) = longs crowded on the bounce. SOL/ADA negative.
-- What changes my mind: BTC daily close above 47,600 (range top) with alt breadth -> d1 base, consider longs on retest. Daily close below 43,000 -> trend resumes, short retests.
+- Input 06:42Z (fresh). BTC 44,750. d1 clearly bearish: -29% 30d (64.5k high -> 40.7k low), d1 ema20 49,425 / ema50 58,320, d1 RSI 30. Ranging 43-47.6k for ~2 weeks after the late-Nov crash.
+- 4h: rejection at h4 ema50 happened 17 Dec (high 46,455 -> low 44,276). Lower 4h highs since: 46,455 > 46,180 > 45,457 > 45,039. Price under h4 ema20 45,140; h4 ema50 46,290.
+- Macro: Fed hiked in Dec, projects more 2027 hikes (Jan hike ~83% on Polymarket), strong dollar. Headwind for crypto.
+- Alts: relief bounce faded a bit; funding cooled (WIF 55%, BONK 40%, ADA 29%), LTC/DOT funding negative. LINK strongest (h4 RSI 62), NEAR weakest (-12% 7d, d1 RSI 31).
+- What changes my mind: BTC daily close above 47,600 with alt breadth -> d1 base, look for longs on retest. Daily close below 43,000 -> trend resumes toward 40.7k.
 
 ## Strategy for this experiment
-- RESUMED 2026-12-18, no fixed end (runs to 2030-12-31). Style (owner, 2026-12-18): calm and confident. Fewer, smarter trades with the 4h/daily trend; default risk 1-1.5% (max 3%), one best idea at a time, 5x cap, 4 positions. -10% daily stop. No drawdown kill switch.
-- Edge sources: (1) trend continuation shorts at h4 ema50/range top while d1 is bearish; (2) a confirmed d1 reversal later; (3) prediction markets with a clear research edge (2-5%); (4) carry only if funding stays high for days (break-even = 0.6/daily %).
-- Don't trade on stale input in the middle of a range. Note: input `rules` still show the old aggressive numbers; follow BRAIN.md (newer).
+- No fixed end (runs to 2030-12-31). Style (owner, 2026-12-18): calm and confident. Fewer, smarter trades with the 4h/daily trend; default risk 1-1.5% (max 3%), one best idea at a time, 5x cap, 4 positions. -10% daily stop.
+- Edge sources: (1) trend-continuation shorts on pullbacks to h4 emas while d1 is bearish; (2) a confirmed d1 reversal later; (3) prediction markets with a clear research edge (2-5%); (4) carry only if funding stays high for days.
+- Use resting orders near structure rather than market orders mid-range.
 
 ## Active plans
-- None. Flat, no resting orders.
+- BTC pullback short (entry_order placed 06:51Z, expires ~06:51Z 19 Dec): trigger 45,250, stop 46,650, TP 43,150, risk 1%.
+  - If filled: once price trades below 44,250, move stop to ~45,600 (above latest 4h LH); keep trailing behind 4h lower highs (+150 buffer). Consider letting part run if daily closes below 43k (but TP is set at 43,150; may lower TP to ~41,000 then).
+  - Exit if it fails: 4h close above 46,500 -> close/cancel. Time limit: if filled and no progress below 44,300 within ~48h, scratch.
+  - If unfilled and BTC breaks down below 44,000 without a retest: let it expire, don't chase; re-anchor at the broken level (44,000-44,300) next session.
 
 ## Watchlist
-- BTC trend short: rejection at 46,300-46,500 (h4 ema50 + 24h high) on a closed 4h candle with fresh input -> short, stop above 47,000-47,600, TP 44,300 then 43,000, risk 1-1.5%. Do not chase in the middle of 44.3-46.4k.
-- Alt crowded-long fade: if BTC rejects 46.4k and alts with funding >30% APR (WIF, LINK, AVAX, NEAR) roll over on h4 -> short the weakest one instead of BTC (one bet, not both).
-- Carry: WIF 83% APR (0.23%/day -> ~2.6 days break-even) but meme funding collapses fast (lesson) -> skip unless still >50% for 2+ sessions.
-- Prediction markets: input list was empty (fixed by owner 04:25Z, 60-day horizon). Check next session.
+- BTC breakdown: daily close below 43,000 -> short the retest of 43-43.5k, TP 41,000/40,700.
+- Alt crowded-long fade: if BTC drops and a hot-funding alt (WIF, BONK, ADA) rolls over on h4 -> short instead of a second BTC bet (one theme only; don't stack with the BTC short).
+- Carry: nothing clears the bar (WIF 55% fading; meme funding collapses).
+- Prediction markets: checked list. BTC dip-to-40k by Dec 31 at 0.41 = my estimate (~42% touch prob from 3.5% daily vol); Fed Jan hike 0.83 roughly fair given hawkish Fed. No clear edge yet. Revisit Fed market after more Fed speak/data.
 
 ## Lessons
 - Stale input: input 4h+ old -> no market orders; at most resting orders anchored near structure.
@@ -42,7 +44,8 @@
 - None held.
 
 ## Session log
-- 2026-12-18T04:51:16Z | eq 248.04 (1,031.51 PLN) | Trading resumed (new calm style). Input 00:39Z, 4.2h stale. BTC mid-range 45.2k under h4 ema50. Flat, no action; watch 46.4k rejection short.
+- 2026-12-18T06:51:08Z | eq 248.04 (1,031.54 PLN) | Fresh input. 46.4k rejection already happened; lower 4h highs. Placed BTC pullback short entry 45,250 (stop 46,650, TP 43,150, risk 1%, 24h).
+- 2026-12-18T04:51:16Z | eq 248.04 | Trading resumed (calm style). Input 4.2h stale; flat, watch 46.4k rejection short.
 - 2026-12-18T02:51:30Z | eq 248.04 | Experiment was ended; flat, no action.
 - 2026-12-18T00:50:44Z | eq 248.04 | Experiment was ended; flat, no action.
 - 2026-12-17T22:51:01Z | eq 248.03 | Experiment was ended; flat, no action.
