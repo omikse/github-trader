@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T17:14:51Z",
+ "updated": "2026-12-18T17:22:52Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 985.74,
- "return_pct": -1.12,
+ "equity_pln": 977.93,
+ "return_pct": -1.9,
  "max_drawdown_pct": 6.9,
  "control_pln": 985.05,
  "control_trades": 1,
- "hodl_pln": 1008.97,
- "spx_pln": 1012.1,
+ "hodl_pln": 1011.61,
+ "spx_pln": 1012.89,
  "positions": [],
  "closed_trades": [
   {
@@ -31,37 +31,59 @@
  ],
  "trade_count": 1,
  "win_rate_pct": 0.0,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-18T15:22:52Z",
+  "time": "2026-12-18T17:22:52Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T15:21:35Z",
+  "decided_at": "2026-12-18T17:21:45Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 233.0,
-  "equity_pln": 965.98,
-  "events": [],
-  "market_view": "BTC's 44k break did not follow through: low 43,773 then a bounce to 44.9k, still under h4 EMA20 45.06k with lower highs. Bear intact while < 45.5k. ETH is the strong one (above h4 EMAs, ETH/BTC rising) as ETF money rotates from BTC to ETH.",
-  "watch_next": "BTC 45.5k stop / 43.3k trail trigger; ETH 1,512 breakout; SOL 52.8 and NEAR 2.205 traps; Avengers Friday estimate (Sat morning).",
-  "news": "Spot BTC ETFs lost $1.15B over six sessions while ETH ETFs took +$49M; Avengers Doomsday set a record ~$72-75M in Thursday previews, no Friday estimate yet.",
+  "equity_usd": 237.72,
+  "equity_pln": 985.53,
+  "events": [
+   {
+    "type": "position_closed",
+    "id": "t4",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "qty": 0.0098611,
+    "entry": 44774.76354,
+    "exit": 45522.75,
+    "pnl": -7.8657,
+    "time": 1797611160000,
+    "why": "stop",
+    "opened": 1797578577170,
+    "reason": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support."
+   }
+  ],
+  "market_view": "BTC squeezed to 45.9k, ran my 45.5k short stop, and faded back to 45.25k: a lower high below the 46.45k 24h high in a bear trend (daily RSI 32, under h4 EMA50 46.15k). ETH keeps outperforming at the d1 EMA20. I reload the BTC short higher, at resistance, with the stop beyond the real swing high.",
+  "watch_next": "BTC reaction at 45.9-46.2k (order) or 4h close < 43.7k; ETH break of 1,510; Avengers Friday estimate (Sat) for a new bucket mispricing.",
+  "news": "Avengers: Doomsday record ~$72M+ Thursday previews; latest weekend projection $355-390M (Robbins), no Friday figure yet; Polymarket repriced 340-360 bucket to 0.36.",
   "actions": [
    {
-    "type": "entry_order",
-    "symbol": "ETHUSDT",
-    "side": "long",
-    "trigger": 1512,
-    "stop": 1455,
-    "take_profit": 1620,
-    "risk_pct": 0.06,
-    "expires_hours": 48,
-    "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short.",
-    "invalidation": "ETH back below 1,455 after the fill (stop), or ETH loses 1,413 before triggering (cancel).",
+    "type": "predict_sell",
+    "market": "6439062",
+    "reason": "Take profit: bought Yes 340-360 at 0.234, bid now 0.358, above my ~30% estimate and my written sell level 0.35. No Friday number yet to justify holding.",
     "result": "done",
-    "detail": "long 0.238312 when price goes above 1512 (risk 6.0%, stop 1455.0, target 1620.0, expires in 48h) ok"
+    "detail": "sold at 0.357, P/L +3.28 USD"
+   },
+   {
+    "type": "entry_order",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "trigger": 45950,
+    "stop": 46700,
+    "take_profit": 42800,
+    "risk_pct": 0.05,
+    "expires_hours": 24,
+    "reason": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k).",
+    "invalidation": "BTC 4h close above 46.7k: lower-high structure broken.",
+    "result": "done",
+    "detail": "short 0.0148472 when price goes above 45950 (risk 5.0%, stop 46700.0, target 42800.0, expires in 24h) ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 219.37486,
+ "cash_usd": 235.883638,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -120,27 +142,40 @@
    "qty": 0.238312,
    "expires": 1797780172055,
    "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "trigger": 45950,
+   "direction": "above",
+   "stop": 46700.0,
+   "tp": 42800.0,
+   "qty": 0.0148472,
+   "expires": 1797700972116,
+   "note": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k)."
   }
  ],
  "balance_warning": false,
- "other_value_usd": 18.394315,
- "predictions": [
+ "other_value_usd": 0,
+ "predictions": [],
+ "pred_closed": [
   {
+   "id": "p5",
    "market": "6439062",
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
    "outcome": "Yes",
+   "shares": 51.380769230769225,
    "entry": 0.234,
-   "mark": 0.358,
-   "end": "2026-12-20T12:00:00Z",
-   "opened": 1797578577170,
-   "shares": 51.3808,
+   "exit": 0.357,
    "cost": 13.2254,
-   "value": 18.3943,
-   "pnl": 5.1689,
-   "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59)."
+   "pnl": 3.2832,
+   "time": 1797614572116,
+   "opened": 1797578577170,
+   "why": "sold",
+   "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59).",
+   "pnl_pln": 13.61
   }
  ],
- "pred_closed": [],
  "carry": [],
  "carry_closed": [],
  "income_pln": {

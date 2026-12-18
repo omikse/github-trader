@@ -1,5 +1,5 @@
 {
- "cash": 219.3748601807446,
+ "cash": 235.883638315402,
  "positions": {},
  "closed": [
   {
@@ -26,8 +26,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797614091952,
- "next_id": 5,
+ "last_ms": 1797614572116,
+ "next_id": 7,
  "orders": [
   {
    "id": "o1",
@@ -67,6 +67,19 @@
    "placed": 1797607372055,
    "expires": 1797780172055,
    "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
+  },
+  {
+   "id": "o6",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0148472,
+   "trigger": 45950,
+   "direction": "above",
+   "stop": 46700.0,
+   "tp": 42800.0,
+   "placed": 1797614572116,
+   "expires": 1797700972116,
+   "note": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k)."
   }
  ],
  "order_events": [],
@@ -91,26 +104,28 @@
  },
  "carry": {},
  "carry_closed": [],
- "predictions": {
-  "6439062": {
+ "predictions": {},
+ "pred_closed": [
+  {
+   "id": "p5",
+   "market": "6439062",
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
    "outcome": "Yes",
    "shares": 51.380769230769225,
    "entry": 0.234,
-   "cost": 13.22541,
-   "mark": 0.358,
-   "end": "2026-12-20T12:00:00Z",
+   "exit": 0.357,
+   "cost": 13.2254,
+   "pnl": 3.2832,
+   "time": 1797614572116,
    "opened": 1797578577170,
-   "note": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59).",
-   "yes_bid": 0.358,
-   "yes_ask": 0.391
+   "why": "sold",
+   "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59)."
   }
- },
- "pred_closed": [],
+ ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.005345478942731279,
   "carry": 0.0,
-  "interest": 0.011322986316200998
+  "interest": 0.011459967127467977
  }
 }
