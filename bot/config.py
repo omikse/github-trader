@@ -23,19 +23,20 @@ BRAIN_EVERY_MIN = _f("BRAIN_EVERY_MIN", "60")     # routine decision interval
 EVENT_MOVE_PCT = _f("EVENT_MOVE_PCT", "0.025")    # a 15-minute move this big wakes the brain early
 MAX_CALLS_PER_DAY = int(_f("MAX_CALLS_PER_DAY", "40"))  # hard budget cap on Claude API calls
 
-# --- Risk guard (aggressive profile; enforced in code, the brain cannot override) --
-DEFAULT_RISK = _f("DEFAULT_RISK", "0.03")         # 3% of equity lost if the stop is hit
-MAX_RISK_PER_TRADE = _f("MAX_RISK_PER_TRADE", "0.08")  # never more than 8% per trade
-MAX_LEVERAGE = _f("MAX_LEVERAGE", "15")           # total position size <= 15x equity
-MAX_OPEN_POSITIONS = int(_f("MAX_OPEN_POSITIONS", "5"))
+# --- Risk guard (calm-confident profile since 2026-12-18; enforced in code, the brain cannot override) --
+# The wild account (docs/data/wild) overrides these with environment variables in the workflow.
+DEFAULT_RISK = _f("DEFAULT_RISK", "0.015")        # 1.5% of equity lost if the stop is hit
+MAX_RISK_PER_TRADE = _f("MAX_RISK_PER_TRADE", "0.03")  # never more than 3% per trade
+MAX_LEVERAGE = _f("MAX_LEVERAGE", "5")            # total position size <= 5x equity
+MAX_OPEN_POSITIONS = int(_f("MAX_OPEN_POSITIONS", "4"))
 MIN_STOP_DIST = _f("MIN_STOP_DIST", "0.003")      # stop at least 0.3% from price
 MAX_STOP_DIST = _f("MAX_STOP_DIST", "0.12")       # and at most 12%
-DAILY_LOSS_LIMIT = _f("DAILY_LOSS_LIMIT", "0.20") # -20% in a UTC day: close all, pause until tomorrow
+DAILY_LOSS_LIMIT = _f("DAILY_LOSS_LIMIT", "0.10") # -10% in a UTC day: close all, pause until tomorrow
 KILL_DRAWDOWN = _f("KILL_DRAWDOWN", "0.50")       # -50% from peak: close all, stop for good
 
 # --- Predictions and carry (same account) ------------------------------------------
-PRED_MAX_STAKE = _f("PRED_MAX_STAKE", "0.08")    # one prediction stake <= 8% of equity (it is the max loss)
-PRED_MAX_TOTAL = _f("PRED_MAX_TOTAL", "0.40")    # all open predictions together <= 40% of equity
+PRED_MAX_STAKE = _f("PRED_MAX_STAKE", "0.05")    # one prediction stake <= 5% of equity (it is the max loss)
+PRED_MAX_TOTAL = _f("PRED_MAX_TOTAL", "0.25")    # all open predictions together <= 25% of equity
 CARRY_MAX_TOTAL = _f("CARRY_MAX_TOTAL", "0.60")  # all carry trades together <= 60% of equity
 
 # --- Costs (taker fee charged by the paper exchange and the control bot) ----------

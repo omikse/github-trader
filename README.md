@@ -5,7 +5,10 @@ the risk rules. It trades a **simulated futures account on live Kraken prices**,
 **1,000 PLN**, runs on **GitHub Actions** continuously (one tick per minute), and publishes a live dashboard on **GitHub Pages**.
 
 Next to Claude run three benchmarks with the same starting money: a simple EMA 20/50 rule bot,
-"just hold Bitcoin" and "just hold the S&P 500" (index level from Yahoo Finance, Stooq as fallback). If Claude can't beat a 20-line rule bot after costs, it isn't adding value.
+"just hold Bitcoin" and "just hold the S&P 500" (index level from Yahoo Finance, Stooq as fallback).
+A fifth account, **Wild Claude**, trades its own separate 1,000 PLN (from 2026-12-18) with the same engine but
+much looser limits (up to 15% risk per trade, 25x) and a +200% target: see `BRAIN_WILD.md`, data in `docs/data/wild/`.
+The main account trades calm-but-confident since 2026-12-18 (max 3% risk per trade, 5x). If Claude can't beat a 20-line rule bot after costs, it isn't adding value.
 
 No exchange account and no paid API are needed. Market data comes from Kraken's free public API, and the
 brain is a **Claude scheduled task running on a Claude subscription**: every 2 hours it reads

@@ -358,10 +358,10 @@ def test_prediction_lifecycle():
     pm.set(gamma("3", "Z?", 0.5, 0.52, 3))
     ok, why, o = guard.check_predict({"outcome": "No", "stake_pct": 0.5}, equity=200, market=pm.get("3"), open_cost=0,
                                      free_cash=200)
-    assert ok and abs(o["stake"] - 200 * config.PRED_MAX_STAKE) < 1e-9     # capped at 8%
-    ok, why, o = guard.check_predict({"outcome": "No", "stake_pct": 0.08}, equity=200, market=pm.get("3"), open_cost=75,
+    assert ok and abs(o["stake"] - 200 * config.PRED_MAX_STAKE) < 1e-9     # capped at PRED_MAX_STAKE
+    ok, why, o = guard.check_predict({"outcome": "No", "stake_pct": 0.08}, equity=200, market=pm.get("3"), open_cost=200 * config.PRED_MAX_TOTAL - 5,
                                      free_cash=200)
-    assert ok and abs(o["stake"] - 5) < 1e-9 and "total cap" in why       # 40% total cap leaves 5 USD
+    assert ok and abs(o["stake"] - 5) < 1e-9 and "total cap" in why       # total cap leaves 5 USD
     thin = FakePM([gamma("4", "thin?", 0.5, 0.52, 3, liquidity=500)]).get("4")
     assert guard.check_predict({"outcome": "Yes"}, equity=200, market=thin, open_cost=0, free_cash=200)[0] is False
 

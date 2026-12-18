@@ -10,14 +10,14 @@
 /* Layout: one column read top-down: scoreboard vs benchmarks, equity race chart, positions, latest reasoning, trade log. */
 :root{
   --bg:#F2F4F6; --surface:#FFFFFF; --line:#DDE2E8; --ink:#141C26; --muted:#5B6877;
-  --claude:#2C47D1; --control:#8A5A12; --hodl:#6B7785; --spx:#7A3E9D; --up:#17784A; --down:#BF3328; --track:#E6EAEF;
+  --claude:#2C47D1; --control:#8A5A12; --hodl:#6B7785; --spx:#7A3E9D; --wild:#C2185B; --up:#17784A; --down:#BF3328; --track:#E6EAEF;
   --display:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root{
   --bg:#0E1319; --surface:#161D26; --line:#273241; --ink:#E5EAF0; --muted:#8C99A8;
-  --claude:#8297FF; --control:#E2A94B; --hodl:#97A3B1; --spx:#C08BE0; --up:#4CC38A; --down:#F2766B; --track:#222C38; color-scheme:dark}}
+  --claude:#8297FF; --control:#E2A94B; --hodl:#97A3B1; --spx:#C08BE0; --wild:#FF6FA8; --up:#4CC38A; --down:#F2766B; --track:#222C38; color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--display)}
 .wrap{max-width:920px;margin:0 auto;padding:28px 16px 64px;display:flex;flex-direction:column;gap:26px}
@@ -27,10 +27,10 @@ h1{font-size:15px;margin:0} h2{font-size:13px;letter-spacing:.08em;text-transfor
 header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px}
 .pill{font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px;border:1px solid currentColor}
 .live{color:var(--up)} .paused,.halted{color:var(--down)} .ended{color:var(--muted)}
-.score{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:14px}
+.score{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
-.big{font-family:var(--mono);font-size:clamp(32px,7vw,48px);font-weight:500;letter-spacing:-.02em;line-height:1.05}
-.mid{font-family:var(--mono);font-size:24px;font-weight:500}
+.big{font-family:var(--mono);font-size:clamp(26px,3.6vw,34px);white-space:nowrap;font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.mid{font-family:var(--mono);font-size:clamp(17px,2vw,20px);font-weight:500;white-space:nowrap}
 .sw{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .up{color:var(--up)} .down{color:var(--down)}
 .stats{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:var(--muted)}
@@ -77,6 +77,10 @@ th:first-child,td:first-child{text-align:left;padding-left:0} tr:last-child td{b
       <div class="label"><span class="sw" style="background:var(--spx)"></span>Hold S&amp;P 500</div>
       <div class="mid" id="spx">—</div><div class="muted num" id="spxRet"></div>
     </div>
+    <div class="card">
+      <div class="label"><span class="sw" style="background:var(--wild)"></span>Wild Claude</div>
+      <div class="mid" id="wild">—</div><div class="muted num" id="wildRet"></div>
+    </div>
   </section>
   <div class="stats" id="stats"></div>
 
@@ -101,7 +105,13 @@ const $=id=>document.getElementById(id);
 // GitHub Pages serves (up to ~8 minutes old). The API allows 60 requests an hour per visitor, so the
 // summary is polled every 90 s and the equity history every 5 min.
 const API="https://api.github.com/repos/omikse/github-trader/contents/";
-let CSV="",CSV_AT=0,SRC="";
+let CSV="",CSV_AT=0,SRC="",WILD=null,WCSV="",WILD_AT=0;
+// The wild account (5th) is read from the GitHub Pages copy only, to stay inside the API's hourly limit.
+async function loadWild(){
+  if(Date.now()-WILD_AT<120000) return;
+  try{WILD=await fetch("data/wild/summary.json?"+Date.now()).then(r=>r.json());
+      WCSV=await fetch("data/wild/equity.csv?"+Date.now()).then(r=>r.ok?r.text():"");WILD_AT=Date.now()}catch(e){}
+}
 async function apiFile(name){
   const r=await fetch(API+name+"?ref=live&t="+Date.now(),{headers:{Accept:"application/vnd.github.raw"},cache:"no-store"});
   if(!r.ok) throw new Error("api "+r.status);
@@ -118,6 +128,7 @@ async function load(){
       CSV=await fetch("data/equity.csv?"+Date.now()).then(r=>r.text());CSV_AT=Date.now();
     }catch(e2){$("status").textContent="no data yet";$("status").className="pill ended";return}
   }
+  await loadWild();
   if(S&&S.updated>s.updated) return;  // never step back to an older copy
   render(s,CSV);if(LIVE_AT)liveRender();
 }
@@ -176,20 +187,22 @@ function render(s,csv){
   $("ctrl").textContent=f(s.control_pln)+" zł";$("ctrlRet").textContent=retLine(s.control_pln,s.start_pln);
   $("hodl").textContent=f(s.hodl_pln)+" zł";$("hodlRet").textContent=retLine(s.hodl_pln,s.start_pln);
   if(s.spx_pln!=null){$("spx").textContent=f(s.spx_pln)+" zł";$("spxRet").textContent=retLine(s.spx_pln,s.start_pln)}
+  if(WILD&&WILD.equity_pln!=null){$("wild").textContent=f(WILD.equity_pln)+" zł";$("wildRet").textContent=retLine(WILD.equity_pln,WILD.start_pln)+" · since "+t(WILD.start)}
   $("stats").innerHTML=`<span>Max drawdown <b>${f(s.max_drawdown_pct,1)}%</b></span><span>Closed trades <b>${s.trade_count}</b></span><span>Win rate <b>${s.win_rate_pct==null?"—":f(s.win_rate_pct,0)+"%"}</b></span><span>Claude decisions today <b>${s.brain_calls_today}</b></span>${s.income_pln?`<span>Interest <b>${sg(s.income_pln.interest)} zł</b> at ${f(s.cash_rate_pct,2)}%</span><span>Funding <b>${sg(s.income_pln.funding)} zł</b></span><span>Carry <b>${sg(s.income_pln.carry)} zł</b></span>`:""}<span>Ends <b>${t(s.end_at)}</b></span>`;
   // chart
   const rows=csv.trim().split("\n").slice(1).map(l=>l.split(",")).map(r=>({t:new Date(r[0]).getTime(),c:+r[1],k:r[2]?+r[2]:null,h:r[3]?+r[3]:null,x:r[4]?+r[4]:null}));
+  const wrows=WCSV?WCSV.trim().split("\n").slice(1).map(l=>l.split(",")).map(r=>({t:new Date(r[0]).getTime(),w:+r[1]})).filter(r=>r.w):[];
   if(rows.length>1){
-    const W=860,H=260,L=56,R=12,T=12,B=26,all=rows.flatMap(r=>[r.c,r.k,r.h,r.x]).filter(v=>v!=null).concat([s.start_pln]);
+    const W=860,H=260,L=56,R=12,T=12,B=26,all=rows.flatMap(r=>[r.c,r.k,r.h,r.x]).concat(wrows.map(r=>r.w)).filter(v=>v!=null).concat([s.start_pln]);
     let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo)*.08||20;lo-=pad;hi+=pad;
     const t0=rows[0].t,t1=rows[rows.length-1].t,x=v=>L+(W-L-R)*(v-t0)/Math.max(1,t1-t0),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
     const step=[10,20,50,100,200,500].find(s=>(hi-lo)/s<=6)||1000;let g="";
     for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${f(v,0)}</text>`;
-    const line=(k,c,w)=>{const p=rows.filter(r=>r[k]!=null).map(r=>`${x(r.t).toFixed(1)},${y(r[k]).toFixed(1)}`).join(" ");return p?`<polyline points="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`:""};
+    const line=(k,c,w,src=rows)=>{const p=src.filter(r=>r[k]!=null).map(r=>`${x(r.t).toFixed(1)},${y(r[k]).toFixed(1)}`).join(" ");return p?`<polyline points="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`:""};
     const last=rows[rows.length-1];
-    $("chart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Equity of Claude, the rule bot, holding Bitcoin and holding the S&amp;P 500">${g}
+    $("chart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Equity of Claude, the rule bot, holding Bitcoin, holding the S&amp;P 500 and the wild account">${g}
     <line x1="${L}" x2="${W-R}" y1="${y(s.start_pln)}" y2="${y(s.start_pln)}" stroke="var(--muted)" stroke-dasharray="4 4"/>
-    ${line("x","var(--spx)",1.5)}${line("h","var(--hodl)",1.5)}${line("k","var(--control)",1.5)}${line("c","var(--claude)",2.4)}
+    ${line("w","var(--wild)",1.8,wrows.filter(r=>r.t>=t0&&r.t<=t1))}${line("x","var(--spx)",1.5)}${line("h","var(--hodl)",1.5)}${line("k","var(--control)",1.5)}${line("c","var(--claude)",2.4)}
     <circle cx="${x(last.t)}" cy="${y(last.c)}" r="4.5" fill="var(--claude)"/>
     <text x="${L}" y="${H-6}">${t(new Date(t0).toISOString())}</text><text x="${W-R}" y="${H-6}" text-anchor="end">${t(new Date(t1).toISOString())}</text></svg>`;
   }

@@ -20,6 +20,7 @@ from . import config, run
 RUN_MINUTES = float(os.getenv("LOOP_MINUTES", "340"))   # GitHub's job limit is 360
 FULL_EVERY = 5 * 60
 PUSH_EVERY = 8 * 60
+LIVE_BRANCH = os.getenv("LIVE_BRANCH", "live")  # the wild account publishes to live-wild
 
 
 def git(*args, check=False):
@@ -47,7 +48,7 @@ def push(msg):
 
 
 def publish_live():
-    """Overwrite branch `live` with one commit holding summary.json and equity.csv (no history kept)."""
+    """Overwrite branch LIVE_BRANCH (`live` by default) with one commit holding summary.json and equity.csv (no history kept)."""
     entries = []
     for name in ("summary.json", "equity.csv"):
         path = os.path.join(config.DATA_DIR, name)
@@ -59,7 +60,7 @@ def publish_live():
     tree = subprocess.run(["git", "mktree"], input="\n".join(entries) + "\n",
                           capture_output=True, text=True).stdout.strip()
     commit = git("commit-tree", tree, "-m", "live data").stdout.strip()
-    if git("push", "-q", "-f", "origin", f"{commit}:refs/heads/live").returncode:
+    if git("push", "-q", "-f", "origin", f"{commit}:refs/heads/{LIVE_BRANCH}").returncode:
         print("::warning::could not update the live branch", flush=True)
 
 
