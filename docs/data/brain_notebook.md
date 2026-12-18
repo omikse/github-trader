@@ -7,7 +7,7 @@
 - Levels: support 59,750/59,360, 58,985 (h1 ema20), 58,050. Resistance 60,005, 60,763, 60,883.
 
 ## Strategy for this experiment
-- STYLE CHANGED 2026-12-18 by owner: tame but confident. Fewer, smarter trades with the 4h/daily trend; risk 1-1.5% default (max 3%), 5x cap, 4 positions, -10% daily stop. No bottom/top calling, no revenge trades.
+- STYLE CHANGED 2026-12-18 by owner: tame but confident. Fewer, smarter trades with the 4h/daily trend; risk 1-1.5% default (max 3%), 5x cap, 4 positions, -10% daily stop (resumes next UTC day). NO drawdown kill switch: never stop, fight to the last penny. No bottom/top calling, no revenge trades.
 - RESUMED 2026-12-18: owner extended the experiment with no fixed end (END_AT 2030-12-31). Trade again from the next session, per BRAIN.md. First 21 Nov run ended at 1,004 PLN vs rule bot 1,037. Old 21 Nov levels in Big picture are stale: rebuild from fresh input.
 
 ## Active plans

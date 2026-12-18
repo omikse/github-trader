@@ -32,7 +32,7 @@ MAX_OPEN_POSITIONS = int(_f("MAX_OPEN_POSITIONS", "4"))
 MIN_STOP_DIST = _f("MIN_STOP_DIST", "0.003")      # stop at least 0.3% from price
 MAX_STOP_DIST = _f("MAX_STOP_DIST", "0.12")       # and at most 12%
 DAILY_LOSS_LIMIT = _f("DAILY_LOSS_LIMIT", "0.10") # -10% in a UTC day: close all, pause until tomorrow
-KILL_DRAWDOWN = _f("KILL_DRAWDOWN", "0.50")       # -50% from peak: close all, stop for good
+KILL_DRAWDOWN = _f("KILL_DRAWDOWN", "1.0")        # 1.0 = no drawdown kill switch (owner, 2026-12-18: fight to the last penny)
 
 # --- Predictions and carry (same account) ------------------------------------------
 PRED_MAX_STAKE = _f("PRED_MAX_STAKE", "0.05")    # one prediction stake <= 5% of equity (it is the max loss)

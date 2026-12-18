@@ -86,7 +86,7 @@ Everything is in `bot/config.py` and can be overridden with environment variable
 | `DEFAULT_RISK` / `MAX_RISK_PER_TRADE` | 3% / 5% | equity lost if a stop is hit |
 | `MAX_LEVERAGE` | 10 | total position size vs equity |
 | `DAILY_LOSS_LIMIT` | 15% | pause for the rest of the UTC day |
-| `KILL_DRAWDOWN` | 50% | end the experiment |
+| `KILL_DRAWDOWN` | 100% (off) | drawdown kill switch; off: both accounts trade to the last penny |
 | `END_AT` | 2030-12-31T21:00:00Z | close all and stop |
 
 ## Files

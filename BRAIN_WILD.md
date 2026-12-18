@@ -89,7 +89,8 @@ brain_input.json `rules` has the exact numbers and wins if it differs from this 
 - You pick risk_pct = the share of equity lost if the stop is hit: max 15%, default 6%. Position size is computed from risk_pct and the stop distance.
 - Total position size is capped at 25x equity. At most 5 open positions, one per symbol.
 - Stops can only be moved to REDUCE risk (up for longs, down for shorts), never widened.
-- A 40% loss in one UTC day closes everything until the next day. An 85% drawdown from peak ends the wild account for good.
+- A 40% loss in one UTC day closes everything until the next day (trading resumes the next UTC day).
+- There is NO drawdown kill switch: the wild account never stops, it fights to the last penny.
 
 You receive: account state, open positions (their stops and take-profits are checked against every 1-minute candle, so they fire between your decisions too), market snapshots, events since your last decision, and your journal of earlier decisions with outcomes. Beyond that and your notebook (when you run as a scheduled session) you have no memory, so write reasons your future self can check, and think in plans that span days, not only in single bets.
 

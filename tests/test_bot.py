@@ -147,8 +147,17 @@ def test_stops_only_tighten_and_halts():
     assert guard.check_halts(st, 100, "d1") is None
     assert guard.check_halts(st, 79, "d1") == "daily"
     assert guard.check_halts(st, 90, "d2") is None
-    assert guard.check_halts(st, 49, "d2") == "kill"
-    assert guard.check_halts(st, 200, "d3") == "kill"
+    assert guard.check_halts(st, 49, "d2") == "daily"          # no drawdown kill switch by default
+    assert guard.check_halts(st, 30, "d3") is None             # keeps fighting the next day
+    assert guard.check_halts(st, 0, "d3") == "kill"            # only a wiped-out account stops
+    assert guard.check_halts(st, 200, "d4") == "kill"
+    old, config.KILL_DRAWDOWN = config.KILL_DRAWDOWN, 0.5     # an optional kill switch still works
+    try:
+        st = {}
+        guard.check_halts(st, 100, "d1")
+        assert guard.check_halts(st, 49, "d2") == "kill"
+    finally:
+        config.KILL_DRAWDOWN = old
 
 
 def test_stop_fires_between_runs_on_minute_candles():

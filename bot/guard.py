@@ -111,7 +111,8 @@ def check_halts(state, equity, day):
         state["day_start_equity"] = equity
         state["paused_day"] = None
     state["peak_equity"] = max(state.get("peak_equity", equity), equity)
-    if equity <= state["peak_equity"] * (1 - config.KILL_DRAWDOWN) or equity <= 0:
+    dd_kill = config.KILL_DRAWDOWN < 1 and equity <= state["peak_equity"] * (1 - config.KILL_DRAWDOWN)
+    if dd_kill or equity <= 0:  # with KILL_DRAWDOWN = 1 only a fully wiped-out account stops
         state["halted"] = True
         return "kill"
     if state.get("paused_day") == day:

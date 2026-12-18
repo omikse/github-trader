@@ -57,7 +57,6 @@ jobs:
           MAX_LEVERAGE: "25"
           MAX_OPEN_POSITIONS: "5"
           DAILY_LOSS_LIMIT: "0.40"
-          KILL_DRAWDOWN: "0.85"
           PRED_MAX_STAKE: "0.15"
           PRED_MAX_TOTAL: "0.60"
         run: python -m bot.loop
