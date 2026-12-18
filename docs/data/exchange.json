@@ -1,5 +1,5 @@
 {
- "cash": 245.45788384668637,
+ "cash": 245.27384223726855,
  "positions": {},
  "closed": [
   {
@@ -529,7 +529,7 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797626977097,
+ "last_ms": 1797627097369,
  "next_id": 139,
  "orders": [],
  "order_events": [
@@ -1381,7 +1381,16 @@
   "PAXGUSDT": -7.0680875e-06,
   "EURUSDT": 0.000215244137096774
  },
- "carry": {},
+ "carry": {
+  "EURUSDT": {
+   "notional": 61.36,
+   "opened": 1797627097369,
+   "earned": 0.0,
+   "fees": 0.18408,
+   "rate_at_open": 0.000215244137096774,
+   "note": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
+  }
+ },
  "carry_closed": [
   {
    "id": "c20",
@@ -1465,7 +1474,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.8230302242069444,
-  "carry": -0.6600412463190095,
-  "interest": 1.468133862003458
+  "carry": -0.8441212463190095,
+  "interest": 1.4681722525856273
  }
 }
