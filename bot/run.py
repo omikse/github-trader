@@ -485,6 +485,7 @@ def side_books(client, now, equity, pred_markets):
     s = client.s
     pc, cc = s["pred_closed"], s["carry_closed"]
     end_ms = int(parse_iso(config.END_AT).timestamp() * 1000)
+    end_ms = min(end_ms, now_ms + int(config.PRED_HORIZON_DAYS * 86_400_000))  # no END_AT any more: cap the horizon
     shortlist = pred.shortlist(list((pred_markets or {}).values()), now_ms, end_ms)
     held = {}
     for p in client.prediction_list():

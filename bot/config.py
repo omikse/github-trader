@@ -37,6 +37,7 @@ KILL_DRAWDOWN = _f("KILL_DRAWDOWN", "1.0")        # 1.0 = no drawdown kill switc
 # --- Predictions and carry (same account) ------------------------------------------
 PRED_MAX_STAKE = _f("PRED_MAX_STAKE", "0.05")    # one prediction stake <= 5% of equity (it is the max loss)
 PRED_MAX_TOTAL = _f("PRED_MAX_TOTAL", "0.25")    # all open predictions together <= 25% of equity
+PRED_HORIZON_DAYS = _f("PRED_HORIZON_DAYS", "60")  # offer markets resolving within this many days
 CARRY_MAX_TOTAL = _f("CARRY_MAX_TOTAL", "0.60")  # all carry trades together <= 60% of equity
 
 # --- Costs (taker fee charged by the paper exchange and the control bot) ----------
