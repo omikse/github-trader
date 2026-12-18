@@ -13,6 +13,7 @@ from bot import config, guard, run  # noqa: E402
 from bot.paper import MINUTE, PaperExchange  # noqa: E402
 
 run.pred.Polymarket = lambda: FakePM([])  # tests never touch the real Polymarket
+run.spx.ENABLED = False  # nor Yahoo/Stooq
 
 INST = {"qty_step": 0.00001, "min_qty": 0.0, "min_notional": 5, "tick": 0.1}
 BASE = {"BTCUSDT": 85000.0, "ETHUSDT": 3000.0, "SOLUSDT": 108.0, "XRPUSDT": 2.4, "DOGEUSDT": 0.2,

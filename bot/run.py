@@ -14,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-from . import config, control, guard
+from . import config, control, guard, spx
 from .paper import PAIRS, ExchangeError, PaperExchange
 from . import predictions as pred
 from .market import snapshot
@@ -209,24 +209,35 @@ def main(client=None, brain=None, now=None, fx=None, market=None, light=False, p
         state["last_btc"] = btc_price
     ctrl_usd = control.value(state.get("control"), btc_price) if btc_price else None
     hodl_usd = state["start_usd"] * btc_price / state["start_btc"] if btc_price else None
+    spx_usd = None
+    if not light:
+        start_ts = parse_iso(state["start"]).timestamp()
+        s0, s1 = spx.update(state, start_ts)
+        if s0 and s1:
+            spx_usd = state["start_usd"] * s1 / s0
+    elif state.get("spx_start") and state.get("spx_last"):
+        spx_usd = state["start_usd"] * state["spx_last"] / state["spx_start"]
 
     row = [iso(now), round(equity * rate, 2),
            round(ctrl_usd * rate, 2) if ctrl_usd is not None else "",
-           round(hodl_usd * rate, 2) if hodl_usd is not None else ""]
+           round(hodl_usd * rate, 2) if hodl_usd is not None else "",
+           round(spx_usd * rate, 2) if spx_usd is not None else ""]
     eq_path = d / "equity.csv"
+    if eq_path.exists() and state.get("spx_start"):
+        migrate_equity_csv(eq_path, state, rate)
     if not light or not eq_path.exists():
         new_file = not eq_path.exists()
         with open(eq_path, "a", newline="") as f:
             w = csv.writer(f)
             if new_file:
-                w.writerow(["time", "claude_pln", "control_pln", "hodl_pln"])
+                w.writerow(["time", "claude_pln", "control_pln", "hodl_pln", "spx_pln"])
             w.writerow(row)
 
     cash_usd = client.s["cash"] if hasattr(client, "s") else None
     if cash_usd is not None:  # convert exchange cash into the bot's own equity frame
         cash_usd += state["start_usd"] - state["exchange_equity_at_start"]
     write_summary(d, state, now, equity, rate, positions, exch_equity, ctrl_usd, hodl_usd, journal_path, halt,
-                  open_orders(client), cash_usd, client)
+                  open_orders(client), cash_usd, client, spx_usd=spx_usd)
     if hasattr(client, "save"):
         client.save()
     save_json(state_path, state)
@@ -245,6 +256,31 @@ class PM:
         if self._pm is None:
             self._pm = pred.Polymarket()
         return self._pm
+
+
+def migrate_equity_csv(path, state, rate):
+    """Add the spx_pln column to an equity.csv written before the S&P benchmark existed, backfilled from daily
+    closes (converted at today's USD/PLN). Runs once: only while the header lacks spx_pln."""
+    with open(path, newline="") as f:
+        rows = list(csv.reader(f))
+    if not rows or "spx_pln" in rows[0]:
+        return
+    at = spx.backfill_rows(parse_iso(state["start"]).timestamp(), state["spx_start"], state["start_usd"], rate,
+                            config.START_PLN)
+    if at is None:
+        return  # try again next run
+    out = [rows[0] + ["spx_pln"]]
+    for r in rows[1:]:
+        if not r:
+            continue
+        r = (r + ["", "", "", ""])[:4]
+        try:
+            v = at(parse_iso(r[0]).timestamp())
+        except ValueError:
+            v = ""
+        out.append(r + [v])
+    with open(path, "w", newline="") as f:
+        csv.writer(f).writerows(out)
 
 
 def refresh_rates(client, state, day):
@@ -621,7 +657,7 @@ def side_action(client, a, equity, pms, pred_markets):
 
 
 def write_summary(d, state, now, equity, rate, positions, exch_equity, ctrl_usd, hodl_usd, journal_path, halt,
-                  orders=(), cash_usd=None, client=None):
+                  orders=(), cash_usd=None, client=None, spx_usd=None):
     vals = []
     try:
         with open(d / "equity.csv") as f:
@@ -645,6 +681,7 @@ def write_summary(d, state, now, equity, rate, positions, exch_equity, ctrl_usd,
         "control_pln": round(ctrl_usd * rate, 2) if ctrl_usd is not None else None,
         "control_trades": c.get("trades", 0),
         "hodl_pln": round(hodl_usd * rate, 2) if hodl_usd is not None else None,
+        "spx_pln": round(spx_usd * rate, 2) if spx_usd is not None else None,
         "positions": [{**p, "upnl_pln": round(p["upnl"] * rate, 2)} for p in positions],
         "closed_trades": [{**t, "pnl_pln": round(t["pnl"] * rate, 2)} for t in closed[-50:]][::-1],
         "trade_count": len(closed), "win_rate_pct": round(wins / len(closed) * 100, 1) if closed else None,

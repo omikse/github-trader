@@ -4,8 +4,8 @@ An aggressive crypto futures trading bot where Claude makes the decisions and pl
 the risk rules. It trades a **simulated futures account on live Kraken prices**, starting at
 **1,000 PLN**, runs on **GitHub Actions** continuously (one tick per minute), and publishes a live dashboard on **GitHub Pages**.
 
-Next to Claude run two benchmarks with the same starting money: a simple EMA 20/50 rule bot and
-"just hold Bitcoin". If Claude can't beat a 20-line rule bot after costs, it isn't adding value.
+Next to Claude run three benchmarks with the same starting money: a simple EMA 20/50 rule bot,
+"just hold Bitcoin" and "just hold the S&P 500" (index level from Yahoo Finance, Stooq as fallback). If Claude can't beat a 20-line rule bot after costs, it isn't adding value.
 
 No exchange account and no paid API are needed. Market data comes from Kraken's free public API, and the
 brain is a **Claude scheduled task running on a Claude subscription**: every 2 hours it reads
