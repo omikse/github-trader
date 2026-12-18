@@ -1,37 +1,36 @@
 {
- "updated": "2026-12-18T16:26:52Z",
+ "updated": "2026-12-18T16:34:51Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 990.09,
- "return_pct": -0.68,
+ "equity_pln": 983.82,
+ "return_pct": -1.31,
  "max_drawdown_pct": 6.9,
  "control_pln": 985.05,
  "control_trades": 1,
- "hodl_pln": 1013.49,
+ "hodl_pln": 1013.51,
  "spx_pln": 1009.55,
- "positions": [
+ "positions": [],
+ "closed_trades": [
   {
+   "id": "t4",
    "symbol": "BTCUSDT",
    "side": "short",
-   "size": 0.0098611,
+   "qty": 0.0098611,
    "entry": 44774.76354,
-   "mark": 45450.7,
-   "upnl": -6.665477025705972,
-   "stop": 45500.0,
-   "tp": 41300.0,
-   "liq": null,
-   "leverage": null,
+   "exit": 45522.75,
+   "pnl": -7.8657,
+   "time": 1797611160000,
+   "why": "stop",
    "opened": 1797578577170,
    "reason": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support.",
-   "upnl_pln": -27.63
+   "pnl_pln": -32.61
   }
  ],
- "closed_trades": [],
- "trade_count": 0,
- "win_rate_pct": null,
+ "trade_count": 1,
+ "win_rate_pct": 0.0,
  "brain_calls_today": 5,
  "last_decision": {
   "time": "2026-12-18T15:22:52Z",
@@ -62,7 +61,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 226.996905,
+ "cash_usd": 219.374176,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -124,20 +123,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 18.497077,
+ "other_value_usd": 17.931888,
  "predictions": [
   {
    "market": "6439062",
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
    "outcome": "Yes",
    "entry": 0.234,
-   "mark": 0.36,
+   "mark": 0.349,
    "end": "2026-12-20T12:00:00Z",
    "opened": 1797578577170,
    "shares": 51.3808,
    "cost": 13.2254,
-   "value": 18.4971,
-   "pnl": 5.2717,
+   "value": 17.9319,
+   "pnl": 4.7065,
    "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59)."
   }
  ],
