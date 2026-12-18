@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:44:55Z",
+ "updated": "2026-12-18T12:51:55Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,9 +8,9 @@
  "equity_pln": 1028.37,
  "return_pct": -3.53,
  "max_drawdown_pct": 13.94,
- "control_pln": 1350.46,
+ "control_pln": 1353.62,
  "control_trades": 24,
- "hodl_pln": 559.93,
+ "hodl_pln": 558.92,
  "spx_pln": 989.01,
  "positions": [],
  "closed_trades": [
@@ -559,22 +559,44 @@
  ],
  "trade_count": 39,
  "win_rate_pct": 33.3,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-18T08:52:02Z",
+  "time": "2026-12-18T12:51:55Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T08:51:10Z",
+  "decided_at": "2026-12-18T12:51:24Z",
   "model": "claude-opus-5-5",
   "equity_usd": 248.05,
-  "equity_pln": 1031.55,
+  "equity_pln": 1028.37,
   "events": [],
-  "market_view": "BTC 44,590 drifts under h4 ema20 (45,090) in a daily downtrend with lower 4h highs; mid-range, no reason to chase. The resting pullback short at 45,250 still fits the plan.",
-  "watch_next": "Did the 45,250 short fill? If so trail behind 4h LHs; 4h close >46,500 kills it. EURUSDT funding still >80% APR -> consider EUR carry. Daily close <43k opens 40.7k.",
-  "news": "No new catalyst; Fed's hawkish Dec projections (more 2027 hikes) remain the headwind.",
-  "actions": []
+  "market_view": "BTC 44,430 keeps grinding lower inside a daily downtrend (d1 RSI 30, -29% 30d). 4h highs step down again (45,457 > 45,039 > 44,863); h4 ema20 has fallen to 45,017. The old 45,250 trigger is now ~1.9 h1 ATR away and its 46,650 stop is wide relative to the new structure, so I re-anchor the same short lower and tighter.",
+  "watch_next": "Did the 45,000 short fill? If filled and price trades below 44,000, move stop to ~45,150 and trail behind 4h lower highs. 4h close above 45,600 kills the idea. Daily close below 43,000 opens 40.7k (consider lowering TP to ~41,000).",
+  "news": "Fed projects two more 2027 hikes (Jan hike ~82% on Polymarket); strong dollar keeps pressure on crypto, alts mixed with LINK/AVAX firmest.",
+  "actions": [
+   {
+    "type": "cancel_order",
+    "symbol": "BTCUSDT",
+    "reason": "Re-anchoring: structure moved lower (new 4h LH 44,863, h4 ema20 45,017); 45,250 trigger too far and stop 46,650 too wide.",
+    "result": "done",
+    "detail": "cancelled 1 order(s)"
+   },
+   {
+    "type": "entry_order",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "trigger": 45000,
+    "stop": 45700,
+    "take_profit": 43150,
+    "risk_pct": 0.01,
+    "expires_hours": 24,
+    "reason": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6.",
+    "invalidation": "4h close above 45,600 (new higher high above 45,457) or alts breaking out with breadth.",
+    "result": "done",
+    "detail": "short 0.0033095 when price goes above 45000 (risk 1.0%, stop 45700.0, target 43150.0, expires in 24h) ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 248.05127,
+ "cash_usd": 248.051405,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -609,13 +631,13 @@
   {
    "symbol": "BTCUSDT",
    "side": "short",
-   "trigger": 45250,
+   "trigger": 45000,
    "direction": "above",
-   "stop": 46650.0,
+   "stop": 45700.0,
    "tp": 43150.0,
-   "qty": 0.0017109,
-   "expires": 1797663122328,
-   "note": "Trend-continuation short: d1 downtrend, rejection at h4 ema50 (46.3-46.5k) confirmed 17 Dec, lower 4h highs. Pullback entry at h4 ema20 / last 4h high 45,040-45,460, stop above the 46,455 rejection high + buffer, TP just above the 43k round-number support. R:R ~1.5."
+   "qty": 0.0033095,
+   "expires": 1797684715592,
+   "note": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6."
   }
  ],
  "balance_warning": false,

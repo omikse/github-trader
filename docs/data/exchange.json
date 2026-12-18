@@ -1,5 +1,5 @@
 {
- "cash": 248.05126972769554,
+ "cash": 248.05140522635935,
  "positions": {},
  "closed": [
   {
@@ -516,21 +516,21 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797597895533,
- "next_id": 137,
+ "last_ms": 1797598315592,
+ "next_id": 138,
  "orders": [
   {
-   "id": "o136",
+   "id": "o137",
    "symbol": "BTCUSDT",
    "side": "short",
-   "qty": 0.0017109,
-   "trigger": 45250,
+   "qty": 0.0033095,
+   "trigger": 45000,
    "direction": "above",
-   "stop": 46650.0,
+   "stop": 45700.0,
    "tp": 43150.0,
-   "placed": 1797576722328,
-   "expires": 1797663122328,
-   "note": "Trend-continuation short: d1 downtrend, rejection at h4 ema50 (46.3-46.5k) confirmed 17 Dec, lower 4h highs. Pullback entry at h4 ema20 / last 4h high 45,040-45,460, stop above the 46,455 rejection high + buffer, TP just above the 43k round-number support. R:R ~1.5."
+   "placed": 1797598315592,
+   "expires": 1797684715592,
+   "note": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6."
   }
  ],
  "order_events": [
@@ -1343,6 +1343,15 @@
    "trigger": 59550,
    "time": 1795287101066,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o136",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 45250,
+   "time": 1797598315592,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -1449,6 +1458,6 @@
  "income": {
   "funding": 0.8234399417224754,
   "carry": -0.6600412463190095,
-  "interest": 1.4590482738931871
+  "interest": 1.4591837725570245
  }
 }
