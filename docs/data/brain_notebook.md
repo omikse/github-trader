@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-18T06:51:08Z)
+# Notebook (updated 2026-12-18T08:51:10Z)
 
 ## Big picture
-- Input 06:42Z (fresh). BTC 44,750. d1 clearly bearish: -29% 30d (64.5k high -> 40.7k low), d1 ema20 49,425 / ema50 58,320, d1 RSI 30. Ranging 43-47.6k for ~2 weeks after the late-Nov crash.
+- Input 08:42Z (fresh). BTC 44,590, drifting quietly 44.4-45.0k. d1 clearly bearish: -29% 30d (64.5k high -> 40.7k low), d1 ema20 49,425 / ema50 58,320, d1 RSI 30. Ranging 43-47.6k for ~2 weeks after the late-Nov crash.
 - 4h: rejection at h4 ema50 happened 17 Dec (high 46,455 -> low 44,276). Lower 4h highs since: 46,455 > 46,180 > 45,457 > 45,039. Price under h4 ema20 45,140; h4 ema50 46,290.
 - Macro: Fed hiked in Dec, projects more 2027 hikes (Jan hike ~83% on Polymarket), strong dollar. Headwind for crypto.
 - Alts: relief bounce faded a bit; funding cooled (WIF 55%, BONK 40%, ADA 29%), LTC/DOT funding negative. LINK strongest (h4 RSI 62), NEAR weakest (-12% 7d, d1 RSI 31).
@@ -21,8 +21,8 @@
 ## Watchlist
 - BTC breakdown: daily close below 43,000 -> short the retest of 43-43.5k, TP 41,000/40,700.
 - Alt crowded-long fade: if BTC drops and a hot-funding alt (WIF, BONK, ADA) rolls over on h4 -> short instead of a second BTC bet (one theme only; don't stack with the BTC short).
-- Carry: nothing clears the bar (WIF 55% fading; meme funding collapses).
-- Prediction markets: checked list. BTC dip-to-40k by Dec 31 at 0.41 = my estimate (~42% touch prob from 3.5% daily vol); Fed Jan hike 0.83 roughly fair given hawkish Fed. No clear edge yet. Revisit Fed market after more Fed speak/data.
+- Carry: EURUSDT funding 126.7% APR at 08:42Z (break-even ~1.7d if it holds). Last EUR carry netted only +0.07 (funding faded). Open EUR carry (~30% equity) only if funding is still >80% APR next session (persistence check). WIF 48% fading; memes collapse fast.
+- Prediction markets: checked 08:42Z. BTC dip-to-42.5k in Dec 0.70 = my ~0.72 touch estimate (no edge). BTC dip-to-40k by Dec 31 at 0.41 = my estimate (~42% touch prob from 3.5% daily vol); Fed Jan hike 0.83 roughly fair given hawkish Fed. No clear edge yet. Revisit Fed market after more Fed speak/data.
 
 ## Lessons
 - Stale input: input 4h+ old -> no market orders; at most resting orders anchored near structure.
@@ -44,6 +44,7 @@
 - None held.
 
 ## Session log
+- 2026-12-18T08:51:10Z | eq 248.05 | Fresh input, BTC 44,590 quiet under h4 ema20. Plan unchanged: kept BTC short entry 45,250 resting. EUR carry on watch.
 - 2026-12-18T06:51:08Z | eq 248.04 (1,031.54 PLN) | Fresh input. 46.4k rejection already happened; lower 4h highs. Placed BTC pullback short entry 45,250 (stop 46,650, TP 43,150, risk 1%, 24h).
 - 2026-12-18T04:51:16Z | eq 248.04 | Trading resumed (calm style). Input 4.2h stale; flat, watch 46.4k rejection short.
 - 2026-12-18T02:51:30Z | eq 248.04 | Experiment was ended; flat, no action.
