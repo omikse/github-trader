@@ -60,7 +60,7 @@ opened and how it closed, and its track record. The notebook is shown on the das
 2. Actions tab → **Trading bot** → Run workflow. The 15-minute schedule keeps a next job queued, so the engine never stops.
 3. Create the Claude scheduled task (every 2 hours) that clones this repo and follows `BRAIN.md`.
 
-To stop: Actions → Trading bot → "…" → Disable workflow. On `END_AT` (21 Nov 2026, 21:00 UTC) the bot
+To stop: Actions → Trading bot → "…" → Disable workflow. On `END_AT` (31 Dec 2030, 21:00 UTC; extended from 21 Nov 2026) the bot
 closes everything and stops trading. To restart from 1,000 PLN, delete `docs/data/state.json`,
 `docs/data/exchange.json`, `docs/data/equity.csv` and `docs/data/decisions.jsonl`.
 
@@ -84,7 +84,7 @@ Everything is in `bot/config.py` and can be overridden with environment variable
 | `MAX_LEVERAGE` | 10 | total position size vs equity |
 | `DAILY_LOSS_LIMIT` | 15% | pause for the rest of the UTC day |
 | `KILL_DRAWDOWN` | 50% | end the experiment |
-| `END_AT` | 2026-11-21T21:00:00Z | close all and stop |
+| `END_AT` | 2030-12-31T21:00:00Z | close all and stop |
 
 ## Files
 

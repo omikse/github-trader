@@ -150,6 +150,7 @@ def main(client=None, brain=None, now=None, fx=None, market=None, light=False, p
             close_side_books(client, pms, pred_markets, "experiment ended", events)
             state["ended"] = iso(now)
     else:
+        state.pop("ended", None)  # END_AT was moved into the future: trading resumes
         halt = guard.check_halts(state, equity, day)
         side = hasattr(client, "s") and (client.s["carry"] or client.s["predictions"])
         if halt and (positions or open_orders(client) or side):

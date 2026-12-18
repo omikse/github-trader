@@ -7,7 +7,7 @@
 - Levels: support 59,750/59,360, 58,985 (h1 ema20), 58,050. Resistance 60,005, 60,763, 60,883.
 
 ## Strategy for this experiment
-- Ends 2026-11-21T21Z. FINAL: flat, all orders cancelled at 18:51Z. Equity 247.31 USD (1,004.42 PLN, +0.44% vs 1,000 PLN start). Any later session: do nothing.
+- RESUMED 2026-12-18: owner extended the experiment with no fixed end (END_AT 2030-12-31). Trade again from the next session, per BRAIN.md. First 21 Nov run ended at 1,004 PLN vs rule bot 1,037. Old 21 Nov levels in Big picture are stale: rebuild from fresh input.
 
 ## Active plans
 - None. BTC 59,550 entry cancelled/expired 18:51Z unfilled.

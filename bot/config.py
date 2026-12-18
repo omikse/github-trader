@@ -9,7 +9,7 @@ def _f(name, default):
 # --- Account -----------------------------------------------------------------
 START_PLN = _f("START_PLN", "1000")          # simulated starting capital
 SYMBOLS = [s.strip() for s in os.getenv("SYMBOLS", "BTCUSDT,ETHUSDT,SOLUSDT,XRPUSDT,DOGEUSDT,ADAUSDT,AVAXUSDT,LINKUSDT,SUIUSDT,PEPEUSDT,WIFUSDT,BONKUSDT,LTCUSDT,DOTUSDT,NEARUSDT,PAXGUSDT,EURUSDT").split(",") if s.strip()]
-END_AT = os.getenv("END_AT", "2026-11-21T21:00:00Z")  # experiment ends, everything is closed
+END_AT = os.getenv("END_AT", "2030-12-31T21:00:00Z")  # experiment ends, everything is closed (extended 2026-12-18: no fixed end)
 
 # --- Brain -------------------------------------------------------------------
 # "session": a Claude scheduled task (on the Claude subscription) writes docs/data/brain_decision.json.

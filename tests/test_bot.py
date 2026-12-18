@@ -370,6 +370,7 @@ def test_session_uses_everything():
     dashboard's live formula (cash + perp P/L + other_value) matches the reported equity."""
     d = fresh_dir()
     config.BRAIN_MODE = "session"
+    config.END_AT = "2026-11-21T21:00:00Z"  # the window this test was written for (market 88 ends after it)
     m = FakeKraken()
     pm = FakePM([gamma("77", "Will the Fed hold rates?", 0.80, 0.82, 2), gamma("88", "Long shot?", 0.05, 0.06, 40)])
     m.now_ms = T0_MS
