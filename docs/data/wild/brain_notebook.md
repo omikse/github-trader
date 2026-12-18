@@ -1,7 +1,8 @@
-# Notebook (updated 2026-12-18T09:21Z)
+# Notebook (updated 2026-12-18T11:22Z)
 
 ## Big picture
-Crypto is in a full bear regime and I am not going to pretend otherwise. (09:21Z: BTC 44.55k, grinding under h1 EMA20 44.98k,
+Crypto is in a full bear regime and I am not going to pretend otherwise. (11:22Z: BTC 44.6k, new 24h low 44,160 printed and bought;
+ETF outflows slowing (-$89M Dec 17 vs -$250-293M Dec 14-15), Fear&Greed 5 for weeks = squeeze fuel, respect it. 2026 low 40,832 (Dec 5).) (09:21Z: BTC 44.55k, grinding under h1 EMA20 44.98k,
 24h low 44,276 holding; h4 RSI 44. Nothing changed, the bear is just loading.) At 07:23Z BTC was 44.8k: -29% in 30d, daily RSI 30, below every EMA
 (d1 EMA20 49.4k, h4 EMA50 46.3k). Lower highs: 50.4k (Dec 9) -> 46.45k (Dec 17). Support: 44.0-44.3k (recent closes/24h low),
 then the 52-week low ~41.0k (Dec crash wick 40.7k on Kraken). Macro is hostile: Fed HIKED to 4.00-4.25% on Dec 9, dots show two
@@ -28,13 +29,14 @@ markets look inconsistent with the Dec low, so stay out of them). Watch for shar
   Cancel if NEAR reclaims 2.45 (h4 EMA50) before triggering.
 
 ## Watchlist
+- ETH relative strength (1442, above h4 EMA20/50, h4 RSI 54) while BTC sags: if BTC squeeze-flips, ETH is the long; if BTC loses 44k, ETH h4 close < 1413 is a lagging short. Not stacked now.
 - BTC breakdown: 4h close < 44,000 -> pyramid short toward 41k (needs BTC position closed first, one per symbol).
 - BTC squeeze flip: daily close > 47,000 -> close shorts, consider long to 50k.
 - LINK relative strength (7.61, 1h RSI 62, above h4 EMAs): long only if BTC holds 44k AND LINK breaks 7.70 with volume; otherwise
   it is a fade candidate at 8.0-8.2 when the bear resumes.
 - WIF funding fell 75% -> 42% APR in 2h: carry idea DEAD unless it is back > 50% APR for two sessions. PEPE 35% APR, same rule.
-- Polymarket: Fed Jan hike 83% (my ~75-80%, no edge yet; revisit after Dec CPI ~Jan 13); BTC 40k by Dec 31 at 0.40 is fair by
-  vol model (~0.38).
+- Polymarket: Fed Jan hike 82% (my ~75-80%, no edge yet; revisit after Dec CPI ~Jan 13); BTC 40k by Dec 31 at 0.41 is fair by
+  vol model (~0.40-0.43). BTC reach 48k Dec 14-20 0.11 vs touch model ~0.15-0.18: near-edge but fights my thesis, skip.
 
 ## Lessons
 - First session, no closed trades yet. Rule to self: thesis first, size second, never a punt.
@@ -47,7 +49,10 @@ markets look inconsistent with the Dec low, so stay out of them). Watch for shar
   Sell early if it trades >= 0.35 (e.g. a soft Friday number). Wrong if Friday (incl. previews) comes in > $160M.
   09:21Z update: previews confirmed record $72-75M, audience score reportedly ~11 pts below Endgame -> weaker walk-ups, supports
   my 340-360 centre (risk is now <340 as much as >360). Mark 0.215 bid / 0.254 ask. Still ~30%: HOLD, the Friday number decides.
+  11:22Z: no Friday estimate yet. Trackers: BOW 395-410M, Variety 400-425M, Disney ~310M; RT 45%/MC 41 (TROS 51% opened 177M).
+  Previews $72-75M were below BOW's $77-92M 'needed for 400M' -> trackers too hot, market's 0.61 on 360-400 still rich. HOLD at 0.227 bid.
 
 ## Session log
+- 2026-12-18 11:22Z | equity $240.23 (996 PLN) | hold all: BTC short +$1.6 at 44.6k, NEAR order resting (2.245 vs 2.205), Avengers 0.227. Checked BTC-above-44k-today (0.74 vs my ~75%), BTC 40k Dec (0.41 vs ~0.43), ETH 1300 wk, BTC 48k wk: no 10-pt edge.
 - 2026-12-18 09:21Z | equity $240.30 (999 PLN) | hold everything: BTC short +$2.3 at 44.55k, NEAR order resting (2.238 vs trigger 2.205), Avengers held; no new edge.
 - 2026-12-18 07:23Z | equity $240.46 (1,000 PLN) | first session: short BTC 8% risk, NEAR breakdown short order 4%, Avengers 340-360 Yes 5%.
