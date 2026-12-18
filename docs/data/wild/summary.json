@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:21:07Z",
+ "updated": "2026-12-18T19:22:07Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,9 +8,9 @@
  "equity_pln": 977.94,
  "return_pct": -1.9,
  "max_drawdown_pct": 6.9,
- "control_pln": 983.62,
+ "control_pln": 983.37,
  "control_trades": 1,
- "hodl_pln": 1020.0,
+ "hodl_pln": 1019.78,
  "spx_pln": 1010.13,
  "positions": [],
  "closed_trades": [
@@ -31,59 +31,30 @@
  ],
  "trade_count": 1,
  "win_rate_pct": 0.0,
- "brain_calls_today": 6,
+ "brain_calls_today": 7,
  "last_decision": {
-  "time": "2026-12-18T17:22:52Z",
+  "time": "2026-12-18T19:22:07Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T17:21:45Z",
+  "decided_at": "2026-12-18T19:21:30Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 237.72,
-  "equity_pln": 985.53,
-  "events": [
-   {
-    "type": "position_closed",
-    "id": "t4",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "qty": 0.0098611,
-    "entry": 44774.76354,
-    "exit": 45522.75,
-    "pnl": -7.8657,
-    "time": 1797611160000,
-    "why": "stop",
-    "opened": 1797578577170,
-    "reason": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support."
-   }
-  ],
-  "market_view": "BTC squeezed to 45.9k, ran my 45.5k short stop, and faded back to 45.25k: a lower high below the 46.45k 24h high in a bear trend (daily RSI 32, under h4 EMA50 46.15k). ETH keeps outperforming at the d1 EMA20. I reload the BTC short higher, at resistance, with the stop beyond the real swing high.",
-  "watch_next": "BTC reaction at 45.9-46.2k (order) or 4h close < 43.7k; ETH break of 1,510; Avengers Friday estimate (Sat) for a new bucket mispricing.",
-  "news": "Avengers: Doomsday record ~$72M+ Thursday previews; latest weekend projection $355-390M (Robbins), no Friday figure yet; Polymarket repriced 340-360 bucket to 0.36.",
+  "equity_usd": 235.89,
+  "equity_pln": 977.94,
+  "events": [],
+  "market_view": "Broad relief bounce: BTC 45.84k (4h +1.1%, current 4h high 45,947) pressing into h4 EMA50 46.17k / h1 EMA200 46.16k, the exact lower-high zone my 45,950 short order waits at. ETH 1,502 coiling under its 1,510 high. SOL leads the bounce (+3% 4h, back above h4 EMA50), so the 'weakest alt breakdown' short is dead.",
+  "watch_next": "Did the BTC 45,950 short fill and how did it react at 46.17k; 4h close > 46.2k cancels it. ETH 1,512 breakout fill. Avengers Friday number (Sat) for a bucket mispricing.",
+  "news": "No fresh crypto-specific catalyst found; macro backdrop still hawkish (Fed hiked Dec 9, Polymarket 0.82 on another Jan hike).",
   "actions": [
    {
-    "type": "predict_sell",
-    "market": "6439062",
-    "reason": "Take profit: bought Yes 340-360 at 0.234, bid now 0.358, above my ~30% estimate and my written sell level 0.35. No Friday number yet to justify holding.",
+    "type": "cancel_order",
+    "symbol": "SOLUSDT",
+    "reason": "SOL is leading the bounce (57.97, +3% 4h, above h4 EMA50 57.15, my 57.5 cancel line); breakdown trigger 52.8 is 9% away and the relative-weakness thesis no longer holds.",
     "result": "done",
-    "detail": "sold at 0.357, P/L +3.28 USD"
-   },
-   {
-    "type": "entry_order",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "trigger": 45950,
-    "stop": 46700,
-    "take_profit": 42800,
-    "risk_pct": 0.05,
-    "expires_hours": 24,
-    "reason": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k).",
-    "invalidation": "BTC 4h close above 46.7k: lower-high structure broken.",
-    "result": "done",
-    "detail": "short 0.0148472 when price goes above 45950 (risk 5.0%, stop 46700.0, target 42800.0, expires in 24h) ok"
+    "detail": "cancelled 1 order(s)"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 235.885815,
+ "cash_usd": 235.885833,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -125,17 +96,6 @@
    "qty": 61.098,
    "expires": 1797751377170,
    "note": "Weakest-coin breakdown short: NEAR -11% 7d, -31% 30d, below h4 EMA20/50, daily RSI 31; losing the 24h low 2.22 opens the 30d low 2.11 and below in a hawkish-Fed bear market."
-  },
-  {
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "trigger": 52.8,
-   "direction": "below",
-   "stop": 55.5,
-   "tp": 47.5,
-   "qty": 4.46908,
-   "expires": 1797772912030,
-   "note": "Pyramid the bear via SOL (cannot add to BTC): SOL at 54.9 sits on its 24h low, below h4 EMA20/50 (55.8/57.1), h1 RSI 38. A break of the 30d low 52.92 is capitulation with no support until ~47.5 (-10%). Only triggers if the leg extends, so it adds size into a winner, not a loser."
   },
   {
    "symbol": "ETHUSDT",
