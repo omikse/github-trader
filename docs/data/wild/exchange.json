@@ -1,11 +1,46 @@
 {
- "cash": 240.46150102881214,
- "positions": {},
+ "cash": 226.99336296776488,
+ "positions": {
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.0098611,
+   "entry": 44774.76354,
+   "stop": 46700.0,
+   "tp": 41300.0,
+   "opened": 1797578577170,
+   "entry_fee": 0.24284063140936168,
+   "mark": 44787.1,
+   "note": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support."
+  }
+ },
  "closed": [],
- "fills": [],
- "last_ms": 1797578217176,
- "next_id": 1,
- "orders": [],
+ "fills": [
+  {
+   "time": 1797578577170,
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0098611,
+   "price": 44774.76354,
+   "fee": 0.24284063140936168
+  }
+ ],
+ "last_ms": 1797578577170,
+ "next_id": 2,
+ "orders": [
+  {
+   "id": "o1",
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "qty": 61.098,
+   "trigger": 2.205,
+   "direction": "below",
+   "stop": 2.36,
+   "tp": 1.95,
+   "placed": 1797578577170,
+   "expires": 1797751377170,
+   "note": "Weakest-coin breakdown short: NEAR -11% 7d, -31% 30d, below h4 EMA20/50, daily RSI 31; losing the 24h low 2.22 opens the 30d low 2.11 and below in a hawkish-Fed bear market."
+  }
+ ],
  "order_events": [],
  "funding_rates": {
   "BTCUSDT": 1.280229166667e-06,
@@ -28,12 +63,26 @@
  },
  "carry": {},
  "carry_closed": [],
- "predictions": {},
+ "predictions": {
+  "6439062": {
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+   "outcome": "Yes",
+   "shares": 51.380769230769225,
+   "entry": 0.234,
+   "cost": 13.22541,
+   "mark": 0.221,
+   "end": "2026-12-20T12:00:00Z",
+   "opened": 1797578577170,
+   "note": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59).",
+   "yes_bid": 0.221,
+   "yes_ask": 0.234
+  }
+ },
  "pred_closed": [],
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.0,
   "carry": 0.0,
-  "interest": 0.0015010288122480652
+  "interest": 0.0016135991744086733
  }
 }
