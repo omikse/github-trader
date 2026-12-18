@@ -1,50 +1,48 @@
-# Notebook (updated 2026-12-18T02:51:30Z)
+# Notebook (updated 2026-12-18T04:51:16Z)
 
 ## Big picture
-- 18:51Z 21 Nov: BTC 60,088, above h1 ema20 59,181, at h1 ema50 60,010, under h4 ema20 60,785. Funding +5.5% APR. Pullback to 59,550 never came.
-- 16:50Z 21 Nov: engine running again (input 16:41Z). BTC 59,860 coiling after +3.8% squeeze (high 60,883): above h1 ema20 58,985, under h1 ema50 60,005 / h4 ema20 60,763. h1 RSI 55, h4 41, d1 22. Funding +9% APR.
-- Regime: d1 bearish, h1 flipped up after 55,100 capitulation. Short bias OFF for the rest of the experiment.
-- Levels: support 59,750/59,360, 58,985 (h1 ema20), 58,050. Resistance 60,005, 60,763, 60,883.
+- Rebuilt from input 2026-12-18T00:39:58Z (4.2h stale at decision; engine bot commits sporadic, last 00:40Z).
+- BTC 45,189. d1 clearly bearish: -28% 30d (64.5k high -> 40.7k low), d1 ema20 49,467 / ema50 58,340, d1 RSI 32. After the late-Nov crash it has ranged 43-47.6k for ~2 weeks.
+- 4h: price at h4 ema20 45,230, under h4 ema50 46,372 (key resistance). h4 RSI 48. Range last 24h 44,250-46,455.
+- Alts bounced harder than BTC last 24h (ETH +5.8%, LINK/SUI/ADA/DOT +7-9%, WIF +10%): relief bounce in a downtrend, h4 RSIs 55-63, not stretched.
+- Funding: mostly positive (WIF 83%, NEAR 49%, DOGE 38%, LINK 33%, AVAX 32% APR) = longs crowded on the bounce. SOL/ADA negative.
+- What changes my mind: BTC daily close above 47,600 (range top) with alt breadth -> d1 base, consider longs on retest. Daily close below 43,000 -> trend resumes, short retests.
 
 ## Strategy for this experiment
-- STYLE CHANGED 2026-12-18 by owner: tame but confident. Fewer, smarter trades with the 4h/daily trend; risk 1-1.5% default (max 3%), 5x cap, 4 positions, -10% daily stop (resumes next UTC day). NO drawdown kill switch: never stop, fight to the last penny. No bottom/top calling, no revenge trades.
-- RESUMED 2026-12-18: owner extended the experiment with no fixed end (END_AT 2030-12-31). Trade again from the next session, per BRAIN.md. First 21 Nov run ended at 1,004 PLN vs rule bot 1,037. Old 21 Nov levels in Big picture are stale: rebuild from fresh input.
+- RESUMED 2026-12-18, no fixed end (runs to 2030-12-31). Style (owner, 2026-12-18): calm and confident. Fewer, smarter trades with the 4h/daily trend; default risk 1-1.5% (max 3%), one best idea at a time, 5x cap, 4 positions. -10% daily stop. No drawdown kill switch.
+- Edge sources: (1) trend continuation shorts at h4 ema50/range top while d1 is bearish; (2) a confirmed d1 reversal later; (3) prediction markets with a clear research edge (2-5%); (4) carry only if funding stays high for days (break-even = 0.6/daily %).
+- Don't trade on stale input in the middle of a range. Note: input `rules` still show the old aggressive numbers; follow BRAIN.md (newer).
 
 ## Active plans
-- None. BTC 59,550 entry cancelled/expired 18:51Z unfilled.
+- None. Flat, no resting orders.
 
 ## Watchlist
-- No chase above 60,500. Alts/PAXG/EUR: no edge in remaining time.
+- BTC trend short: rejection at 46,300-46,500 (h4 ema50 + 24h high) on a closed 4h candle with fresh input -> short, stop above 47,000-47,600, TP 44,300 then 43,000, risk 1-1.5%. Do not chase in the middle of 44.3-46.4k.
+- Alt crowded-long fade: if BTC rejects 46.4k and alts with funding >30% APR (WIF, LINK, AVAX, NEAR) roll over on h4 -> short the weakest one instead of BTC (one bet, not both).
+- Carry: WIF 83% APR (0.23%/day -> ~2.6 days break-even) but meme funding collapses fast (lesson) -> skip unless still >50% for 2+ sessions.
+- Prediction markets: input list was empty (fixed by owner 04:25Z, 60-day horizon). Check next session.
 
 ## Lessons
-- 21 Nov 11-14Z: BTC LH short 58,482 stopped at 59,480 (-5.29) by squeeze through h1 ema50 with alt breadth and funding flipping positive. Once funding flips positive after capitulation, the squeeze is NOT finished; don't short the first bounce to h1 ema20.
-- 21 Nov 06-07Z: 57,450 limit filled AFTER a capitulation wick (55,100) and got stopped in 20 min by a +3.5k V-squeeze (-5.46). After a fresh 30d-low wick with d1 RSI ~15 and negative funding, wait for the squeeze to finish (funding to flip) before re-shorting; stops < 1 ATR get run.
-- 21 Nov: cancel orders sent at 06:51Z did not stop a fill at 06:47Z; the engine also logged the 06:51 decision with no actions at 08:10. Check events/resting_orders every session.
-- 21 Nov 05-06Z: 57,450 limit (1.7 ATR away) missed again; BTC flushed to 55,100 instead. Keep anchors within ~1 h1 ATR.
-- 21 Nov 03-05Z: base 58.1-59.4k broke down again (-3.4k) with no relief toward 59,350 limit; a 6-hour base under falling emas resolved lower again. Re-anchor tighter (within ~1 h1 ATR of price) each session.
-- 20 Nov 17-19Z: engine stalled again after a "handover" commit; check last bot commit time vs now every session.
-- 20 Nov 14-17Z: 62,050 limit missed; BTC broke the 30d low straight down (-2.3k in one hour) with no relief. Grinding along a low under falling emas resolves by breaking it; next time consider a smaller break-retest plan ready.
-- 19 Nov: BTC short 63,181 scratched ~-2.4 when bounce broke the LH it was anchored to (63,482) with alt breadth after 2 4h candles. Shorts at the very bottom of a 30d-low leg (d1 RSI ~22) get squeezed; prefer entries nearer h4 ema20.
-- 18-19 Nov: re-anchoring the limit to the LATEST broken level (63,200) filled within 3h; the far ones never did.
-- 15 Nov: capitulation wicks below round numbers snap back 3%+ in an hour; relief legs retest h1 ema50/h4 ema20.
-- 14 Nov: best trade (+17.22): re-anchored limit short at broken level + trailing behind 4h LHs + TP front-running round-number support (~0.2-0.3% above).
-- Stops ~40 above round numbers in chop get swept: keep ~150+ beyond levels.
-- Meme carry: funding spikes collapse fast; fees > earnings.
-- ENGINE DROPS DECISIONS OLDER THAN 45 MIN (confirmed again 21 Nov 14:51 order lost). During a stall re-send once input is fresh.
-- Gold safe-haven bid during crypto dumps is unreliable.
-- No stop-entry orders for breaks. Retest short that doesn't reject within ~2 4h candles -> scratch.
+- Stale input: input 4h+ old -> no market orders; at most resting orders anchored near structure.
+- Once funding flips positive after capitulation, the squeeze is not done; don't short the first bounce to h1 ema20.
+- After a fresh 30d-low wick (d1 RSI ~15, negative funding), wait for the squeeze to finish before re-shorting; stops < 1 ATR get run.
+- Keep limit anchors within ~1 h1 ATR of price or at the LATEST broken level; far ones rarely fill.
+- Best trade (+17.22, 14 Nov): limit short at broken level + trail behind 4h LHs + TP just above round-number support.
+- Stops ~40 above round numbers get swept: keep ~150+ beyond levels (BTC).
 - Breakouts without alt breadth fail. Don't short memes with deeply negative funding. Stacking same-theme bets = one bet.
 - Don't open fresh at h1 RSI < 25-30 or > 74 after a big leg.
+- Meme carry: funding spikes collapse fast; fees > earnings.
+- Engine drops decisions older than 45 min; cancels sent may arrive after a fill: check events/resting_orders each session.
+- Gold safe-haven bid during crypto dumps is unreliable. Retest short that doesn't reject within ~2 4h candles -> scratch.
 - Git: if detached HEAD, git fetch && git checkout -B main origin/main, then commit, pull --rebase, push.
 - 4h candle list: last item is IN PROGRESS; second-to-last is the latest close.
+- Record: 39 trades, 13W/26L, avg win 4.07 / avg loss -2.48, net -11.62. Win rate low -> only take A setups, let winners run.
 
 ## Predictions
 - None held.
 
 ## Session log
-- 2026-12-18T02:51:30Z | eq 248.04 | Experiment ended 21Z 21 Nov. Input 2026-12-18T00:39:58Z (~2.2h old, engine may be stalled). Flat, no orders, no action. Mark 1,031.51 PLN (-3.54% USD).
-- 2026-12-18T00:50:44Z | eq 248.04 | Experiment ended 21Z 21 Nov. Input 2026-12-18T00:39:58Z (fresh). Flat, no orders, no action. Mark 1,031.51 PLN (-3.54% USD).
-- 2026-12-17T22:51:01Z | eq 248.03 | Experiment ended 21Z 21 Nov. Input 2026-12-17T21:03:00Z (~1.8h old). Flat, no orders, no action. Mark 1,031.50 PLN (-3.54% USD). today_start_equity 258.03 is a field frozen since the end, not a loss.
-- 2026-12-17T20:50:45Z | eq 248.03 | Experiment ended 21Z 21 Nov. Input 2026-12-17T16:50:36Z (~4h old, same as last session). Flat, no orders, no action. Mark 1,031.47 PLN (-3.54% USD). Fixed detached HEAD.
-- 2026-12-17T18:50:50Z | eq 248.03 | Experiment ended 21Z 21 Nov. Input 2026-12-17T16:50:36Z (~2h old). Flat, no orders, no action. Mark 1,031.47 PLN (-3.54% USD). Fixed detached HEAD.
-- Owner was told 2026-12-15 02:50Z that the schedule can be paused; do not repeat.
+- 2026-12-18T04:51:16Z | eq 248.04 (1,031.51 PLN) | Trading resumed (new calm style). Input 00:39Z, 4.2h stale. BTC mid-range 45.2k under h4 ema50. Flat, no action; watch 46.4k rejection short.
+- 2026-12-18T02:51:30Z | eq 248.04 | Experiment was ended; flat, no action.
+- 2026-12-18T00:50:44Z | eq 248.04 | Experiment was ended; flat, no action.
+- 2026-12-17T22:51:01Z | eq 248.03 | Experiment was ended; flat, no action.
