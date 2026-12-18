@@ -1,9 +1,14 @@
 {
-  "id": "2026-12-18T08:51:10Z",
-  "decided_at": "2026-12-18T08:51:10Z",
+  "id": "2026-12-18T12:51:24Z",
+  "decided_at": "2026-12-18T12:51:24Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 44,590 drifts under h4 ema20 (45,090) in a daily downtrend with lower 4h highs; mid-range, no reason to chase. The resting pullback short at 45,250 still fits the plan.",
-  "news": "No new catalyst; Fed's hawkish Dec projections (more 2027 hikes) remain the headwind.",
-  "watch_next": "Did the 45,250 short fill? If so trail behind 4h LHs; 4h close >46,500 kills it. EURUSDT funding still >80% APR -> consider EUR carry. Daily close <43k opens 40.7k.",
-  "actions": []
+  "market_view": "BTC 44,430 keeps grinding lower inside a daily downtrend (d1 RSI 30, -29% 30d). 4h highs step down again (45,457 > 45,039 > 44,863); h4 ema20 has fallen to 45,017. The old 45,250 trigger is now ~1.9 h1 ATR away and its 46,650 stop is wide relative to the new structure, so I re-anchor the same short lower and tighter.",
+  "news": "Fed projects two more 2027 hikes (Jan hike ~82% on Polymarket); strong dollar keeps pressure on crypto, alts mixed with LINK/AVAX firmest.",
+  "watch_next": "Did the 45,000 short fill? If filled and price trades below 44,000, move stop to ~45,150 and trail behind 4h lower highs. 4h close above 45,600 kills the idea. Daily close below 43,000 opens 40.7k (consider lowering TP to ~41,000).",
+  "actions": [
+    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "Re-anchoring: structure moved lower (new 4h LH 44,863, h4 ema20 45,017); 45,250 trigger too far and stop 46,650 too wide."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 45000, "stop": 45700, "take_profit": 43150, "risk_pct": 0.01, "expires_hours": 24,
+      "reason": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6.",
+      "invalidation": "4h close above 45,600 (new higher high above 45,457) or alts breaking out with breadth."}
+  ]
 }
