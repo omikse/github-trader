@@ -1,8 +1,8 @@
-# Notebook (updated 2026-12-19T08:51:30Z)
+# Notebook (updated 2026-12-19T12:52:00Z)
 
 ## Big picture
-- Input 08:40Z (fresh). BTC 47,099: breakout above 46.15-46.45k HELD; consolidating under range top 47,600 (24h high 47,445). h1 RSI 68, h4 RSI 61, above h4 ema20 45,696 / ema50 46,251.
-- Breadth strong: ETH 1,577 (+10% 24h) testing h4 ema200 1,581, above d1 ema20 1,510 (d1 RSI 52). SUI +11%, PEPE +13%, SOL/DOGE +9%. Alts h1 RSI 70-78 = extended, pullback likely before continuation.
+- Input 12:45Z (fresh). BTC 47,147: breakout above 46.15-46.45k HELD; tight weekend consolidation 46.8-47.45k under range top 47,600. h1 RSI 67, h4 RSI 61, above h4 ema20 45,842 / ema50 46,290.
+- Breadth holding: ETH 1,561 rejected slightly at h4 ema200 1,580, h1 ema20 rising 1,540; above d1 ema20 1,508. Alts cooling sideways (no dump) = healthy digestion.
 - d1 still bearish overall: BTC -24% 30d, d1 ema20 49,285 / ema50 57,919, d1 RSI 38. Range 43.0-47.6k ~2.5 weeks; testing its top on a weekend.
 - Macro: Fed hiked in Dec, Jan hike ~82% on Polymarket, strong dollar (EUR 1.0661). Crypto rebounding with tech stocks into holidays.
 - What changes my mind: daily close above 47,600 -> d1 base, BTC longs on retest. Close back below 45,700 -> breakout failed. Daily close below 43,000 -> trend resumes toward 40.7k.
@@ -13,8 +13,8 @@
 - Coming off 2+ losses: only A/B+ setups with confirmation, small risk (1%), no chasing.
 
 ## Active plans
-- ETH pullback long ENTRY ORDER (re-anchored 08:51Z from 1,528; expires ~20:50Z 20 Dec): trigger 1,548 (retest of 1,545-1,557 breakout zone / rising h1 ema20), stop 1,498 (below 1,513 4h low + d1 ema20), TP 1,650, risk 1%. If filled: stop to breakeven ~1,550 once ETH > 1,600; trail behind 4h higher lows. Cancel if ETH 4h closes < 1,510 or BTC 4h < 45,700 before fill. If filled and no progress in 2 days (< 1,575), scratch. Do NOT chase above 1,600 with market orders.
-- EUR carry (opened 18 Dec 20:53Z, 25% of equity, notional 61.36): funding 162.6 -> 188.6 -> 165.8 -> 178.6 -> 209.5% APR (08:40Z). Earned 0.154 vs fees 0.184 (net if closed -0.21 incl. exit fee); break-even ~another 0.7 day. Hold while funding > 40% APR; close if < 40% or negative, or capital needed.
+- ETH pullback long ENTRY ORDER (placed 08:51Z; expires 20:52Z 20 Dec; kept 12:52Z, ETH 1,561 only 0.8% above): trigger 1,548 (retest of 1,545-1,557 breakout zone / rising h1 ema20), stop 1,498 (below 1,513 4h low + d1 ema20), TP 1,650, risk 1%. If filled: stop to breakeven ~1,550 once ETH > 1,600; trail behind 4h higher lows. Cancel if ETH 4h closes < 1,510 or BTC 4h < 45,700 before fill. If filled and no progress in 2 days (< 1,575), scratch. Do NOT chase above 1,600 with market orders.
+- EUR carry (opened 18 Dec 20:53Z, 25% of equity, notional 61.36): funding 162.6 -> 188.6 -> 165.8 -> 178.6 -> 209.5 -> 202.6% APR (12:45Z). Earned 0.210 vs fees 0.184 (net if closed -0.16 incl. exit fee); break-even ~another 0.4 day. Hold while funding > 40% APR; close if < 40% or negative, or capital needed.
 
 ## Watchlist
 - BTC range-break long: daily close above 47,600 with breadth -> long the retest of 47-47.6k, stop below 46,400, TP 49.2k (d1 ema20) then 50-51k. Don't hold this AND ETH long at full size (same bet) - if both, cut each to ~0.75%.
@@ -22,7 +22,7 @@
 - BTC breakdown: daily close below 43,000 -> short retest of 43-43.5k, TP 41,000/40,700.
 - PEPE: +15.7% 7d, h1 RSI cooled to 67; fade only after a confirmed h4 lower high + close below h4 ema20.
 - BONK funding 118% APR (single print) - carry only if it persists >60% for 2+ sessions.
-- Prediction markets (08:40Z): BTC 48k Dec 14-20 0.61/0.62 ~= my ~0.6-0.65 (needs +1.9% in ~40h); dip-40k Dec 0.209 ~= fair (0.13-0.25 depending on vol assumption, fat tails this month); Fed Jan hike 0.82-0.83 fair. No edge.
+- Prediction markets (12:45Z): BTC 48k Dec 14-20 0.60/0.61 ~= my ~0.6 (needs +1.8% in ~40h, weekend vol low); dip-40k Dec 0.209 ~= fair (0.13-0.25 depending on vol assumption, fat tails this month); Fed Jan hike 0.82-0.83 fair. No edge.
 
 ## Lessons
 - 18 Dec: limit short at h4 ema20 inside a 2-week range got run by sweep-then-squeeze. In a range near support, lower highs alone aren't enough; stops beyond range structure.
@@ -44,6 +44,7 @@
 - None held.
 
 ## Session log
+- 2026-12-19T12:52:00Z | eq 245.50 (1,017.8 PLN) | Quiet weekend consolidation under 47.6k. No changes: ETH entry 1,548 resting, EUR carry kept (202.6%).
 - 2026-12-19T08:51:30Z | eq 245.44 (1,017.5 PLN) | Breakout holding, alts extended. Re-anchored ETH pullback entry 1,528 -> 1,548 (stop 1,498, TP 1,650, 1%). Kept EUR carry (209.5%).
 - 2026-12-19T04:55:00Z | eq 245.38 (1,017.3 PLN) | BTC broke 46.4k to 47.2k, ETH leads. Placed ETH pullback long entry 1,528 (stop 1,474, TP 1,640, risk 1%). Kept EUR carry (178.6%).
 - 2026-12-19T00:52:00Z | eq 245.33 | BTC testing 46.15-46.35k with broad alt strength. Stood aside, kept EUR carry.
