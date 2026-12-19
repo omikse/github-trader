@@ -1,5 +1,5 @@
 {
- "cash": 245.37973472046693,
+ "cash": 245.3798496247911,
  "positions": {},
  "closed": [
   {
@@ -529,9 +529,23 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797655439363,
- "next_id": 139,
- "orders": [],
+ "last_ms": 1797655919526,
+ "next_id": 140,
+ "orders": [
+  {
+   "id": "o139",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.044069,
+   "trigger": 1528,
+   "direction": "below",
+   "stop": 1474.0,
+   "tp": 1640.0,
+   "placed": 1797655919526,
+   "expires": 1797742319526,
+   "note": "Trend-continuation pullback buy: ETH is the breadth leader, h4 above ema20/50 (1,463/1,451), reclaimed d1 ema20 1,508 and broke the 1,537 4h high. Buy the retest of the broken 1,530s instead of chasing h1 RSI 73. Stop 1,474 below the h1 ema50/prior 4h lows, TP 1,640 (~2R, beyond h4 ema200 1,583)."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -1475,6 +1489,6 @@
  "income": {
   "funding": 0.8230302242069444,
   "carry": -0.7450092833364398,
-  "interest": 1.4749527728017178
+  "interest": 1.4750676771259115
  }
 }
