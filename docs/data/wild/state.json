@@ -26,16 +26,28 @@
    "reason": "Bear trend short: daily RSI 30, price below d1 EMA20 49.4k and h4 EMA50 46.3k, lower highs 50.4k->46.45k, bounce rejected under h4 EMA20 45.1k; hawkish Fed (hike + 2 more dotted) and 4 straight days of spot ETF outflows. Target the 41k 52-week-low support."
   }
  ],
- "last_closed_check_ms": 1797640170046,
+ "last_closed_check_ms": 1797640650144,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
-  "o6:filled"
+  "o6:filled",
+  "o7:filled"
  ],
  "day": "2026-12-19",
  "day_start_equity": 239.67736248998006,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_filled",
+   "id": "o7",
+   "symbol": "LINKUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 7.9,
+   "time": 1797640200000,
+   "detail": "filled at 7.90237"
+  }
+ ],
  "control": {
   "equity": 237.44775000210993,
   "pos": {
@@ -48,9 +60,9 @@
   "trades": 1,
   "wins": 0
  },
- "last_btc": 45751.6,
+ "last_btc": 46046.3,
  "spx_start": 7196.60009765625,
- "spx_at": 1797639304.4402766,
+ "spx_at": 1797640505.171268,
  "spx_last": 7301.33,
  "last_decision_id": "2026-12-18T23:21:25Z"
 }
