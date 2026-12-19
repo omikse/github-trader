@@ -1,15 +1,16 @@
 {
-  "id": "2026-12-19T05:22:30Z",
-  "decided_at": "2026-12-19T05:22:30Z",
+  "id": "2026-12-19T07:21:30Z",
+  "decided_at": "2026-12-19T07:21:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "Squeeze is pausing, not failing: BTC 46,850 holding above h4 EMA50 46.2k after the 47,230 high, alts stretched (h1 RSI ~70) and ETH funding flipped to +23% APR. Ride ETH/LINK with tighter trails, let the 47,300 breakout order catch continuation.",
-  "news": "Short squeeze liquidated >$100M of shorts with ETH leading; BTC ETFs -$1.15B over six sessions vs ETH ETFs +$49M; Putin signed a 5th 2026 decree raising authorized troop strength (not a mobilization), pushing the Polymarket mobilization market to ~0.19.",
-  "watch_next": "BTC 47,300 fill vs 4h close < 46,200; ETH > 1,600 -> stop 1,555; LINK > 8.20 -> stop 7.85; mobilization NO toward 0.93; BONK funding > 50% for carry.",
+  "market_view": "Squeeze is digesting, not reversing: BTC 47,040 coiled 46.76k-47.17k for 8h under the 47,230 high, h4 above EMA50 46.2k. Alts uniformly stretched (h1 RSI 69-76), ETH leader at 1,564 near its 1,577 high with funding +20% APR = crowd arriving.",
+  "news": "No new market-moving crypto/macro headline found; nothing new on a Russian mobilization announcement (only older reservist/conscription decrees).",
+  "watch_next": "BTC 47,300 fill vs 4h close < 46,200; ETH > 1,600 -> stop 1,555; LINK > 8.20 -> stop 7.85 or time stop Dec 21; SUI breakout leader with flat funding; mobilization NO toward 0.93.",
   "actions": [
-    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1528, "take_profit": 1620,
-      "reason": "ETH funding flipped from -3% to +23% APR (longs crowded) and h1 RSI 70 while it consolidates 1,547-1,562; trail stop from 1,515 to 1,528, ~1 h1 ATR under the consolidation low, locking ~+$3.7 while keeping room to 1,620."},
-    {"type": "predict", "market": "3860600", "outcome": "No", "stake_pct": 0.08,
-      "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
-      "invalidation": "An official decree or Kremlin announcement calling up reservists / declaring mobilization, or credible reporting that resolution will count the troop-strength decree."}
+    {
+      "type": "move_stop",
+      "symbol": "ETHUSDT",
+      "stop": 1540,
+      "reason": "ETH h1 RSI 73 and funding +20% APR (longs crowded) while it ranges 1,554-1,566 under the 1,577 high; trail stop 1,528 -> 1,540, just under the 6h consolidation lows (~1,547) minus noise, locking ~+$6.7 and keeping room to TP 1,620."
+    }
   ]
 }
