@@ -1,9 +1,18 @@
 {
-  "id": "2026-12-19T12:52:00Z",
-  "decided_at": "2026-12-19T12:52:00Z",
+  "id": "2026-12-19T16:52:00Z",
+  "decided_at": "2026-12-19T16:52:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 47.1k holding its breakout above 46.4k in a tight weekend range under 47.6k range top; alts digesting yesterday's +9-13% sideways. d1 still bearish, so I want either a pullback entry or a daily close above 47.6k.",
+  "market_view": "BTC 47,155 coiling in a tight 47.0-47.45k weekend box just under range top 47.6k; breakout above 46.4k holding with alts quietly firm. No clean new perp setup; ETH pullback entry at 1,548 stays resting.",
   "news": "",
-  "watch_next": "ETH pullback order at 1,548 filling (then manage); BTC daily close vs 47,600 (long retest) or 4h close below 45,700 (failed breakout); EUR funding staying >40% APR.",
-  "actions": []
+  "watch_next": "ETH fill at 1,548 (manage per plan); BTC daily close vs 47,600; EUR funding vs 40% APR; sell the BTC-48k NO if it reaches ~0.50 or cut on a 47.6k breakout.",
+  "actions": [
+    {
+      "type": "predict",
+      "market": "7819998",
+      "outcome": "No",
+      "stake_pct": 0.02,
+      "reason": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair.",
+      "invalidation": "BTC breaks and holds above 47,600 with volume/breadth: touch odds jump, cut the NO."
+    }
+  ]
 }
