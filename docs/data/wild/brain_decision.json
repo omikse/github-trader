@@ -1,13 +1,12 @@
 {
-  "id": "2026-12-18T23:21:25Z",
-  "decided_at": "2026-12-18T23:21:25Z",
+  "id": "2026-12-19T01:22:00Z",
+  "decided_at": "2026-12-19T01:22:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "Both resting orders filled: long ETH 1,512 and short BTC 45,936, both green. BTC's wick to 46,178 was rejected under the h4 EMA50, another lower high in a bear trend, while ETH leads above its d1 EMA20. Long ETH vs short BTC is working, and I'm adding a LINK breakout order on relative strength.",
-  "news": "Deadline's Friday estimate for Avengers: Doomsday is a $360-380M domestic opening after record $75M previews, around the $360M bar. The Fed's hawkish 2027 path still weighs on BTC.",
-  "watch_next": "Whether BTC holds under 46.2k into the daily close (4h close > 46.4k = close the short). Can ETH hold 1,500? Does LINK break 7.86? The Saturday Avengers weekend estimate: sell under $358M.",
+  "market_view": "Broad Friday-night relief bounce: BTC 46,279 (+2.5% 24h) is pressing the 46.44k-46.7k lower-high/h4 EMA50 zone; ETH leads (+6.7% 24h, tagged 1,567) and LINK broke out (+11.7% 7d). Long ETH+LINK vs short BTC is working as a pair (+$4.4 net).",
+  "news": "No fresh crypto catalyst found; Avengers: Doomsday $75M record previews, Boxoffice Pro $370-400M and Deadline $360-380M opening vs the $360M bar.",
+  "watch_next": "BTC 04:00Z 4h close vs 46,400 (close short if above); ETH > 1,600 -> stop 1,550; LINK > 8.20 -> stop 7.85; Saturday Doomsday estimates vs $358M.",
   "actions": [
-    {"type": "entry_order", "symbol": "LINKUSDT", "side": "long", "trigger": 7.90, "stop": 7.55, "take_profit": 8.70, "risk_pct": 0.04, "expires_hours": 24,
-      "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-      "invalidation": "LINK loses 7.40 (h4 EMA20) before triggering, or a fill fails back under 7.55."}
+    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1500, "take_profit": 1620, "reason": "Plan trigger hit: ETH traded 1,567 (> 1,560), so stop to 1,500 just above entry-zone/h1 EMA20 ~1,491, ~2 ATR below price. Locks the trade near breakeven while it runs to 1,620."},
+    {"type": "cancel_order", "symbol": "NEARUSDT", "reason": "Breakdown thesis is stale: NEAR bounced +6% to a 24h high 2.39 with the market and is no longer the weak alt; trigger 2.205 is 8% away. Lesson: re-check relative strength, don't leave stale breakdown orders."}
   ]
 }
