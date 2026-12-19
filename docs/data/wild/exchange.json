@@ -1,5 +1,5 @@
 {
- "cash": 205.04104899346692,
+ "cash": 205.04106367576605,
  "positions": {
   "LINKUSDT": {
    "side": "long",
@@ -9,7 +9,7 @@
    "tp": 8.7,
    "opened": 1797640200000,
    "entry_fee": 0.11754360500575002,
-   "mark": 7.90568,
+   "mark": 7.90802,
    "note": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
   },
   "NEARUSDT": {
@@ -20,7 +20,7 @@
    "tp": 2.22,
    "opened": 1797701160000,
    "entry_fee": 0.11608345251360001,
-   "mark": 2.3829,
+   "mark": 2.3817,
    "note": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf."
   }
  },
@@ -88,9 +88,36 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797708108310,
- "next_id": 14,
- "orders": [],
+ "last_ms": 1797708168401,
+ "next_id": 16,
+ "orders": [
+  {
+   "id": "o14",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.012974399999999999,
+   "trigger": 46150,
+   "direction": "below",
+   "stop": 46950.0,
+   "tp": 44000.0,
+   "placed": 1797708168401,
+   "expires": 1797837768401,
+   "note": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
+  },
+  {
+   "id": "o15",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.197989,
+   "trigger": 1592,
+   "direction": "above",
+   "stop": 1538.0,
+   "tp": 1700.0,
+   "placed": 1797708168401,
+   "expires": 1797837768401,
+   "note": "ETH/BTC rotation leg resumes: a break of the 1,588.5 24h high with ETH +5.9% 7d vs BTC -1.6%, above d1 EMA20 1,507 and h4 EMA20/50 (1,488/1,463), h4 RSI 63. Room to 1,650-1,700. Stop below today's 1,539 stop-out low."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -228,6 +255,6 @@
  "income": {
   "funding": -0.22112856386119276,
   "carry": 0.0,
-  "interest": 0.03400921072277543
+  "interest": 0.03402389302191424
  }
 }
