@@ -1,12 +1,16 @@
 {
-  "id": "2026-12-19T01:22:00Z",
-  "decided_at": "2026-12-19T01:22:00Z",
+  "id": "2026-12-19T03:22:00Z",
+  "decided_at": "2026-12-19T03:22:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "Broad Friday-night relief bounce: BTC 46,279 (+2.5% 24h) is pressing the 46.44k-46.7k lower-high/h4 EMA50 zone; ETH leads (+6.7% 24h, tagged 1,567) and LINK broke out (+11.7% 7d). Long ETH+LINK vs short BTC is working as a pair (+$4.4 net).",
-  "news": "No fresh crypto catalyst found; Avengers: Doomsday $75M record previews, Boxoffice Pro $370-400M and Deadline $360-380M opening vs the $360M bar.",
-  "watch_next": "BTC 04:00Z 4h close vs 46,400 (close short if above); ETH > 1,600 -> stop 1,550; LINK > 8.20 -> stop 7.85; Saturday Doomsday estimates vs $358M.",
+  "market_view": "Short squeeze: BTC ripped through the 46.45k lower high to 47,230 (stopped my short at 46,723) and the 4h closed 46,700 above h4 EMA50 46.17k. Whole board green, ETH leads (+9% 24h, 1,555), LINK 8.01. Bear structure is cracked; I trade with the squeeze now, not against it.",
+  "news": "~$100M+ of shorts liquidated as BTC reclaimed 46k and ETH 1,475+; Doomsday has record $75M previews but the lowest RT score in MCU history, tracking $360-380M vs the $360M bar.",
+  "watch_next": "BTC 47,300 breakout fill and the daily close vs 47k; ETH > 1,600 -> stop 1,550; LINK > 8.20 -> stop 7.85; Doomsday Friday/Saturday estimates (no longer held).",
   "actions": [
-    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1500, "take_profit": 1620, "reason": "Plan trigger hit: ETH traded 1,567 (> 1,560), so stop to 1,500 just above entry-zone/h1 EMA20 ~1,491, ~2 ATR below price. Locks the trade near breakeven while it runs to 1,620."},
-    {"type": "cancel_order", "symbol": "NEARUSDT", "reason": "Breakdown thesis is stale: NEAR bounced +6% to a 24h high 2.39 with the market and is no longer the weak alt; trigger 2.205 is 8% away. Lesson: re-check relative strength, don't leave stale breakdown orders."}
+    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1515, "take_profit": 1620, "reason": "Lock the trade: stop above entry 1,512 and below the 1,528 hourly close shelf, ~1.5 h1 ATR under price. ETH +$10 cannot become a loser."},
+    {"type": "move_stop", "symbol": "LINKUSDT", "stop": 7.76, "take_profit": 8.70, "reason": "Cut risk from ~4% to ~1.1%: stop under the 7.78-7.83 hourly closes that launched the breakout above 7.86."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 47300, "stop": 46200, "take_profit": 49200, "risk_pct": 0.05, "expires_hours": 24,
+      "reason": "Squeeze continuation: lower-high series 50.4k->46.45k is broken, 4h closed above h4 EMA50 46.17k, shorts are getting liquidated. A trade above the 47,230 24h high = new leg to the d1 EMA20 49.2k (next real resistance). Stop 46.2k below the breakout candle body / h4 EMA50.",
+      "invalidation": "Rejection back under 46.2k (h4 EMA50) = squeeze over, bear trend resumes."},
+    {"type": "predict_sell", "market": "678447", "reason": "Take profit at my estimate: bid 0.67 vs my ~65% (median tracking $360-380M vs the $360M bar, <$400M at 0.96, plus lowest-ever MCU RT score = back-half risk). Bought 0.50, +~$3.4. Lesson: sell at estimate, recycle."}
   ]
 }
