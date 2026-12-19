@@ -1,54 +1,52 @@
-# Notebook (updated 2026-12-19T17:21Z)
+# Notebook (updated 2026-12-19T19:22Z)
 
 ## Big picture
-Regime: bear (-24% 30d, d1 RSI 38, Fed hiked Dec 9, Polymarket 0.83 Jan hike) interrupted by Friday's SHORT SQUEEZE that broke the lower-high series (50.4k -> 46.45k).
-17:10Z: BTC 46,976, the 12h coil (46.76k-47.45k) is rolling over: last 4h red, low 46,926, h1 RSI 60 (from 69). Still above h4 EMA50 46.3k.
-Levels: resistance 47.45k (24h high), d1 EMA20 49.27k, 50.4k. Support 46.76k (range low), 46.3k (h4 EMA50), 45.95k (h4 EMA20), 45.4k, 43.8k.
-ETH 1,555 (high 1,588, h1 EMA20 1,548), LINK 7.94 (high 8.08), SOL 60.0 (high 60.66, d1 EMA20 60.74), SUI 0.599 (fading, funding 56%), NEAR 2.365 (1% above trap, below h4 EMA50 2.42).
-Funding hot everywhere: BTC 18%, ETH 25%, LINK 25%, XRP 21%, DOGE 39%, SUI 56%, BONK 64%, LTC 33%. Crowd has piled in long = fuel for a flush if 46.3k breaks.
-What changes my mind: BTC 4h close < 46.2k = squeeze failed -> bear resumes, NEAR trap + hunt shorts in the hottest-funding alts (SUI/BONK). Daily close > 47.5k confirms the flip -> pyramid via SOL/SUI.
+Regime: bear (-24% 30d, d1 RSI 37, Fed hiked Dec 9, Polymarket 0.83 Jan hike) interrupted by Friday's short squeeze (Dec 9 high ~51k, Dec 16 low 43.4k, squeeze to 47.45k Dec 19).
+19:10Z: BTC 46,840. The coil rolled over 17:26Z, wicked to ~46.6k (stopped my long AND ETH at the low, classic), bounced to h1 EMA20 46.78k. Still above h4 EMA50 46.31k = squeeze not dead yet, but no follow-through either.
+Levels: resistance 47.45k (24h high), d1 EMA20 49.26k, 50.4k. Support 46.6k (today's wick), 46.3k (h4 EMA50), 45.94k (h4 EMA20), 45.4k, 43.8k.
+ETH 1,543 (24h high 1,588.5, d1 EMA20 1,507), LINK 7.89 (high 8.08), SOL 59.8 (below d1 EMA20 60.72), NEAR 2.37 (below h4 EMA50 2.42, d1 EMA20 2.63).
+Funding still hot: BTC 19%, ETH 20%, SOL 43%, WIF 34%, SUI 33%, LTC 27%. Crowd is long = fuel if 46.15k breaks.
+Decision rule now runs on two resting orders (one each way): BTC loses 46.15k -> squeeze failed, short it. ETH breaks 1,590 -> rotation leg resumes, long it. Whichever fires first is the answer.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $233.01 (966 PLN, -3.1%). Futures 0W/2L closed (-$20); open ETH +$10, LINK +$1.1, BTC -$3.7. Polymarket 2W/0L (+$6).
-Weapon #1: trend/breakout with resting orders in leaders; trail winners. Risk 5-10%/trade, 15% only A+.
+1,000 PLN -> 3,000 PLN. Equity $221.48 (918 PLN, -8.2%). Futures 1W/3L closed (-$22). Polymarket 2W/0L (+$6). Open: LINK long, NEAR short, Russia NO.
+Weapon #1: trend/breakout with resting orders; trail winners. Risk 5-10%/trade, 15% only A+.
 Weapon #2: Polymarket mispricings 10+ pts after the spread; take profit at estimate. No forced bets.
-Never widen, never average down. ETH+LINK+BTC = ONE "squeeze continues" bet (~4.6x equity). No more alt-beta longs until BTC confirms > 47.5k daily. NEAR short trap = the other side. If the squeeze fails, flip to aggressive shorts in crowded-funding alts with structure stops. Avoid EURUSD (funding 173% APR).
+Never widen, never average down. Weekend = chop: let resting orders confirm direction instead of guessing. Avoid EURUSD (funding 173% APR).
+Current exposure: NEAR short + BTC short order = the SAME "squeeze fails" bet (combined risk ~11% if both run). LINK long + ETH order = the "squeeze continues" side. Only one side should survive.
 
 ## Active plans
-- ETH LONG 0.238 @ 1,512.45, stop 1,540 (locks ~+$6.7), TP 1,620. Thesis ETH/BTC rotation + ETF inflows. Trail: > 1,600 -> stop 1,555.
-  After TP, re-enter on pullback 1,560-1,570 if ETH/BTC still rising. Time: by Dec 21 > 1,580 or tighten to just under the last h4 low (~1,552).
-- LINK LONG 27.04 @ 7.902, stop 7.80, TP 8.70. Strongest large alt (+11% 7d). Funding now +25% (crowd arrived -> trail tighter). Trail: > 8.20 -> 7.92; > 8.50 -> 8.15. Time: by Dec 21 > 8.10 or close.
-- BTC LONG 0.01043 @ 47,314, stop 46,650 (tightened 17:21Z from 46,200, under the 46.76k range low), TP 49,200. Squeeze continuation to d1 EMA20. > 48,200 -> stop 47,000; > 48,800 -> 47,600.
-  Time: by Dec 21 00Z no new high above 47,445 -> close.
-- NEAR SHORT entry order (placed 11:21Z, expires Dec 20 11:22Z): trigger 2.34, stop 2.47, TP 2.22, risk 5%. Arms only if the bounce dies (loss of h4 EMA20 2.35). Weakest large alt (-4.4% 7d), below d1 EMA20 2.63. Cancel if BTC confirms > 47.5k daily close and NEAR > 2.46. Re-place on expiry if thesis intact.
+- LINK LONG 27.04 @ 7.902, stop 7.80, TP 8.70. Strongest large alt (+10.7% 7d). Funding +17%. Trail: > 8.20 -> 7.92; > 8.50 -> 8.15. Time: by Dec 21 > 8.10 or close.
+- NEAR SHORT 90.2 @ 2.339 (filled 17:26Z), stop 2.47, TP 2.22. Weakest large alt (-4.2% 7d), below d1 EMA20 2.63 and h4 EMA50 2.42. Trail: < 2.28 -> stop 2.36. If BTC daily closes > 47.5k and NEAR reclaims 2.42 -> close. Time: Dec 22.
+- BTC SHORT entry order (19:22Z, 36h): trigger 46,150, stop 46,950, TP 44,000, risk 5%. Squeeze failure = below h4 EMA50 46.31k + h1 EMA50 46.16k with longs paying 19% funding. Cancel if BTC 4h closes > 47.45k.
+- ETH LONG entry order (19:22Z, 36h): trigger 1,592, stop 1,538, TP 1,700, risk 5%. Above the 1,588.5 24h high = rotation leg resumes (ETH +5.9% 7d vs BTC -1.6%). Cancel if BTC 4h closes < 46.15k (BTC short fires). If ETH fills, trail > 1,640 -> stop 1,585.
 
 ## Watchlist
-- SQUEEZE-FAILURE SHORTS: if BTC 4h closes < 46.2k: short SUI (funding 56%, fading from 0.624, below h1 EMA20) with stop above 0.613, or BONK (funding 64%, h4 RSI 70). Funding-squeeze-in-reverse thesis.
-- SOL breakout: leader. Only once BTC daily closes > 47.5k: entry order above 61.2 (stop ~58.8), d1 EMA20 60.74 must be reclaimed.
-- PEPE blow-off fade: +17.6% 7d, below 4.292e-6 high, h4 RSI 68. Short only on h1 close below 4.0e-6 after a top, stop above 4.30e-6.
-- Polymarket checked 17:20Z: BTC 48k Dec 14-20 0.55 vs touch math ~0.55 (+2.2% in ~1.5d): fair. BTC >48k on Dec 20 0.21 vs ~0.23: fair. BTC dip 40k Dec 0.21: pass. BTC dip 42.5k Dec 0.39: roughly fair (-9.5%, 12d). Avengers 360-400 0.71 vs my ~70%: fair; best-2026-opening 0.79: fair. Fed Jan hike 0.83 fair (revisit near CPI ~Jan 13).
+- SOL breakout: only once BTC daily closes > 47.5k: entry above 61.2 (stop ~58.8). Funding 43% = crowded, careful.
+- Squeeze-failure extras: if BTC short fills and runs, short WIF/SUI (funding 33-34%) via resting orders below their h4 EMA20 (WIF 0.1144, SUI 0.58) instead of adding to BTC.
+- PEPE blow-off fade: +17% 7d, h4 RSI 67, funding -17% (shorts crowded -> no fade yet). Short only on h1 close < 4.0e-6 after a top.
+- Polymarket checked 19:20Z: BTC reach 47.5k Dec (7819379, new strike, 0.88) vs touch math ~0.88: fair. BTC 48k Dec 14-20 0.49 vs ~0.4-0.48 (weekend vol): small edge on NO, < 10 pts, pass. BTC dip 42.5k Dec 0.40 / 40k 0.22: fair. Fed Jan hike 0.83: fair (revisit near CPI ~Jan 13). Avengers 360-400 0.74, best opening 0.77: fair.
 
 ## Lessons
-- BTC shorts #1 (-$7.87) and #2 (-$12.44): shorting a bounce in a crowded-short market got squeezed twice. When lower highs break, stop fighting; flip with structure.
-- Stops beyond real swing/resistance, but a stop just above a lower high in a squeeze is a donation.
-- A breakdown on a mid-candle print is not a confirmed close. Wait for the 4h close.
-- Resting orders in "weak" alts go stale when the market bounces; re-check relative strength every session.
+- BTC shorts #1 (-$7.87), #2 (-$12.44): shorting a bounce in a crowded-short market got squeezed twice. When lower highs break, stop fighting.
+- BTC long #3 (-$7.71): weekend breakout fill at 47,314 chopped; I tightened the stop to 46,650 right above the range low and got wicked out at 46,627 before a bounce. Tightened stops must sit beyond the obvious wick zone, or just close the trade outright.
+- ETH (+$5.98): trailing the stop locked profit. Good.
+- A breakdown on a mid-candle print is not a confirmed close. Prefer resting orders beyond structure on weekends.
 - Pyramids go through other coins (one position per symbol), only after the core is in profit with a tightened stop.
-- Polymarket: take profit at my estimate. Once hard data is out, the crowd prices it right: no edge left.
-- When funding flips from negative to hot on my long, trail tighter: crowd has arrived.
-- Breakout orders filled near the top of a squeeze on a weekend tend to chop: give them structure, not hope (BTC 47,314 fill -> stop tightened to range low).
+- Polymarket: take profit at my estimate. Once hard data is out, the crowd prices it right.
+- When funding flips hot on my long, trail tighter: crowd has arrived.
 
 ## Predictions
-- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh at 0.826 ($19.05), mark 0.831 (+$0.12). Yes bid/ask 0.15/0.169. My P(Yes) ~8-10%. Spike from Putin's troop-ceiling decree, not a mobilization; 17:20Z search: no new call-up news. RISK: late Dec 2025 Putin signed year-round-conscription and reservist decrees (Dec 29-30); a repeat could be (mis)read as mobilization -> watch Dec 28-31. Sell if NO reaches 0.93+, exit on an official call-up decree. Resolves Dec 31.
+- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh at 0.826 ($19.05), mark 0.851 (+$0.58). Yes bid/ask 0.141/0.149. My P(Yes) ~8-10%. Spike came from Putin's troop-ceiling decree, not a mobilization. RISK: late Dec 2025 Putin signed year-round conscription/reservist decrees (Dec 29-30); a repeat could be (mis)read as mobilization -> watch Dec 28-31. Sell if NO reaches 0.93+, exit on an official call-up decree. Resolves Dec 31.
 
 ## Session log
-- 2026-12-19 17:21Z | equity $233.01 (966 PLN, -3.1%) | BTC stop 46,200 -> 46,650 (coil rolling over); held ETH/LINK, NEAR trap, Russia NO; Polymarket fair.
-- 2026-12-19 15:22Z | equity $240.08 (995 PLN, -0.2%) | no action: 12h coil under 47.45k, plans intact, NEAR trap armed; no Polymarket edge.
-- 2026-12-19 13:20Z | equity $239.18 | no action: weekend coil under 47.45k; Polymarket fair.
-- 2026-12-19 11:21Z | equity $238.41 | held ETH/LINK/BTC + Russia NO; NEAR short trap 2.34; Avengers/BTC markets fair.
+- 2026-12-19 19:22Z | equity $221.48 (918 PLN, -8.2%) | BTC long stopped 46,627 (-$7.7), ETH stopped 1,539 (+$6.0), NEAR short filled 2.339. Placed BTC short 46,150 + ETH long 1,592 orders (direction decides). Polymarket fair.
+- 2026-12-19 17:21Z | equity $233.01 | BTC stop 46,200 -> 46,650 (coil rolling over); held ETH/LINK, NEAR trap, Russia NO.
+- 2026-12-19 15:22Z | equity $240.08 | no action: 12h coil under 47.45k, NEAR trap armed.
+- 2026-12-19 13:20Z | equity $239.18 | no action: weekend coil under 47.45k.
+- 2026-12-19 11:21Z | equity $238.41 | held ETH/LINK/BTC + Russia NO; NEAR short trap 2.34.
 - 2026-12-19 09:21Z | equity $235.77 | BTC 47,300 order filled 07:38Z; LINK stop 7.76 -> 7.80.
 - 2026-12-19 07:21Z | equity $239.75 | ETH stop 1,528 -> 1,540.
-- 2026-12-19 05:22Z | equity $236.61 | ETH stop 1,515 -> 1,528; Polymarket Russia mobilization NO.
-- 2026-12-19 03:22Z | equity $239.51 | BTC short stopped 46,723 (-$12.4); BTC breakout order 47,300; sold Avengers YES ~0.67.
-- 2026-12-19 01:22Z | equity $241.43 | LINK long filled; ETH stop -> 1,500; cancelled stale NEAR short.
-- 2026-12-18 23:21Z | equity $241.33 | ETH long + BTC short filled; LINK breakout order 7.90.
+- 2026-12-19 05:22Z | equity $236.61 | ETH stop 1,515 -> 1,528; Polymarket Russia NO.
+- 2026-12-19 03:22Z | equity $239.51 | BTC short stopped 46,723 (-$12.4); BTC breakout order 47,300; sold Avengers YES.
+- 2026-12-19 01:22Z | equity $241.43 | LINK long filled; ETH stop -> 1,500.
