@@ -1,16 +1,12 @@
 {
-  "id": "2026-12-19T07:21:30Z",
-  "decided_at": "2026-12-19T07:21:30Z",
+  "id": "2026-12-19T09:21:21Z",
+  "decided_at": "2026-12-19T09:21:21Z",
   "model": "claude-opus-5-5",
-  "market_view": "Squeeze is digesting, not reversing: BTC 47,040 coiled 46.76k-47.17k for 8h under the 47,230 high, h4 above EMA50 46.2k. Alts uniformly stretched (h1 RSI 69-76), ETH leader at 1,564 near its 1,577 high with funding +20% APR = crowd arriving.",
-  "news": "No new market-moving crypto/macro headline found; nothing new on a Russian mobilization announcement (only older reservist/conscription decrees).",
-  "watch_next": "BTC 47,300 fill vs 4h close < 46,200; ETH > 1,600 -> stop 1,555; LINK > 8.20 -> stop 7.85 or time stop Dec 21; SUI breakout leader with flat funding; mobilization NO toward 0.93.",
+  "market_view": "Friday's short squeeze is pausing: BTC tagged 47,445 then eased to 46,970 on a thin Saturday, still above the h4 EMA50 46.25k line. ETH and LINK leaders hold their breakouts; the board is stretched (h1 RSI 65-79) so no chasing. Hold the one 'squeeze continues' bet (ETH+LINK+BTC) with structural stops.",
+  "news": "Avengers: Doomsday tracking $360-380M on ~$180-190M Friday+previews vs the $360M record (weak WOM); no new Russian mobilization decree; crypto flow news quiet into the weekend.",
+  "watch_next": "BTC 4h close vs 46.2k (fail -> NEAR short) or > 47.5k daily (pyramid via SUI pullback); ETH > 1,600 trail to 1,555; LINK > 8.20 trail; Avengers Sunday estimate; Russia reservist decree news.",
   "actions": [
-    {
-      "type": "move_stop",
-      "symbol": "ETHUSDT",
-      "stop": 1540,
-      "reason": "ETH h1 RSI 73 and funding +20% APR (longs crowded) while it ranges 1,554-1,566 under the 1,577 high; trail stop 1,528 -> 1,540, just under the 6h consolidation lows (~1,547) minus noise, locking ~+$6.7 and keeping room to TP 1,620."
-    }
+    {"type": "move_stop", "symbol": "LINKUSDT", "stop": 7.80, "take_profit": 8.70,
+     "reason": "Tighten below the 7.83 low of the breakout 4h candle (real structure, ~2% below price, >1.5 h1 ATR): cuts the risk on the weakest leg of the squeeze bet without sitting in the noise."}
   ]
 }
