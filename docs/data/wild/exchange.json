@@ -1,26 +1,26 @@
 {
- "cash": 207.54845784537122,
+ "cash": 225.92237252047988,
  "positions": {
   "ETHUSDT": {
    "side": "long",
    "qty": 0.238312,
    "entry": 1512.4536,
-   "stop": 1500.0,
+   "stop": 1515.0,
    "tp": 1620.0,
    "opened": 1797630840000,
    "entry_fee": 0.19823971327776002,
-   "mark": 1554.97,
+   "mark": 1555.85,
    "note": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
   },
   "LINKUSDT": {
    "side": "long",
    "qty": 27.044500000000003,
    "entry": 7.90237,
-   "stop": 7.55,
+   "stop": 7.76,
    "tp": 8.7,
    "opened": 1797640200000,
    "entry_fee": 0.11754360500575002,
-   "mark": 8.01178,
+   "mark": 8.01896,
    "note": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
   }
  },
@@ -62,9 +62,23 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797650129883,
- "next_id": 9,
- "orders": [],
+ "last_ms": 1797650550290,
+ "next_id": 11,
+ "orders": [
+  {
+   "id": "o10",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.010429299999999999,
+   "trigger": 47300,
+   "direction": "above",
+   "stop": 46200.0,
+   "tp": 49200.0,
+   "placed": 1797650550290,
+   "expires": 1797736950290,
+   "note": "Squeeze continuation: lower-high series 50.4k->46.45k is broken, 4h closed above h4 EMA50 46.17k, shorts are getting liquidated. A trade above the 47,230 24h high = new leg to the d1 EMA20 49.2k (next real resistance). Stop 46.2k below the breakout candle body / h4 EMA50."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -133,21 +147,7 @@
  },
  "carry": {},
  "carry_closed": [],
- "predictions": {
-  "678447": {
-   "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-   "outcome": "Yes",
-   "shares": 28.3066,
-   "entry": 0.5,
-   "cost": 15.568629999999999,
-   "mark": 0.67,
-   "end": "2027-02-01T04:59:00Z",
-   "opened": 1797628927428,
-   "note": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar.",
-   "yes_bid": 0.67,
-   "yes_ask": 0.707
-  }
- },
+ "predictions": {},
  "pred_closed": [
   {
    "id": "p5",
@@ -163,12 +163,27 @@
    "opened": 1797578577170,
    "why": "sold",
    "reason": "Avengers: Doomsday $340-360M opening priced 0.234; my probability ~30%. Record $72M+ previews, but December tentpoles post low preview multipliers (TFA 4.35x, TROS 4.4x, NWH 5.2x) and reviews are weak (RT <50%) -> 317-374M centred ~355M; BoxOfficeTheory pacing 350-390M. Market overprices 360-400 (0.59)."
+  },
+  {
+   "id": "p9",
+   "market": "678447",
+   "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+   "outcome": "Yes",
+   "shares": 28.3066,
+   "entry": 0.5,
+   "exit": 0.681,
+   "cost": 15.5686,
+   "pnl": 2.8052,
+   "time": 1797650550290,
+   "opened": 1797628927428,
+   "why": "sold",
+   "reason": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.022133076272681105,
   "carry": 0.0,
-  "interest": 0.020885486117635774
+  "interest": 0.020986101226310432
  }
 }
