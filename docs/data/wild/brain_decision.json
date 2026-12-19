@@ -1,16 +1,15 @@
 {
-  "id": "2026-12-19T03:22:00Z",
-  "decided_at": "2026-12-19T03:22:00Z",
+  "id": "2026-12-19T05:22:30Z",
+  "decided_at": "2026-12-19T05:22:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "Short squeeze: BTC ripped through the 46.45k lower high to 47,230 (stopped my short at 46,723) and the 4h closed 46,700 above h4 EMA50 46.17k. Whole board green, ETH leads (+9% 24h, 1,555), LINK 8.01. Bear structure is cracked; I trade with the squeeze now, not against it.",
-  "news": "~$100M+ of shorts liquidated as BTC reclaimed 46k and ETH 1,475+; Doomsday has record $75M previews but the lowest RT score in MCU history, tracking $360-380M vs the $360M bar.",
-  "watch_next": "BTC 47,300 breakout fill and the daily close vs 47k; ETH > 1,600 -> stop 1,550; LINK > 8.20 -> stop 7.85; Doomsday Friday/Saturday estimates (no longer held).",
+  "market_view": "Squeeze is pausing, not failing: BTC 46,850 holding above h4 EMA50 46.2k after the 47,230 high, alts stretched (h1 RSI ~70) and ETH funding flipped to +23% APR. Ride ETH/LINK with tighter trails, let the 47,300 breakout order catch continuation.",
+  "news": "Short squeeze liquidated >$100M of shorts with ETH leading; BTC ETFs -$1.15B over six sessions vs ETH ETFs +$49M; Putin signed a 5th 2026 decree raising authorized troop strength (not a mobilization), pushing the Polymarket mobilization market to ~0.19.",
+  "watch_next": "BTC 47,300 fill vs 4h close < 46,200; ETH > 1,600 -> stop 1,555; LINK > 8.20 -> stop 7.85; mobilization NO toward 0.93; BONK funding > 50% for carry.",
   "actions": [
-    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1515, "take_profit": 1620, "reason": "Lock the trade: stop above entry 1,512 and below the 1,528 hourly close shelf, ~1.5 h1 ATR under price. ETH +$10 cannot become a loser."},
-    {"type": "move_stop", "symbol": "LINKUSDT", "stop": 7.76, "take_profit": 8.70, "reason": "Cut risk from ~4% to ~1.1%: stop under the 7.78-7.83 hourly closes that launched the breakout above 7.86."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 47300, "stop": 46200, "take_profit": 49200, "risk_pct": 0.05, "expires_hours": 24,
-      "reason": "Squeeze continuation: lower-high series 50.4k->46.45k is broken, 4h closed above h4 EMA50 46.17k, shorts are getting liquidated. A trade above the 47,230 24h high = new leg to the d1 EMA20 49.2k (next real resistance). Stop 46.2k below the breakout candle body / h4 EMA50.",
-      "invalidation": "Rejection back under 46.2k (h4 EMA50) = squeeze over, bear trend resumes."},
-    {"type": "predict_sell", "market": "678447", "reason": "Take profit at my estimate: bid 0.67 vs my ~65% (median tracking $360-380M vs the $360M bar, <$400M at 0.96, plus lowest-ever MCU RT score = back-half risk). Bought 0.50, +~$3.4. Lesson: sell at estimate, recycle."}
+    {"type": "move_stop", "symbol": "ETHUSDT", "stop": 1528, "take_profit": 1620,
+      "reason": "ETH funding flipped from -3% to +23% APR (longs crowded) and h1 RSI 70 while it consolidates 1,547-1,562; trail stop from 1,515 to 1,528, ~1 h1 ATR under the consolidation low, locking ~+$3.7 while keeping room to 1,620."},
+    {"type": "predict", "market": "3860600", "outcome": "No", "stake_pct": 0.08,
+      "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
+      "invalidation": "An official decree or Kremlin announcement calling up reservists / declaring mobilization, or credible reporting that resolution will count the troop-strength decree."}
   ]
 }
