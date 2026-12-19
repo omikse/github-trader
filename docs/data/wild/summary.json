@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T01:17:30Z",
+ "updated": "2026-12-19T01:23:30Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1000.58,
- "return_pct": 0.37,
+ "equity_pln": 1008.35,
+ "return_pct": 1.15,
  "max_drawdown_pct": 6.9,
- "control_pln": 996.98,
+ "control_pln": 997.54,
  "control_trades": 1,
- "hodl_pln": 1031.74,
+ "hodl_pln": 1032.23,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,45 +18,45 @@
    "side": "long",
    "size": 0.238312,
    "entry": 1512.4536,
-   "mark": 1544.13,
-   "upnl": 7.548866236800014,
-   "stop": 1455.0,
+   "mark": 1548.02,
+   "upnl": 8.475899916799984,
+   "stop": 1500.0,
    "tp": 1620.0,
    "liq": null,
    "leverage": null,
    "opened": 1797630840000,
    "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short.",
-   "upnl_pln": 31.3
+   "upnl_pln": 35.14
   },
   {
    "symbol": "BTCUSDT",
    "side": "short",
    "size": 0.0148472,
    "entry": 45936.215000000004,
-   "mark": 46268.1,
-   "upnl": -4.927562971999922,
+   "mark": 46291.4,
+   "upnl": -5.273502731999965,
    "stop": 46700.0,
    "tp": 42800.0,
    "liq": null,
    "leverage": null,
    "opened": 1797630840000,
    "reason": "Sell the rip: bear-trend lower high. BTC wick to 45.9k was rejected; short at 45,950 into h4 EMA50 46.15k and under the 46.45k 24h high, stop beyond it at 46.7k (lesson: last stop sat inside the noise). Daily RSI 32, -28% 30d, hawkish Fed, lower highs 50.4k->46.45k. Target 42.8k (above 43.8k low cluster break toward 41k).",
-   "upnl_pln": -20.43
+   "upnl_pln": -21.86
   },
   {
    "symbol": "LINKUSDT",
    "side": "long",
    "size": 27.044500000000003,
    "entry": 7.90237,
-   "mark": 7.95448,
-   "upnl": 1.4092888949999969,
+   "mark": 7.97208,
+   "upnl": 1.8852720949999926,
    "stop": 7.55,
    "tp": 8.7,
    "liq": null,
    "leverage": null,
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-   "upnl_pln": 5.84
+   "upnl_pln": 7.82
   }
  ],
  "closed_trades": [
@@ -77,58 +77,50 @@
  ],
  "trade_count": 1,
  "win_rate_pct": 0.0,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-18T23:22:07Z",
+  "time": "2026-12-19T01:23:30Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-18T23:21:25Z",
+  "decided_at": "2026-12-19T01:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 242.52,
-  "equity_pln": 1005.42,
+  "equity_usd": 243.41,
+  "equity_pln": 1009.15,
   "events": [
    {
     "type": "order_filled",
-    "id": "o3",
-    "symbol": "ETHUSDT",
-    "side": "long",
-    "status": "filled",
-    "trigger": 1512,
-    "time": 1797630840000,
-    "detail": "filled at 1512.45"
-   },
-   {
-    "type": "order_filled",
-    "id": "o6",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "status": "filled",
-    "trigger": 45950,
-    "time": 1797630840000,
-    "detail": "filled at 45936.2"
-   }
-  ],
-  "market_view": "Both resting orders filled: long ETH 1,512 and short BTC 45,936, both green. BTC's wick to 46,178 was rejected under the h4 EMA50, another lower high in a bear trend, while ETH leads above its d1 EMA20. Long ETH vs short BTC is working, and I'm adding a LINK breakout order on relative strength.",
-  "watch_next": "Whether BTC holds under 46.2k into the daily close (4h close > 46.4k = close the short). Can ETH hold 1,500? Does LINK break 7.86? The Saturday Avengers weekend estimate: sell under $358M.",
-  "news": "Deadline's Friday estimate for Avengers: Doomsday is a $360-380M domestic opening after record $75M previews, around the $360M bar. The Fed's hawkish 2027 path still weighs on BTC.",
-  "actions": [
-   {
-    "type": "entry_order",
+    "id": "o7",
     "symbol": "LINKUSDT",
     "side": "long",
+    "status": "filled",
     "trigger": 7.9,
-    "stop": 7.55,
-    "take_profit": 8.7,
-    "risk_pct": 0.04,
-    "expires_hours": 24,
-    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-    "invalidation": "LINK loses 7.40 (h4 EMA20) before triggering, or a fill fails back under 7.55.",
+    "time": 1797640200000,
+    "detail": "filled at 7.90237"
+   }
+  ],
+  "market_view": "Broad Friday-night relief bounce: BTC 46,279 (+2.5% 24h) is pressing the 46.44k-46.7k lower-high/h4 EMA50 zone; ETH leads (+6.7% 24h, tagged 1,567) and LINK broke out (+11.7% 7d). Long ETH+LINK vs short BTC is working as a pair (+$4.4 net).",
+  "watch_next": "BTC 04:00Z 4h close vs 46,400 (close short if above); ETH > 1,600 -> stop 1,550; LINK > 8.20 -> stop 7.85; Saturday Doomsday estimates vs $358M.",
+  "news": "No fresh crypto catalyst found; Avengers: Doomsday $75M record previews, Boxoffice Pro $370-400M and Deadline $360-380M opening vs the $360M bar.",
+  "actions": [
+   {
+    "type": "cancel_order",
+    "symbol": "NEARUSDT",
+    "reason": "Breakdown thesis is stale: NEAR bounced +6% to a 24h high 2.39 with the market and is no longer the weak alt; trigger 2.205 is 8% away. Lesson: re-check relative strength, don't leave stale breakdown orders.",
     "result": "done",
-    "detail": "long 27.044500000000003 when price goes above 7.9 (risk 4.0%, stop 7.55, target 8.7, expires in 24h) ok"
+    "detail": "cancelled 1 order(s)"
+   },
+   {
+    "type": "move_stop",
+    "symbol": "ETHUSDT",
+    "stop": 1500,
+    "take_profit": 1620,
+    "reason": "Plan trigger hit: ETH traded 1,567 (> 1,560), so stop to 1,500 just above entry-zone/h1 EMA20 ~1,491, ~2 ATR below price. Locks the trade near breakeven while it runs to 1,620.",
+    "result": "done",
+    "detail": "stop 1500.0, target 1620.0"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 219.624703,
+ "cash_usd": 219.624782,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -159,34 +151,22 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [
-  {
-   "symbol": "NEARUSDT",
-   "side": "short",
-   "trigger": 2.205,
-   "direction": "below",
-   "stop": 2.36,
-   "tp": 1.95,
-   "qty": 61.098,
-   "expires": 1797751377170,
-   "note": "Weakest-coin breakdown short: NEAR -11% 7d, -31% 30d, below h4 EMA20/50, daily RSI 31; losing the 24h low 2.22 opens the 30d low 2.11 and below in a hawkish-Fed bear market."
-  }
- ],
+ "orders": [],
  "balance_warning": false,
- "other_value_usd": 17.635012,
+ "other_value_usd": 18.654049,
  "predictions": [
   {
    "market": "678447",
    "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
    "outcome": "Yes",
    "entry": 0.5,
-   "mark": 0.623,
+   "mark": 0.659,
    "end": "2027-02-01T04:59:00Z",
    "opened": 1797628927428,
    "shares": 28.3066,
    "cost": 15.5686,
-   "value": 17.635,
-   "pnl": 2.0664,
+   "value": 18.654,
+   "pnl": 3.0854,
    "reason": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar."
   }
  ],
