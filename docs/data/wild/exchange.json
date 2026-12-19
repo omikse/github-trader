@@ -1,5 +1,5 @@
 {
- "cash": 205.04859579098522,
+ "cash": 195.5861101157674,
  "positions": {
   "LINKUSDT": {
    "side": "long",
@@ -9,19 +9,8 @@
    "tp": 8.7,
    "opened": 1797640200000,
    "entry_fee": 0.11754360500575002,
-   "mark": 7.89874,
+   "mark": 7.899,
    "note": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
-  },
-  "NEARUSDT": {
-   "side": "short",
-   "qty": 90.224,
-   "entry": 2.339298,
-   "stop": 2.47,
-   "tp": 2.22,
-   "opened": 1797701160000,
-   "entry_fee": 0.11608345251360001,
-   "mark": 2.4364,
-   "note": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf."
   }
  },
  "closed": [
@@ -76,6 +65,19 @@
    "why": "stop",
    "opened": 1797630840000,
    "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short."
+  },
+  {
+   "id": "t16",
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "qty": 90.224,
+   "entry": 2.339298,
+   "exit": 2.44283263,
+   "pnl": -9.5786,
+   "time": 1797722528238,
+   "why": "manual close",
+   "opened": 1797701160000,
+   "reason": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf."
   }
  ],
  "fills": [
@@ -88,8 +90,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797722348165,
- "next_id": 16,
+ "last_ms": 1797722528238,
+ "next_id": 17,
  "orders": [
   {
    "id": "o14",
@@ -255,6 +257,6 @@
  "income": {
   "funding": -0.2170599202581201,
   "carry": 0.0,
-  "interest": 0.03748736463799165
+  "interest": 0.03753131870519738
  }
 }

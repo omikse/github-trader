@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T23:19:08Z",
+ "updated": "2026-12-19T23:22:08Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 892.57,
- "return_pct": -10.47,
- "max_drawdown_pct": 13.1,
- "control_pln": 1017.37,
+ "equity_pln": 890.75,
+ "return_pct": -10.65,
+ "max_drawdown_pct": 13.2,
+ "control_pln": 1017.76,
  "control_trades": 1,
- "hodl_pln": 1049.66,
+ "hodl_pln": 1050.0,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,30 +18,15 @@
    "side": "long",
    "size": 27.044500000000003,
    "entry": 7.90237,
-   "mark": 7.89874,
-   "upnl": -0.09817153500000661,
+   "mark": 7.899,
+   "upnl": -0.0911399650000086,
    "stop": 7.8,
    "tp": 8.7,
    "liq": null,
    "leverage": null,
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-   "upnl_pln": -0.41
-  },
-  {
-   "symbol": "NEARUSDT",
-   "side": "short",
-   "size": 90.224,
-   "entry": 2.339298,
-   "mark": 2.4364,
-   "upnl": -8.760930848000003,
-   "stop": 2.47,
-   "tp": 2.22,
-   "liq": null,
-   "leverage": null,
-   "opened": 1797701160000,
-   "reason": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf.",
-   "upnl_pln": -36.32
+   "upnl_pln": -0.38
   }
  ],
  "closed_trades": [
@@ -104,22 +89,30 @@
  ],
  "trade_count": 4,
  "win_rate_pct": 25.0,
- "brain_calls_today": 11,
+ "brain_calls_today": 12,
  "last_decision": {
-  "time": "2026-12-19T21:21:48Z",
+  "time": "2026-12-19T23:22:08Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-19T21:20:55Z",
+  "decided_at": "2026-12-19T23:20:47Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 218.98,
-  "equity_pln": 907.85,
+  "equity_usd": 215.15,
+  "equity_pln": 891.97,
   "events": [],
-  "market_view": "BTC 47,188 bounced back above h1 EMA20 and sits just under the 47.45k 24h high: the squeeze is alive but has no follow-through. Two resting orders (BTC short <46,150, ETH long >1,592) let the market pick direction; NEAR short is under pressure but its stop above 2.461 holds.",
-  "watch_next": "BTC 4h close > 47.45k (cancel BTC short order, close NEAR if it holds > 2.43) or < 46.15k (short fires, cancel ETH order); ETH 1,592 break; Polymarket 10-pt edges.",
-  "news": "No fresh market-moving crypto or macro headlines; no new Russian mobilization decree (late-Dec reservist decrees remain the Dec 28-31 risk).",
-  "actions": []
+  "market_view": "BTC 47.04k still coiling under the 47.45k high, above h4 EMA50 46.34k: squeeze neither confirmed nor failed. Alts broadly bid; NEAR ripped through its h4 EMA50 to the 24h high, killing my relative-weakness short.",
+  "watch_next": "Which resting order fires: BTC < 46,150 (short) or ETH > 1,592 (long). BTC 4h close > 47.45k -> cancel BTC short, hunt SOL/LTC breakouts. LINK trail > 8.20.",
+  "news": "No fresh catalyst found; weekend chop after the Dec 16-19 squeeze off 43.4k, hawkish Fed backdrop unchanged.",
+  "actions": [
+   {
+    "type": "close",
+    "symbol": "NEARUSDT",
+    "reason": "Thesis dead: short was a 'weakest large alt' fade, but NEAR reclaimed h4 EMA50 2.42 and pushed to the 2.46 24h high while BTC stayed flat, so the relative weakness is gone. Cut the loser instantly instead of waiting for the 2.47 stop.",
+    "result": "done",
+    "detail": "closed 90.224 at ~2.4399"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 205.048596,
+ "cash_usd": 195.58611,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
