@@ -1,16 +1,9 @@
 {
-  "id": "2026-12-19T19:22:02Z",
-  "decided_at": "2026-12-19T19:22:02Z",
+  "id": "2026-12-19T21:20:55Z",
+  "decided_at": "2026-12-19T21:20:55Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 46,840: the 12h coil rolled over and wicked to 46.6k (taking out my BTC and ETH longs) but still holds h4 EMA50 46.31k. No confirmation either way on a weekend, so I let the market pick: breakdown short on BTC below 46.15k, breakout long on ETH above its 1,588.5 high. LINK long and NEAR short stay as the paired core.",
-  "news": "Background unchanged: heavy Nov-Dec BTC ETF outflows, Fear & Greed single digits mid-week, Fed hiked Dec 9 with Jan hike ~83% priced; no fresh weekend catalyst found.",
-  "watch_next": "Which order fired; BTC 4h close vs 46.15k / 47.45k; LINK > 8.10 by Dec 21; NEAR trail below 2.28; Russia NO into Dec 28-31 decree window.",
-  "actions": [
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 46150, "stop": 46950, "take_profit": 44000, "risk_pct": 0.05, "expires_hours": 36,
-      "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone.",
-      "invalidation": "BTC reclaims 46.95k after triggering, or a 4h close above 47.45k (cancel)."},
-    {"type": "entry_order", "symbol": "ETHUSDT", "side": "long", "trigger": 1592, "stop": 1538, "take_profit": 1700, "risk_pct": 0.05, "expires_hours": 36,
-      "reason": "ETH/BTC rotation leg resumes: a break of the 1,588.5 24h high with ETH +5.9% 7d vs BTC -1.6%, above d1 EMA20 1,507 and h4 EMA20/50 (1,488/1,463), h4 RSI 63. Room to 1,650-1,700. Stop below today's 1,539 stop-out low.",
-      "invalidation": "ETH back below 1,538, or BTC 4h close below 46.15k (squeeze failed)."}
-  ]
+  "market_view": "BTC 47,188 bounced back above h1 EMA20 and sits just under the 47.45k 24h high: the squeeze is alive but has no follow-through. Two resting orders (BTC short <46,150, ETH long >1,592) let the market pick direction; NEAR short is under pressure but its stop above 2.461 holds.",
+  "news": "No fresh market-moving crypto or macro headlines; no new Russian mobilization decree (late-Dec reservist decrees remain the Dec 28-31 risk).",
+  "watch_next": "BTC 4h close > 47.45k (cancel BTC short order, close NEAR if it holds > 2.43) or < 46.15k (short fires, cancel ETH order); ETH 1,592 break; Polymarket 10-pt edges.",
+  "actions": []
 }
