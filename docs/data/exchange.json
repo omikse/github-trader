@@ -1,5 +1,5 @@
 {
- "cash": 245.54923861569807,
+ "cash": 240.14715302780337,
  "positions": {},
  "closed": [
   {
@@ -529,7 +529,7 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797699059862,
+ "last_ms": 1797699120032,
  "next_id": 141,
  "orders": [
   {
@@ -1476,7 +1476,21 @@
    "reason": "EUR perp funding has stayed > +75% APR for 4+ sessions and is now +220% APR (0.6%/day): break-even ~1 day at current rate, ~3 days at 80%. Non-meme, low-vol underlying. Close if funding < 30% APR for 2 sessions or negative."
   }
  ],
- "predictions": {},
+ "predictions": {
+  "7819998": {
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "shares": 12.59230769230769,
+   "entry": 0.39,
+   "cost": 5.4021,
+   "mark": 0.38,
+   "end": "2026-12-21T05:00:00Z",
+   "opened": 1797699120032,
+   "note": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair.",
+   "yes_bid": 0.61,
+   "yes_ask": 0.62
+  }
+ },
  "pred_closed": [
   {
    "id": "p61",
@@ -1498,6 +1512,6 @@
  "income": {
   "funding": 0.8230302242069444,
   "carry": -0.5859490271852462,
-  "interest": 1.4853964118817982
+  "interest": 1.4854108239870953
  }
 }
