@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T11:18:27Z",
+ "updated": "2026-12-19T11:22:27Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 989.91,
- "return_pct": -0.7,
+ "equity_pln": 991.46,
+ "return_pct": -0.55,
  "max_drawdown_pct": 6.9,
- "control_pln": 1019.29,
+ "control_pln": 1019.78,
  "control_trades": 1,
- "hodl_pln": 1051.35,
+ "hodl_pln": 1051.78,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,45 +18,45 @@
    "side": "long",
    "size": 0.238312,
    "entry": 1512.4536,
-   "mark": 1566.53,
-   "upnl": 12.887055036799982,
+   "mark": 1567.11,
+   "upnl": 13.025275996799964,
    "stop": 1540.0,
    "tp": 1620.0,
    "liq": null,
    "leverage": null,
    "opened": 1797630840000,
    "reason": "ETH/BTC rotation breakout: ETH ETFs +$49M while BTC ETFs -$1.15B in six sessions; ETH +1.5% 7d vs BTC -4.3%, above h4 EMA20/50 (1425/1436), h4 RSI 58, longs earn funding (-3% APR). Trigger above the 24h high 1,508.9 and d1 EMA20 1,498 = daily trend reclaim, room to the 1,600-1,650 zone. Pairs against the BTC short.",
-   "upnl_pln": 53.43
+   "upnl_pln": 54.0
   },
   {
    "symbol": "LINKUSDT",
    "side": "long",
    "size": 27.044500000000003,
    "entry": 7.90237,
-   "mark": 7.99507,
-   "upnl": 2.5070251499999943,
+   "mark": 8.00148,
+   "upnl": 2.680380395000013,
    "stop": 7.8,
    "tp": 8.7,
    "liq": null,
    "leverage": null,
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-   "upnl_pln": 10.39
+   "upnl_pln": 11.11
   },
   {
    "symbol": "BTCUSDT",
    "side": "long",
    "size": 0.010429299999999999,
    "entry": 47314.189999999995,
-   "mark": 47148.6,
-   "upnl": -1.7269877869999635,
+   "mark": 47168.0,
+   "upnl": -1.5246593669999482,
    "stop": 46200.0,
    "tp": 49200.0,
    "liq": null,
    "leverage": null,
    "opened": 1797665880000,
    "reason": "Squeeze continuation: lower-high series 50.4k->46.45k is broken, 4h closed above h4 EMA50 46.17k, shorts are getting liquidated. A trade above the 47,230 24h high = new leg to the d1 EMA20 49.2k (next real resistance). Stop 46.2k below the breakout candle body / h4 EMA50.",
-   "upnl_pln": -7.16
+   "upnl_pln": -6.32
   }
  ],
  "closed_trades": [
@@ -91,43 +91,37 @@
  ],
  "trade_count": 2,
  "win_rate_pct": 0.0,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-19T09:22:52Z",
+  "time": "2026-12-19T11:22:27Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-19T09:21:21Z",
+  "decided_at": "2026-12-19T11:21:48Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 235.71,
-  "equity_pln": 977.2,
-  "events": [
-   {
-    "type": "order_filled",
-    "id": "o10",
-    "symbol": "BTCUSDT",
-    "side": "long",
-    "status": "filled",
-    "trigger": 47300,
-    "time": 1797665880000,
-    "detail": "filled at 47314.2"
-   }
-  ],
-  "market_view": "Friday's short squeeze is pausing: BTC tagged 47,445 then eased to 46,970 on a thin Saturday, still above the h4 EMA50 46.25k line. ETH and LINK leaders hold their breakouts; the board is stretched (h1 RSI 65-79) so no chasing. Hold the one 'squeeze continues' bet (ETH+LINK+BTC) with structural stops.",
-  "watch_next": "BTC 4h close vs 46.2k (fail -> NEAR short) or > 47.5k daily (pyramid via SUI pullback); ETH > 1,600 trail to 1,555; LINK > 8.20 trail; Avengers Sunday estimate; Russia reservist decree news.",
-  "news": "Avengers: Doomsday tracking $360-380M on ~$180-190M Friday+previews vs the $360M record (weak WOM); no new Russian mobilization decree; crypto flow news quiet into the weekend.",
+  "equity_usd": 239.23,
+  "equity_pln": 991.79,
+  "events": [],
+  "market_view": "BTC 47.1k digesting Friday's squeeze in a tight 46.8-47.45k Saturday range above h4 EMA50 46.25k; ETH 1,567 (high 1,588) and LINK 7.98 holding breakouts. Board h1 RSI cooling from 70s, no breakdown. Holding the one 'squeeze continues' bet and parking a NEAR short trap in case it fails.",
+  "watch_next": "BTC new high > 47,445 / daily close > 47.5k (pyramid via SUI) or 4h close < 46.2k (squeeze failed, NEAR trap); ETH > 1,600 -> stop 1,555; LINK > 8.20 -> stop 7.92; Avengers Sunday estimate.",
+  "news": "Avengers: Doomsday $75M previews + ~$100M Friday, Deadline projects $360-380M vs Brand New Day's $360M record (markets already ~0.75-0.80, no edge); no new Russian mobilization news.",
   "actions": [
    {
-    "type": "move_stop",
-    "symbol": "LINKUSDT",
-    "stop": 7.8,
-    "take_profit": 8.7,
-    "reason": "Tighten below the 7.83 low of the breakout 4h candle (real structure, ~2% below price, >1.5 h1 ATR): cuts the risk on the weakest leg of the squeeze bet without sitting in the noise.",
+    "type": "entry_order",
+    "symbol": "NEARUSDT",
+    "side": "short",
+    "trigger": 2.34,
+    "stop": 2.47,
+    "take_profit": 2.22,
+    "risk_pct": 0.05,
+    "expires_hours": 24,
+    "reason": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf.",
+    "invalidation": "NEAR reclaims 2.47 (new 24h high) = bounce continuing, short wrong.",
     "result": "done",
-    "detail": "stop 7.8, target 8.7"
+    "detail": "short 90.224 when price goes below 2.34 (risk 5.0%, stop 2.47, target 2.22, expires in 24h) ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 206.507455,
+ "cash_usd": 206.507506,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -158,22 +152,34 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [],
+ "orders": [
+  {
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "trigger": 2.34,
+   "direction": "below",
+   "stop": 2.47,
+   "tp": 2.22,
+   "qty": 90.224,
+   "expires": 1797765747445,
+   "note": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf."
+  }
+ ],
  "balance_warning": false,
- "other_value_usd": 18.542128,
+ "other_value_usd": 18.496004,
  "predictions": [
   {
    "market": "3860600",
    "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
    "outcome": "No",
    "entry": 0.8260000000000001,
-   "mark": 0.804,
+   "mark": 0.802,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "shares": 23.0623,
    "cost": 19.0495,
-   "value": 18.5421,
-   "pnl": -0.5074,
+   "value": 18.496,
+   "pnl": -0.5535,
    "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
   }
  ],
