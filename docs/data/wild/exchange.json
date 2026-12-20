@@ -1,5 +1,5 @@
 {
- "cash": 173.7058164003766,
+ "cash": 157.90565233925585,
  "positions": {},
  "closed": [
   {
@@ -104,21 +104,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797779630478,
- "next_id": 23,
+ "last_ms": 1797780110529,
+ "next_id": 24,
  "orders": [
   {
-   "id": "o22",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "qty": 0.24862399999999998,
-   "trigger": 1586,
-   "direction": "above",
-   "stop": 1541.0,
-   "tp": 1690.0,
-   "placed": 1797772910507,
-   "expires": 1797859310507,
-   "note": "ETH relative-strength breakout: +7% 7d vs BTC -1%, back above d1 EMA20 1,515 (d1 RSI 51 vs BTC 38), h4 RSI 65 above h4 EMA20/50. A trade above the 1,582.5 24h high = new leg toward 1,650-1,700 (d1 EMA50 1,719). Stop below the 1,545 range shelf / h1 EMA20 zone. Same rotation that paid +$6 on Dec 19."
+   "id": "o23",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0113286,
+   "trigger": 45850,
+   "direction": "below",
+   "stop": 46650.0,
+   "tp": 44000.0,
+   "placed": 1797780110529,
+   "expires": 1797866510529,
+   "note": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
   }
  ],
  "order_events": [
@@ -220,6 +220,15 @@
    "trigger": 0.115,
    "time": 1797772910507,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o22",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1586,
+   "time": 1797780110529,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -254,8 +263,21 @@
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "note": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
-   "yes_bid": 0.16,
+   "yes_bid": 0.161,
    "yes_ask": 0.177
+  },
+  "7819998": {
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "shares": 19.268624999999997,
+   "entry": 0.8,
+   "cost": 15.800272499999998,
+   "mark": 0.79,
+   "end": "2026-12-21T05:00:00Z",
+   "opened": 1797780110529,
+   "note": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20.",
+   "yes_bid": 0.2,
+   "yes_ask": 0.21
   }
  },
  "pred_closed": [
@@ -309,6 +331,6 @@
  "income": {
   "funding": -0.15927151164309378,
   "carry": 0.0,
-  "interest": 0.049765062029607565
+  "interest": 0.04987350090886035
  }
 }
