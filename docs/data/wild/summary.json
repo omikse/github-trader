@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T07:21:26Z",
+ "updated": "2026-12-20T07:22:26Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 853.34,
- "return_pct": -14.4,
+ "equity_pln": 853.68,
+ "return_pct": -14.37,
  "max_drawdown_pct": 18.56,
  "control_pln": 1000.6,
  "control_trades": 2,
- "hodl_pln": 1035.35,
+ "hodl_pln": 1035.2,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.012974399999999999,
    "entry": 46136.155,
-   "mark": 46431.3,
-   "upnl": -3.8293292880000527,
+   "mark": 46424.5,
+   "upnl": -3.7411033680000148,
    "stop": 46950.0,
    "tp": 44000.0,
    "liq": null,
    "leverage": null,
    "opened": 1797736080000,
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone.",
-   "upnl_pln": -15.88
+   "upnl_pln": -15.51
   }
  ],
  "closed_trades": [
@@ -117,44 +117,37 @@
  ],
  "trade_count": 6,
  "win_rate_pct": 16.7,
- "brain_calls_today": 3,
+ "brain_calls_today": 4,
  "last_decision": {
-  "time": "2026-12-20T05:21:27Z",
+  "time": "2026-12-20T07:22:26Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T05:21:20Z",
+  "decided_at": "2026-12-20T07:21:22Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 208.74,
-  "equity_pln": 865.38,
-  "events": [
-   {
-    "type": "order_cancelled",
-    "id": "o15",
-    "symbol": "ETHUSDT",
-    "side": "long",
-    "status": "cancelled",
-    "trigger": 1592,
-    "time": 1797736928259,
-    "detail": "cancelled by the brain"
-   }
-  ],
-  "market_view": "BTC 46,399 grinding under h1 EMA20 46.75k after the failed 47.45k squeeze; h4 RSI 53, d1 bear (RSI 37, below d1 EMA20 49k). Quiet Sunday tape, core short slightly underwater but thesis intact until 46.81k reclaims.",
-  "watch_next": "BTC h1 close > 46.81k (thesis weakening) vs < 46.1k (h4 EMA20 / h1 EMA200 break -> trail to 46,400 once < 45,600). SOL 57.60 order. BTC 48k week market resolves ~Dec 21 05Z.",
-  "news": "No new catalyst found: no fresh Russian mobilization decree (only last year's Dec 29-30 conscription/reservist decrees); Fed Jan hike ~0.82 priced.",
+  "equity_usd": 205.91,
+  "equity_pln": 853.68,
+  "events": [],
+  "market_view": "BTC 46.4k chopping on the h1 EMA50 just above the 46.12k floor (24h low + h1 EMA200) after Friday's squeeze failed; bear regime intact below 46.81k. Crowded-long alts (SOL 40%, WIF 30% funding) are the leverage for the next down-leg once the floor breaks.",
+  "watch_next": "BTC break of 46.12k (SOL/WIF orders fire, trail BTC stop) vs h1/4h close above 46.81k (cancel orders, let stop work); BTC 48k NO resolves Dec 21 05Z.",
+  "news": "Quiet crypto Sunday, no fresh catalyst; Avengers: Doomsday Friday $180M with $370-388M weekend projections (Polymarket 360-400m bracket at 0.82 already fair).",
   "actions": [
    {
-    "type": "predict",
-    "market": "7819998",
-    "outcome": "No",
-    "stake_pct": 0.08,
-    "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71.",
-    "invalidation": "BTC reclaims 47.45k (then 48k touch odds jump toward 50%); sell the NO if BTC trades > 47.3k.",
+    "type": "entry_order",
+    "symbol": "WIFUSDT",
+    "side": "short",
+    "trigger": 0.115,
+    "stop": 0.1215,
+    "take_profit": 0.104,
+    "risk_pct": 0.03,
+    "expires_hours": 36,
+    "reason": "Breakdown pyramid of the BTC bear thesis via the weakest meme: WIF -3.6% 24h, below h1 EMA20 0.1181, longs paying 30% APR funding. A trade below 0.1150 (under the 0.116 24h low) = trapped longs unwind toward 0.104. Stop above h1 EMA20 and under the 0.122 24h high.",
+    "invalidation": "BTC reclaims 46.81k on an h1/4h close, or WIF back above 0.1215 after triggering.",
     "result": "done",
-    "detail": "bought 23.5 No shares at 0.710 for 16.70 USD on 'Will Bitcoin reach $48,000 December 14-20?' ok"
+    "detail": "short 932.23 when price goes below 0.115 (risk 3.0%, stop 0.1215, target 0.104, expires in 36h) ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 174.923104,
+ "cash_usd": 174.923116,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -191,6 +184,17 @@
    "qty": 4.03876,
    "expires": 1797866528259,
    "note": "Pyramid the BTC breakdown through another coin: a trade at 57.60 = SOL clearly below its h4 EMA20 58.10 and 24h low 58.85 while longs pay 18% APR funding (crowded). Fires only if the breakdown extends (core BTC short then in profit). Target 53.5 toward the December lows."
+  },
+  {
+   "symbol": "WIFUSDT",
+   "side": "short",
+   "trigger": 0.115,
+   "direction": "below",
+   "stop": 0.1215,
+   "tp": 0.104,
+   "qty": 932.23,
+   "expires": 1797880946977,
+   "note": "Breakdown pyramid of the BTC bear thesis via the weakest meme: WIF -3.6% 24h, below h1 EMA20 0.1181, longs paying 30% APR funding. A trade below 0.1150 (under the 0.116 24h low) = trapped longs unwind toward 0.104. Stop above h1 EMA20 and under the 0.122 24h high."
   }
  ],
  "balance_warning": false,

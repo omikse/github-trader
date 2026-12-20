@@ -1,5 +1,5 @@
 {
- "cash": 174.9231042168528,
+ "cash": 174.92311600866273,
  "positions": {
   "BTCUSDT": {
    "side": "short",
@@ -9,7 +9,7 @@
    "tp": 44000.0,
    "opened": 1797736080000,
    "entry_fee": 0.32922391118759997,
-   "mark": 46431.3,
+   "mark": 46424.5,
    "note": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
   }
  },
@@ -103,8 +103,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797751286857,
- "next_id": 19,
+ "last_ms": 1797751346977,
+ "next_id": 20,
  "orders": [
   {
    "id": "o18",
@@ -118,6 +118,19 @@
    "placed": 1797736928259,
    "expires": 1797866528259,
    "note": "Pyramid the BTC breakdown through another coin: a trade at 57.60 = SOL clearly below its h4 EMA20 58.10 and 24h low 58.85 while longs pay 18% APR funding (crowded). Fires only if the breakdown extends (core BTC short then in profit). Target 53.5 toward the December lows."
+  },
+  {
+   "id": "o19",
+   "symbol": "WIFUSDT",
+   "side": "short",
+   "qty": 932.23,
+   "trigger": 0.115,
+   "direction": "below",
+   "stop": 0.1215,
+   "tp": 0.104,
+   "placed": 1797751346977,
+   "expires": 1797880946977,
+   "note": "Breakdown pyramid of the BTC bear thesis via the weakest meme: WIF -3.6% 24h, below h1 EMA20 0.1181, longs paying 30% APR funding. A trade below 0.1150 (under the 0.116 24h low) = trapped longs unwind toward 0.104. Stop above h1 EMA20 and under the 0.122 24h high."
   }
  ],
  "order_events": [
@@ -288,6 +301,6 @@
  "income": {
   "funding": -0.1863546761757225,
   "carry": 0.0,
-  "interest": 0.043993742922117836
+  "interest": 0.0440055347320485
  }
 }
