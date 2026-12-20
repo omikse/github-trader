@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T11:19:50Z",
+ "updated": "2026-12-20T11:22:50Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 867.07,
- "return_pct": -13.02,
+ "equity_pln": 865.74,
+ "return_pct": -13.16,
  "max_drawdown_pct": 18.56,
  "control_pln": 1000.6,
  "control_trades": 2,
- "hodl_pln": 1034.63,
+ "hodl_pln": 1034.77,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.012974399999999999,
    "entry": 46136.155,
-   "mark": 46398.7,
-   "upnl": -3.406363847999977,
+   "mark": 46405.3,
+   "upnl": -3.4919948880000526,
    "stop": 46950.0,
    "tp": 44000.0,
    "liq": null,
    "leverage": null,
    "opened": 1797736080000,
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone.",
-   "upnl_pln": -14.12
+   "upnl_pln": -14.48
   }
  ],
  "closed_trades": [
@@ -117,22 +117,22 @@
  ],
  "trade_count": 6,
  "win_rate_pct": 16.7,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-20T09:21:27Z",
+  "time": "2026-12-20T11:22:50Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T09:21:16Z",
+  "decided_at": "2026-12-20T11:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 207.58,
-  "equity_pln": 860.57,
+  "equity_usd": 208.97,
+  "equity_pln": 866.37,
   "events": [],
-  "market_view": "BTC 46.33k pinned on the 46.12k floor (h1 EMA200 + 24h low) under falling h1 EMA20/50, bear regime intact (d1 RSI 36, -21% 30d). Short is -1% of equity and the thesis is untouched; the breakdown orders on SOL 57.60 and WIF 0.1150 are the pyramid if the floor cracks.",
-  "watch_next": "BTC h1 close < 46.12k (trail per plan: <45.6k stop 46.4k) vs 4h close > 46.81k (thesis dead). BTC 48k Dec 14-20 NO resolves ~05Z Dec 21. Hunt Polymarket for 10+ pt edges.",
-  "news": "No fresh catalyst on a quiet Sunday; ETF outflows ~$7.8B over 6 weeks keep the bid thin; nothing new on Russian mobilization since the Dec 18 troop-ceiling decree.",
+  "market_view": "BTC 46.4k chopping in a tight 46.22k-46.65k band just above the 46.12k floor, below h1 EMA20 46.62k; bear regime intact (d1 RSI 37, -21% 30d). Short stays with its 46,950 stop; breakdown orders on SOL and WIF stand ready below 24h lows.",
+  "watch_next": "BTC break of 46.12k (trail per plan) vs 4h close above 46.81k (cancel SOL/WIF orders); BTC 48k NO resolves ~05Z; BTC dip-to-40k NO if Yes bid >= 0.27.",
+  "news": "December BTC down 20%+ (Dec 16 close ~43.9k), weak ETF flows, crypto cap under $2T; quiet Sunday with no fresh catalyst.",
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 174.947843,
+ "cash_usd": 174.947878,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -183,7 +183,7 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 37.602332,
+ "other_value_usd": 37.367136,
  "predictions": [
   {
    "market": "3860600",
@@ -204,13 +204,13 @@
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "outcome": "No",
    "entry": 0.71,
-   "mark": 0.78,
+   "mark": 0.77,
    "end": "2026-12-21T05:00:00Z",
    "opened": 1797744087088,
    "shares": 23.5196,
    "cost": 17.381,
-   "value": 18.3453,
-   "pnl": 0.9643,
+   "value": 18.1101,
+   "pnl": 0.7291,
    "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71."
   }
  ],
