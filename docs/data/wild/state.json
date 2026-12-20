@@ -93,7 +93,7 @@
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
   }
  ],
- "last_closed_check_ms": 1797736928259,
+ "last_closed_check_ms": 1797737408234,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -102,12 +102,24 @@
   "o1:cancelled",
   "o10:filled",
   "o11:filled",
-  "o14:filled"
+  "o14:filled",
+  "o15:cancelled"
  ],
  "day": "2026-12-20",
  "day_start_equity": 214.89565067721458,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o15",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1592,
+   "time": 1797736928259,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "control": {
   "equity": 237.44775000210993,
   "pos": {
@@ -120,9 +132,9 @@
   "trades": 1,
   "wins": 0
  },
- "last_btc": 46355.2,
+ "last_btc": 46388.1,
  "spx_start": 7196.60009765625,
- "spx_at": 1797736300.0055606,
+ "spx_at": 1797737200.2753685,
  "spx_last": 7301.33,
  "last_decision_id": "2026-12-20T03:21:34Z"
 }
