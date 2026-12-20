@@ -1,18 +1,6 @@
 {
- "cash": 174.9542520956881,
- "positions": {
-  "BTCUSDT": {
-   "side": "short",
-   "qty": 0.012974399999999999,
-   "entry": 46136.155,
-   "stop": 46950.0,
-   "tp": 44000.0,
-   "opened": 1797736080000,
-   "entry_fee": 0.32922391118759997,
-   "mark": 46530.7,
-   "note": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
-  }
- },
+ "cash": 163.75542771689163,
+ "positions": {},
  "closed": [
   {
    "id": "t4",
@@ -91,6 +79,19 @@
    "why": "stop",
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
+  },
+  {
+   "id": "t20",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.012974399999999999,
+   "entry": 46136.155,
+   "exit": 46973.475,
+   "pnl": -11.5281,
+   "time": 1797772140000,
+   "why": "stop",
+   "opened": 1797736080000,
+   "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
   }
  ],
  "fills": [
@@ -103,8 +104,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797772010453,
- "next_id": 20,
+ "last_ms": 1797772490473,
+ "next_id": 21,
  "orders": [
   {
    "id": "o18",
@@ -244,12 +245,12 @@
    "shares": 23.06234866828087,
    "entry": 0.8260000000000001,
    "cost": 19.0495,
-   "mark": 0.8200000000000001,
+   "mark": 0.835,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "note": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
    "yes_bid": 0.163,
-   "yes_ask": 0.18
+   "yes_ask": 0.165
   },
   "7819998": {
    "question": "Will Bitcoin reach $48,000 December 14-20?",
@@ -257,12 +258,12 @@
    "shares": 23.519577464788732,
    "entry": 0.71,
    "cost": 17.380967746478873,
-   "mark": 0.75,
+   "mark": 0.76,
    "end": "2026-12-21T05:00:00Z",
    "opened": 1797744087088,
    "note": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71.",
    "yes_bid": 0.23,
-   "yes_ask": 0.25
+   "yes_ask": 0.24
   }
  },
  "pred_closed": [
@@ -301,6 +302,6 @@
  "income": {
   "funding": -0.15927151164309378,
   "carry": 0.0,
-  "interest": 0.048058457224611884
+  "interest": 0.04815764615014787
  }
 }

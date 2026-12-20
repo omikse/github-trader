@@ -91,9 +91,22 @@
    "why": "stop",
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
+  },
+  {
+   "id": "t20",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.012974399999999999,
+   "entry": 46136.155,
+   "exit": 46973.475,
+   "pnl": -11.5281,
+   "time": 1797772140000,
+   "why": "stop",
+   "opened": 1797736080000,
+   "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
   }
  ],
- "last_closed_check_ms": 1797772010453,
+ "last_closed_check_ms": 1797772490473,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -108,7 +121,22 @@
  "day": "2026-12-20",
  "day_start_equity": 214.89565067721458,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "position_closed",
+   "id": "t20",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.012974399999999999,
+   "entry": 46136.155,
+   "exit": 46973.475,
+   "pnl": -11.5281,
+   "time": 1797772140000,
+   "why": "stop",
+   "opened": 1797736080000,
+   "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
+  }
+ ],
  "control": {
   "equity": 241.3538778330758,
   "pos": null,
@@ -116,7 +144,7 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 46532.5,
+ "last_btc": 47076.2,
  "spx_start": 7196.60009765625,
  "spx_at": 1797771442.4466932,
  "spx_last": 7301.33,
