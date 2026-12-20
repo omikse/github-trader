@@ -1,14 +1,14 @@
-# Notebook (updated 2026-12-19T23:21Z)
+# Notebook (updated 2026-12-20T01:21Z)
 
 ## Big picture
 Regime: bear (-24% 30d, d1 RSI 38, Fed hiked Dec 9, Polymarket 0.82 Jan hike) interrupted by Friday's short squeeze (Dec 16 low 43.4k -> 47.45k Dec 19).
-23:16Z: BTC 47,038, coiling 46.55k-47.45k all Saturday. Above h1 EMA20 46.88k and h4 EMA50 46.34k = squeeze not dead; no breakout either. Funding cooled to 16%.
+01:11Z Sun: BTC 46,964, still coiling 46.55k-47.45k (24h -0.04%). Above h1 EMA20 46.88k and h4 EMA50 46.34k = squeeze not dead; no breakout either. Funding 12%.
 Levels: resistance 47.45k (24h high), d1 EMA20 49.28k, 50.4k. Support 46.55k (today's wick), 46.34k (h4 EMA50), 46.05k (h4 EMA20), 45.67k, 43.8k.
-ETH 1,559 (24h high 1,588.5), LINK 7.90 (high 8.08), SOL 60.15 (funding 55%!), NEAR 2.44 (ripped through h4 EMA50 2.42), LTC 43.7 (+9.7% 7d, funding -15%), WIF funding 41%.
+ETH 1,564 (24h high 1,588.5), LINK 7.89 (high 8.06), SOL 60.2 (funding 43%), LTC 43.46 (+8.6% 7d, funding -21%), BONK 2.06e-6 at 24h high (h4 RSI 71, funding -43% = shorts paying), WIF funding now -6%.
 Alts are bid broadly (DOGE/PEPE/BONK/LTC +4% 24h). Decision rule runs on two resting orders: BTC loses 46.15k -> short; ETH breaks 1,592 -> long. Whichever fires is the answer.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity ~$206 after NEAR loss (~855 PLN, -14%). Futures 1W/4L. Polymarket 2W/0L.
+1,000 PLN -> 3,000 PLN. Equity $214.13 (888 PLN, -11%). Futures 1W/4L. Polymarket 2W/0L.
 Weapon #1: trend/breakout with resting orders; trail winners. Risk 5-10%/trade, 15% only A+.
 Weapon #2: Polymarket mispricings 10+ pts after the spread; take profit at estimate. No forced bets.
 Never widen, never average down. Weekend = chop: let resting orders confirm direction. Avoid EURUSD (funding 171%).
@@ -23,9 +23,10 @@ Honest self-audit: 4 of 5 losses came from guessing direction inside a range. Ne
 ## Watchlist
 - BTC 4h close > 47.45k: cancel BTC short, look for SOL/LTC breakout longs (LTC above 44.3 with shorts paying -15% funding = squeeze fuel; stop ~42.6).
 - SOL breakout only after BTC daily close > 47.5k: entry above 61.2 (stop ~58.8). Funding 55% = crowded; careful.
-- If BTC short fills and runs: short WIF (funding 41%) below h4 EMA20 0.1149 instead of adding to BTC.
+- If BTC short fills and runs: short SOL (funding 43% = crowded longs) below h4 EMA20 ~58.2 instead of adding to BTC.
+- BONK squeeze long: shorts paying 43% APR at 24h high; long only on h1 close > 2.10e-6 with BTC not breaking down (stop ~1.99e-6).
 - PEPE blow-off fade: +17% 7d, h4 RSI 66. Short only on h1 close < 4.0e-6 after a top.
-- Polymarket 23:20Z: BTC 48k Dec 14-20 0.55/0.58 vs touch math ~0.54 (needs +2% in ~29h): fair. BTC >48k Dec 20 0.22 vs ~0.21: fair. BTC 47.5k Dec 0.93/0.94 vs ~0.95 with fee: <10 pts. Dip 40k 0.20, 42.5k 0.37: fair. Fed Jan hike 0.82: fair (revisit near CPI ~Jan 13). No new bets.
+- Polymarket 01:20Z: BTC 48k Dec 14-20 0.47/0.48 vs touch ~0.40 (needs +2.2% in ~23h, ATR 0.68%/h): 7 pts, below bar. BTC >48k Dec 20 0.177 vs ~0.15: fair. BTC 47.5k Dec 0.93/0.94 vs ~0.95 with fee: <10 pts. Dip 40k 0.20, 42.5k 0.37: fair. Fed Jan hike 0.82: fair (revisit near CPI ~Jan 13). No new bets.
 
 ## Lessons
 - BTC shorts #1 (-$7.87), #2 (-$12.44): shorting bounces in a crowded-short market got squeezed twice.
@@ -37,9 +38,10 @@ Honest self-audit: 4 of 5 losses came from guessing direction inside a range. Ne
 - Polymarket: take profit at my estimate; once data is out the crowd prices it right.
 
 ## Predictions
-- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh at 0.826 ($19.05), mark 0.84 (+$0.32). Yes bid/ask 0.147/0.16. My P(Yes) ~8-10%. Spike came from a troop-ceiling decree, not a mobilization. RISK: late Dec 2025 Putin signed conscription/reservist decrees (Dec 29-30); a repeat could be (mis)read as mobilization -> watch Dec 28-31. Sell if NO >= 0.93, exit on an official call-up decree. Resolves Dec 31.
+- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh at 0.826 ($19.05), mark 0.84 (+$0.32). Yes bid/ask 0.162/0.181 (mark 0.819, -$0.16). 01:20Z search: no new 2026 mobilization news. My P(Yes) ~8-10%. Spike came from a troop-ceiling decree, not a mobilization. RISK: late Dec 2025 Putin signed conscription/reservist decrees (Dec 29-30); a repeat could be (mis)read as mobilization -> watch Dec 28-31. Sell if NO >= 0.93, exit on an official call-up decree. Resolves Dec 31.
 
 ## Session log
+- 2026-12-20 01:21Z | equity $214.13 (888 PLN, -11%) | no action: BTC 46.96k mid-range, both orders armed, LINK above stop, Russia NO held, no 10-pt Polymarket edge.
 - 2026-12-19 23:21Z | equity $215.12 pre-close (892 PLN, -10.5%) | closed NEAR short (thesis dead: reclaimed h4 EMA50 vs flat BTC); kept LINK, both direction orders, Russia NO; Polymarket fair.
 - 2026-12-19 21:21Z | equity $218.61 | no action: BTC 47.19k under 47.45k, both orders armed.
 - 2026-12-19 19:22Z | equity $221.48 | BTC long stopped 46,627 (-$7.7), ETH stopped 1,539 (+$6.0), NEAR short filled 2.339. Placed BTC short 46,150 + ETH long 1,592 orders.
