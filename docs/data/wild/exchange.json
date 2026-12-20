@@ -1,6 +1,18 @@
 {
- "cash": 192.59687011752962,
- "positions": {},
+ "cash": 192.2677550031791,
+ "positions": {
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.012974399999999999,
+   "entry": 46136.155,
+   "stop": 46950.0,
+   "tp": 44000.0,
+   "opened": 1797736080000,
+   "entry_fee": 0.32922391118759997,
+   "mark": 46324.8,
+   "note": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
+  }
+ },
  "closed": [
   {
    "id": "t4",
@@ -91,22 +103,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797735968234,
+ "last_ms": 1797736448125,
  "next_id": 18,
  "orders": [
-  {
-   "id": "o14",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.012974399999999999,
-   "trigger": 46150,
-   "direction": "below",
-   "stop": 46950.0,
-   "tp": 44000.0,
-   "placed": 1797708168401,
-   "expires": 1797837768401,
-   "note": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
-  },
   {
    "id": "o15",
    "symbol": "ETHUSDT",
@@ -184,6 +183,15 @@
    "trigger": 2.34,
    "time": 1797701160000,
    "detail": "filled at 2.3393"
+  },
+  {
+   "id": "o14",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "filled",
+   "trigger": 46150,
+   "time": 1797736080000,
+   "detail": "filled at 46136.2"
   }
  ],
  "funding_rates": {
@@ -214,12 +222,12 @@
    "shares": 23.06234866828087,
    "entry": 0.8260000000000001,
    "cost": 19.0495,
-   "mark": 0.821,
+   "mark": 0.8200000000000001,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "note": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
-   "yes_bid": 0.167,
-   "yes_ask": 0.179
+   "yes_bid": 0.168,
+   "yes_ask": 0.18
   }
  },
  "pred_closed": [
@@ -258,6 +266,6 @@
  "income": {
   "funding": -0.21958883188723233,
   "carry": 0.0,
-  "interest": 0.04080214164401345
+  "interest": 0.04091093848109522
  }
 }
