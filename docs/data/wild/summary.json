@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T09:14:26Z",
+ "updated": "2026-12-20T09:21:27Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 857.76,
- "return_pct": -13.96,
+ "equity_pln": 860.52,
+ "return_pct": -13.68,
  "max_drawdown_pct": 18.56,
  "control_pln": 1000.6,
  "control_trades": 2,
- "hodl_pln": 1034.73,
+ "hodl_pln": 1035.14,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.012974399999999999,
    "entry": 46136.155,
-   "mark": 46403.4,
-   "upnl": -3.4673435280000335,
+   "mark": 46421.9,
+   "upnl": -3.7073699280000336,
    "stop": 46950.0,
    "tp": 44000.0,
    "liq": null,
    "leverage": null,
    "opened": 1797736080000,
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone.",
-   "upnl_pln": -14.37
+   "upnl_pln": -15.37
   }
  ],
  "closed_trades": [
@@ -117,37 +117,22 @@
  ],
  "trade_count": 6,
  "win_rate_pct": 16.7,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-20T07:22:26Z",
+  "time": "2026-12-20T09:21:27Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T07:21:22Z",
+  "decided_at": "2026-12-20T09:21:16Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 205.91,
-  "equity_pln": 853.68,
+  "equity_usd": 207.58,
+  "equity_pln": 860.57,
   "events": [],
-  "market_view": "BTC 46.4k chopping on the h1 EMA50 just above the 46.12k floor (24h low + h1 EMA200) after Friday's squeeze failed; bear regime intact below 46.81k. Crowded-long alts (SOL 40%, WIF 30% funding) are the leverage for the next down-leg once the floor breaks.",
-  "watch_next": "BTC break of 46.12k (SOL/WIF orders fire, trail BTC stop) vs h1/4h close above 46.81k (cancel orders, let stop work); BTC 48k NO resolves Dec 21 05Z.",
-  "news": "Quiet crypto Sunday, no fresh catalyst; Avengers: Doomsday Friday $180M with $370-388M weekend projections (Polymarket 360-400m bracket at 0.82 already fair).",
-  "actions": [
-   {
-    "type": "entry_order",
-    "symbol": "WIFUSDT",
-    "side": "short",
-    "trigger": 0.115,
-    "stop": 0.1215,
-    "take_profit": 0.104,
-    "risk_pct": 0.03,
-    "expires_hours": 36,
-    "reason": "Breakdown pyramid of the BTC bear thesis via the weakest meme: WIF -3.6% 24h, below h1 EMA20 0.1181, longs paying 30% APR funding. A trade below 0.1150 (under the 0.116 24h low) = trapped longs unwind toward 0.104. Stop above h1 EMA20 and under the 0.122 24h high.",
-    "invalidation": "BTC reclaims 46.81k on an h1/4h close, or WIF back above 0.1215 after triggering.",
-    "result": "done",
-    "detail": "short 932.23 when price goes below 0.115 (risk 3.0%, stop 0.1215, target 0.104, expires in 36h) ok"
-   }
-  ]
+  "market_view": "BTC 46.33k pinned on the 46.12k floor (h1 EMA200 + 24h low) under falling h1 EMA20/50, bear regime intact (d1 RSI 36, -21% 30d). Short is -1% of equity and the thesis is untouched; the breakdown orders on SOL 57.60 and WIF 0.1150 are the pyramid if the floor cracks.",
+  "watch_next": "BTC h1 close < 46.12k (trail per plan: <45.6k stop 46.4k) vs 4h close > 46.81k (thesis dead). BTC 48k Dec 14-20 NO resolves ~05Z Dec 21. Hunt Polymarket for 10+ pt edges.",
+  "news": "No fresh catalyst on a quiet Sunday; ETF outflows ~$7.8B over 6 weeks keep the bid thin; nothing new on Russian mobilization since the Dec 18 troop-ceiling decree.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 174.936604,
+ "cash_usd": 174.936687,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -198,20 +183,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 35.430099,
+ "other_value_usd": 36.34782,
  "predictions": [
   {
    "market": "3860600",
    "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
    "outcome": "No",
    "entry": 0.8260000000000001,
-   "mark": 0.802,
+   "mark": 0.8009999999999999,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "shares": 23.0623,
    "cost": 19.0495,
-   "value": 18.496,
-   "pnl": -0.5535,
+   "value": 18.4729,
+   "pnl": -0.5766,
    "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
   },
   {
@@ -219,13 +204,13 @@
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "outcome": "No",
    "entry": 0.71,
-   "mark": 0.72,
+   "mark": 0.76,
    "end": "2026-12-21T05:00:00Z",
    "opened": 1797744087088,
    "shares": 23.5196,
    "cost": 17.381,
-   "value": 16.9341,
-   "pnl": -0.4469,
+   "value": 17.8749,
+   "pnl": 0.4939,
    "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71."
   }
  ],
