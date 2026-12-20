@@ -1,8 +1,8 @@
-# Notebook (updated 2026-12-19T20:52:00Z)
+# Notebook (updated 2026-12-20T00:52:00Z)
 
 ## Big picture
-- Input 20:41Z (fresh). BTC 46,980: dipped from 47.2k to 46,546 (4h low) and recovered; still above 46.15-46.45k breakout zone and h4 ema20 46,045 / ema50 46,342. h1 RSI 59, h4 RSI 59. Range top 47,600 untested this weekend.
-- Breadth OK: ETH 1,547 retested 1,530 (4h low) and holds h1 ema20 1,546; LTC strongest (h4 RSI 72), PEPE +17% 7d. No alt dump.
+- Input 00:46Z (fresh). BTC 46,985: daily closed 47,041 (19 Dec), 4h lows 46,546-46,766 holding above 46.15-46.45k breakout zone and h4 ema20 46,140 / ema50 46,369. h1 RSI 57, h4 RSI 59. Range top 47,600 still untested (24h high 47,445).
+- Breadth OK: ETH 1,565 (+6.5% 7d) holds above h1 ema20 1,552 after 1,530 low; alts +1.5-3.7% 24h, no dump. LTC funding turned negative (-24%).
 - d1 still bearish overall: BTC -24% 30d, d1 ema20 49,285 / ema50 57,919, d1 RSI 38. Range 43.0-47.6k ~2.5 weeks; testing its top on a weekend.
 - Macro: Fed hiked in Dec, Jan hike ~82% on Polymarket, strong dollar (EUR 1.0661). Crypto rebounding with tech stocks into holidays.
 - What changes my mind: daily close above 47,600 -> d1 base, BTC longs on retest. Close back below 45,700 -> breakout failed. Daily close below 43,000 -> trend resumes toward 40.7k.
@@ -13,8 +13,8 @@
 - Coming off 2+ losses: only A/B+ setups with confirmation, small risk (1%), no chasing.
 
 ## Active plans
-- ETH LONG (filled 17:25Z at 1,548.46, risk 1%, stop 1,498, TP 1,650). Thesis: retest of 1,545-1,557 breakout zone in the breadth leader, above d1 ema20 1,507 and h4 ema20 1,494. Dipped to 1,530 and held. Manage: stop to ~1,550 once ETH > 1,600; then trail behind 4h higher lows. Close early if ETH 4h closes < 1,510 or BTC 4h < 45,700. Time limit: if still < 1,575 by ~17:00Z 21 Dec, scratch. No adds below entry.
-- EUR carry (opened 18 Dec 20:53Z, 25% of equity, notional 61.36): funding 162.6 -> 188.6 -> 165.8 -> 178.6 -> 209.5 -> 202.6 -> 174.1 -> 192.8% APR (20:41Z). Earned 0.305 vs fees 0.184 (net if closed -0.06); break-even within hours. Hold while funding > 40% APR; close if < 40% or negative, or capital needed.
+- ETH LONG (filled 17:25Z at 1,548.46, risk 1%, stop 1,498, TP 1,650). Thesis: retest of 1,545-1,557 breakout zone in the breadth leader, above d1 ema20 1,507 and h4 ema20 1,494. Dipped to 1,530 and held; now 1,565 (+0.75). Manage: stop to ~1,550 once ETH > 1,600; then trail behind 4h higher lows. Close early if ETH 4h closes < 1,510 or BTC 4h < 45,700. Time limit: if still < 1,575 by ~17:00Z 21 Dec, scratch. No adds below entry.
+- EUR carry (opened 18 Dec 20:53Z, 25% of equity, notional 61.36): funding 162.6 -> ... -> 192.8 -> 170.4% APR (00:46Z). Earned 0.355 vs fees 0.184 (net if closed -0.01); break-even now. Hold while funding > 40% APR; close if < 40% or negative, or capital needed.
 
 ## Watchlist
 - BTC range-break long: daily close above 47,600 with breadth -> long the retest of 47-47.6k, stop below 46,400, TP 49.2k (d1 ema20) then 50-51k. Already long ETH (same bet): if BTC triggers, take it at 0.75% max and keep total theme risk <= ~1.75%.
@@ -41,9 +41,10 @@
 - Record: 40 trades, 13W/27L, avg win 4.07 / avg loss -2.49, net -14.22. Low win rate -> only A setups, let winners run.
 
 ## Predictions
-- BTC reach $48,000 Dec 14-20 (market 7819998): NO bought at 0.39 (cost 5.40, 12.59 sh), mark 0.46 (+0.39). BTC 46,980 needs +2.2% in ~32h on a weekend; P(touch) ~0.38-0.42 (sigma ~2.5% over 1.3d), crowd Yes 0.535 -> NO fair ~0.60. Hold. Sell if NO bid >= ~0.62, or cut if BTC breaks 47,600 with volume. Resolves 21 Dec 05:00Z.
+- BTC reach $48,000 Dec 14-20 (market 7819998): NO bought at 0.39 (cost 5.40, 12.59 sh), mark 0.52 (+1.15). BTC 46,985 needs +2.2% in ~28h on a weekend; P(touch) ~0.35-0.40, crowd Yes 0.475 -> NO fair ~0.62. Hold. Sell if NO bid >= ~0.62, or cut if BTC breaks 47,600 with volume. Resolves 21 Dec 05:00Z.
 
 ## Session log
+- 2026-12-20T00:52:00Z | eq 247.49 (1,026.1 PLN) | Quiet; BTC 46.98k holds breakout zone, ETH 1,565. No actions: kept ETH long, EUR carry (170%), BTC-48k NO (0.52).
 - 2026-12-19T20:52:00Z | eq 245.88 (1,019.4 PLN) | ETH entry filled 1,548.46 (stop 1,498, TP 1,650). BTC dipped 46.5k, recovered 47k. No new actions; kept EUR carry (192.8%) and BTC-48k NO (0.46).
 - 2026-12-19T16:52:00Z | eq 245.55 (1,018.0 PLN) | Dead-calm weekend under 47.6k. Kept ETH entry 1,548 and EUR carry (174%). Bought NO on BTC 48k Dec 14-20 (2%, my 0.50 vs 0.63).
 - 2026-12-19T12:52:00Z | eq 245.50 (1,017.8 PLN) | Quiet weekend consolidation under 47.6k. No changes: ETH entry 1,548 resting, EUR carry kept (202.6%).
@@ -53,4 +54,3 @@
 - 2026-12-18T20:53:00Z | eq 245.46 | Opened EUR carry 25% (funding 188.6% APR, 2nd session >60%).
 - 2026-12-18T16:52:00Z | eq 245.45 | BTC short filled 44,987, stopped 45,723 (-2.60) on sweep-and-squeeze. Flat.
 - 2026-12-18T12:51:24Z | eq 248.05 | Re-anchored BTC short entry to 45,000.
-- 2026-12-18T06:51:08Z | eq 248.04 | Placed BTC pullback short entry 45,250.
