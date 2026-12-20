@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T17:16:11Z",
+ "updated": "2026-12-20T17:22:11Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 785.93,
- "return_pct": -21.16,
+ "equity_pln": 786.73,
+ "return_pct": -21.08,
  "max_drawdown_pct": 23.41,
  "control_pln": 1000.6,
  "control_trades": 2,
- "hodl_pln": 1043.17,
+ "hodl_pln": 1041.84,
  "spx_pln": 1011.41,
  "positions": [],
  "closed_trades": [
@@ -115,75 +115,48 @@
  ],
  "trade_count": 7,
  "win_rate_pct": 14.3,
- "brain_calls_today": 8,
+ "brain_calls_today": 9,
  "last_decision": {
-  "time": "2026-12-20T15:21:50Z",
+  "time": "2026-12-20T17:22:11Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T15:21:23Z",
+  "decided_at": "2026-12-20T17:21:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 192.69,
-  "equity_pln": 798.84,
+  "equity_usd": 189.77,
+  "equity_pln": 786.73,
   "events": [
    {
     "type": "order_cancelled",
-    "id": "o18",
-    "symbol": "SOLUSDT",
-    "side": "short",
+    "id": "o22",
+    "symbol": "ETHUSDT",
+    "side": "long",
     "status": "cancelled",
-    "trigger": 57.6,
-    "time": 1797772910507,
-    "detail": "cancelled by the brain"
-   },
-   {
-    "type": "order_cancelled",
-    "id": "o19",
-    "symbol": "WIFUSDT",
-    "side": "short",
-    "status": "cancelled",
-    "trigger": 0.115,
-    "time": 1797772910507,
+    "trigger": 1586,
+    "time": 1797780110529,
     "detail": "cancelled by the brain"
    }
   ],
-  "market_view": "Liquidation candle both ways: BTC swept 47,445 then 45,900 within one 4h bar and sits at 46.18k, back below h1 EMA20 46.56k (h1 RSI 42); ETH topped out $3.5 below my 1,586 trigger and wicked to 1,481. Range is now 45.9k-47.45k; bear regime on the daily (RSI 36, below d1 EMA20 49k).",
-  "watch_next": "BTC short order fill below 45,850; BTC-48k NO resolves ~05Z Dec 21 (hold to resolution unless BTC > 47.5k); Russia NO into year-end decrees.",
-  "news": "No new catalyst: no fresh Russian mobilization decree (Dec 18 was a troop-ceiling expansion); BTC headlines are about a -20% December and weak ETF flows.",
+  "market_view": "BTC 46,760 back mid-range (45.9k-47.45k box), h1 RSI 53, above h1 EMA20/50 but 4 failed tests of 47.45k overhead; daily trend still bear (d1 RSI 37, below d1 EMA20 49.0k). ETH the relative-strength leader (+5% 7d, h4 RSI 60, longs paid -7% APR). No edge inside the box, so I bracket it: BTC breakdown short order stays, ETH breakout long order added for the upside break.",
+  "watch_next": "Which bracket fires; BTC 4h close vs 45.85k / 47.5k; BTC-48k NO resolves ~05Z Dec 21; Russia NO into the Dec 28-31 decree window.",
+  "news": "No fresh catalyst: BTC down ~20% in December on weak ETF flows and a hawkish Fed; nothing new on Russian mobilization beyond the Dec 18 troop-ceiling decree.",
   "actions": [
    {
-    "type": "cancel_order",
-    "symbol": "ETHUSDT",
-    "reason": "Written invalidation hit: BTC h1 closed below 46.6k (46,140) before fill, and ETH rejected 1,582 to 1,481, now 1,525 below h1 EMA20 1,546. The rotation breakout is dead for today.",
-    "result": "done",
-    "detail": "cancelled 1 order(s)"
-   },
-   {
     "type": "entry_order",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "trigger": 45850,
-    "stop": 46650,
-    "take_profit": 44000,
+    "symbol": "ETHUSDT",
+    "side": "long",
+    "trigger": 1590,
+    "stop": 1535,
+    "take_profit": 1700,
     "risk_pct": 0.05,
     "expires_hours": 24,
-    "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf.",
-    "invalidation": "BTC back above 46,650 (h1 EMA20 reclaim) after the break = another sweep, not a breakdown.",
+    "reason": "Upside range break: a trade above 1,590 clears today's 1,582.5 sweep high with ETH the strongest major (+5.1% 7d vs BTC -1.7%), above d1 EMA20 1,512 and h4 EMA20/50 (1,515/1,481), h4 RSI 60, longs PAID funding (-7% APR, not crowded). Target 1,700 under the d1 EMA50 1,718. Stop 1,535 below the h1 EMA50 1,532 zone. Brackets the BTC breakdown short order: the market picks the side.",
+    "invalidation": "ETH back below 1,535 after the fill, or BTC breaks 45.85k first (cancel).",
     "result": "done",
-    "detail": "short 0.0113286 when price goes below 45850 (risk 5.0%, stop 46650.0, target 44000.0, expires in 24h) ok"
-   },
-   {
-    "type": "predict",
-    "market": "7819998",
-    "outcome": "No",
-    "stake_pct": 0.08,
-    "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20.",
-    "invalidation": "BTC 4h close above 47,500 (then 48k is a 1% move): sell. Otherwise hold to resolution, no selling into a wick at a bad bid (lost .4 doing that at 0.47).",
-    "result": "done",
-    "detail": "bought 19.3 No shares at 0.800 for 15.41 USD on 'Will Bitcoin reach $48,000 December 14-20?' ok"
+    "detail": "long 0.16719699999999998 when price goes above 1590 (risk 5.0%, stop 1535.0, target 1700.0, expires in 24h) ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 157.907061,
+ "cash_usd": 157.907135,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -220,10 +193,21 @@
    "qty": 0.0113286,
    "expires": 1797866510529,
    "note": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "trigger": 1590,
+   "direction": "above",
+   "stop": 1535.0,
+   "tp": 1700.0,
+   "qty": 0.16719699999999998,
+   "expires": 1797873731861,
+   "note": "Upside range break: a trade above 1,590 clears today's 1,582.5 sweep high with ETH the strongest major (+5.1% 7d vs BTC -1.7%), above d1 EMA20 1,512 and h4 EMA20/50 (1,515/1,481), h4 RSI 60, longs PAID funding (-7% APR, not crowded). Target 1,700 under the d1 EMA50 1,718. Stop 1,535 below the h1 EMA50 1,532 zone. Brackets the BTC breakdown short order: the market picks the side."
   }
  ],
  "balance_warning": false,
- "other_value_usd": 31.666356,
+ "other_value_usd": 31.859042,
  "predictions": [
   {
    "market": "3860600",
@@ -244,13 +228,13 @@
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "outcome": "No",
    "entry": 0.8,
-   "mark": 0.65,
+   "mark": 0.6599999999999999,
    "end": "2026-12-21T05:00:00Z",
    "opened": 1797780110529,
    "shares": 19.2686,
    "cost": 15.8003,
-   "value": 12.5246,
-   "pnl": -3.2757,
+   "value": 12.7173,
+   "pnl": -3.083,
    "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20."
   }
  ],
