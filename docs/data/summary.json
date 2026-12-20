@@ -1,35 +1,33 @@
 {
- "updated": "2026-12-20T13:55:15Z",
+ "updated": "2026-12-20T14:03:15Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1023.07,
- "return_pct": -4.03,
+ "equity_pln": 1009.21,
+ "return_pct": -5.33,
  "max_drawdown_pct": 13.94,
  "control_pln": 1348.34,
  "control_trades": 26,
- "hodl_pln": 594.72,
+ "hodl_pln": 587.31,
  "spx_pln": 1003.41,
- "positions": [
+ "positions": [],
+ "closed_trades": [
   {
+   "id": "t141",
    "symbol": "ETHUSDT",
    "side": "long",
-   "size": 0.04747,
+   "qty": 0.04747,
    "entry": 1548.4643999999998,
-   "mark": 1567.07,
-   "upnl": 0.8832078320000045,
-   "stop": 1498.0,
-   "tp": 1650.0,
-   "liq": null,
-   "leverage": null,
+   "exit": 1497.251,
+   "pnl": -2.5106,
+   "time": 1797775200000,
+   "why": "stop",
    "opened": 1797701100000,
    "reason": "Trend-continuation pullback buy in the breadth leader: ETH broke the 1,537 4h high and closed 1,557/1,575 on 4h, above d1 ema20 1,510 and h4 ema20/50. Buy the retest of the 1,545-1,557 breakout zone (rising h1 ema20) rather than chasing h1 RSI 76. Stop 1,498 below the 1,513 4h low and d1 ema20; TP 1,650 (~2R) beyond h4 ema200 1,581 and 1,588 high.",
-   "upnl_pln": 3.66
-  }
- ],
- "closed_trades": [
+   "pnl_pln": -10.41
+  },
   {
    "id": "t138",
    "symbol": "BTCUSDT",
@@ -587,8 +585,8 @@
    "pnl_pln": -22.38
   }
  ],
- "trade_count": 40,
- "win_rate_pct": 32.5,
+ "trade_count": 41,
+ "win_rate_pct": 31.7,
  "brain_calls_today": 4,
  "last_decision": {
   "time": "2026-12-20T12:51:15Z",
@@ -604,7 +602,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 240.348447,
+ "cash_usd": 237.888504,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -671,11 +669,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 61.36,
-   "earned": 0.5128,
+   "earned": 0.524,
    "fees": 0.1841,
-   "net_if_closed_now": 0.1446,
-   "funding_pct_per_hour": 0.01824,
-   "funding_apr_pct": 159.8,
+   "net_if_closed_now": 0.1558,
+   "funding_pct_per_hour": 0.01483,
+   "funding_apr_pct": 129.9,
    "opened": 1797627097369,
    "reason": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
   }
@@ -749,7 +747,7 @@
  ],
  "income_pln": {
   "funding": 3.29,
-  "carry": -1.37,
+  "carry": -1.33,
   "interest": 6.23
  },
  "cash_rate_pct": 4.101

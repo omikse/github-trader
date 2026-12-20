@@ -1,18 +1,6 @@
 {
- "cash": 240.3484472665227,
- "positions": {
-  "ETHUSDT": {
-   "side": "long",
-   "qty": 0.04747,
-   "entry": 1548.4643999999998,
-   "stop": 1498.0,
-   "tp": 1650.0,
-   "opened": 1797701100000,
-   "entry_fee": 0.040428082787399997,
-   "mark": 1567.07,
-   "note": "Trend-continuation pullback buy in the breadth leader: ETH broke the 1,537 4h high and closed 1,557/1,575 on 4h, above d1 ema20 1,510 and h4 ema20/50. Buy the retest of the 1,545-1,557 breakout zone (rising h1 ema20) rather than chasing h1 RSI 76. Stop 1,498 below the 1,513 4h low and d1 ema20; TP 1,650 (~2R) beyond h4 ema200 1,581 and 1,588 high."
-  }
- },
+ "cash": 237.8885040147912,
+ "positions": {},
  "closed": [
   {
    "id": "t5",
@@ -529,6 +517,19 @@
    "why": "stop",
    "opened": 1797605040000,
    "reason": "Trend-continuation short, same plan re-anchored: d1 downtrend, lower 4h highs (46,455 > 46,180 > 45,457 > 45,039 > 44,863). Pullback entry at h4 ema20 ~45,000, stop above the 45,457 4h lower high + ~250 buffer, TP just above 43k support. R:R ~2.6."
+  },
+  {
+   "id": "t141",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.04747,
+   "entry": 1548.4643999999998,
+   "exit": 1497.251,
+   "pnl": -2.5106,
+   "time": 1797775200000,
+   "why": "stop",
+   "opened": 1797701100000,
+   "reason": "Trend-continuation pullback buy in the breadth leader: ETH broke the 1,537 4h high and closed 1,557/1,575 on 4h, above d1 ema20 1,510 and h4 ema20/50. Buy the retest of the 1,545-1,557 breakout zone (rising h1 ema20) rather than chasing h1 RSI 76. Stop 1,498 below the 1,513 4h low and d1 ema20; TP 1,650 (~2R) beyond h4 ema200 1,581 and 1,588 high."
   }
  ],
  "fills": [
@@ -541,8 +542,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797774915803,
- "next_id": 141,
+ "last_ms": 1797775395928,
+ "next_id": 142,
  "orders": [],
  "order_events": [
   {
@@ -1393,29 +1394,29 @@
   }
  ],
  "funding_rates": {
-  "BTCUSDT": 1.494379166667e-06,
-  "ETHUSDT": 1.41410375e-05,
-  "SOLUSDT": 2.083216666667e-06,
-  "XRPUSDT": 2.65329166667e-07,
-  "DOGEUSDT": 5.9960125e-06,
-  "ADAUSDT": -1.259108333333e-06,
-  "AVAXUSDT": -9.525766666667e-06,
-  "LINKUSDT": -1.7840654166667e-05,
-  "SUIUSDT": 1.8304266666667e-05,
-  "PEPEUSDT": 1.4485495833333e-05,
-  "WIFUSDT": 1.3970475e-05,
-  "BONKUSDT": 4.6309425e-05,
-  "LTCUSDT": -4.370104166667e-06,
-  "DOTUSDT": -1.4204416666667e-05,
-  "NEARUSDT": 2.0201979166667e-05,
-  "PAXGUSDT": 2.1407475e-05,
-  "EURUSDT": 0.000182391875
+  "BTCUSDT": 1.49524e-05,
+  "ETHUSDT": 4.9570125e-06,
+  "SOLUSDT": 2.3946516666667e-05,
+  "XRPUSDT": 2.4230191666667e-05,
+  "DOGEUSDT": -3.127341666667e-06,
+  "ADAUSDT": -8.473175e-06,
+  "AVAXUSDT": -6.443645833333e-06,
+  "LINKUSDT": -4.4168125e-06,
+  "SUIUSDT": 4.7726125e-06,
+  "PEPEUSDT": -1.2798533333333e-05,
+  "WIFUSDT": -4.2429e-06,
+  "BONKUSDT": -2.0294183333333e-05,
+  "LTCUSDT": -1.91858333333e-07,
+  "DOTUSDT": -8.173483333333e-06,
+  "NEARUSDT": 1.016155e-05,
+  "PAXGUSDT": 5.1302375e-06,
+  "EURUSDT": 0.00014833635
  },
  "carry": {
   "EURUSDT": {
    "notional": 61.36,
    "opened": 1797627097369,
-   "earned": 0.5127807780018818,
+   "earned": 0.5239723434518818,
    "fees": 0.18408,
    "rate_at_open": 0.000215244137096774,
    "note": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
@@ -1517,8 +1518,8 @@
  ],
  "cash_rate": 0.04101,
  "income": {
-  "funding": 0.7939257685434107,
-  "carry": -0.331340468317128,
-  "interest": 1.5016290422893255
+  "funding": 0.7928766461930713,
+  "carry": -0.320148902867128,
+  "interest": 1.5017344231916474
  }
 }
