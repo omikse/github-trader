@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T01:14:08Z",
+ "updated": "2026-12-20T01:22:08Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 887.4,
- "return_pct": -10.98,
- "max_drawdown_pct": 13.57,
- "control_pln": 1014.57,
+ "equity_pln": 886.5,
+ "return_pct": -11.07,
+ "max_drawdown_pct": 13.61,
+ "control_pln": 1014.26,
  "control_trades": 1,
- "hodl_pln": 1047.2,
+ "hodl_pln": 1046.93,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 27.044500000000003,
    "entry": 7.90237,
-   "mark": 7.88862,
-   "upnl": -0.3718618749999981,
+   "mark": 7.88115,
+   "upnl": -0.5738842900000125,
    "stop": 7.8,
    "tp": 8.7,
    "liq": null,
    "leverage": null,
    "opened": 1797640200000,
    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short.",
-   "upnl_pln": -1.54
+   "upnl_pln": -2.38
   }
  ],
  "closed_trades": [
@@ -103,30 +103,37 @@
  ],
  "trade_count": 5,
  "win_rate_pct": 20.0,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-19T23:22:08Z",
+  "time": "2026-12-20T01:22:08Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-19T23:20:47Z",
+  "decided_at": "2026-12-20T01:20:58Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 215.15,
-  "equity_pln": 891.97,
-  "events": [],
-  "market_view": "BTC 47.04k still coiling under the 47.45k high, above h4 EMA50 46.34k: squeeze neither confirmed nor failed. Alts broadly bid; NEAR ripped through its h4 EMA50 to the 24h high, killing my relative-weakness short.",
-  "watch_next": "Which resting order fires: BTC < 46,150 (short) or ETH > 1,592 (long). BTC 4h close > 47.45k -> cancel BTC short, hunt SOL/LTC breakouts. LINK trail > 8.20.",
-  "news": "No fresh catalyst found; weekend chop after the Dec 16-19 squeeze off 43.4k, hawkish Fed backdrop unchanged.",
-  "actions": [
+  "equity_usd": 213.84,
+  "equity_pln": 886.52,
+  "events": [
    {
-    "type": "close",
+    "type": "position_closed",
+    "id": "t16",
     "symbol": "NEARUSDT",
-    "reason": "Thesis dead: short was a 'weakest large alt' fade, but NEAR reclaimed h4 EMA50 2.42 and pushed to the 2.46 24h high while BTC stayed flat, so the relative weakness is gone. Cut the loser instantly instead of waiting for the 2.47 stop.",
-    "result": "done",
-    "detail": "closed 90.224 at ~2.4399"
+    "side": "short",
+    "qty": 90.224,
+    "entry": 2.339298,
+    "exit": 2.44283263,
+    "pnl": -9.5786,
+    "time": 1797722528238,
+    "why": "manual close",
+    "opened": 1797701160000,
+    "reason": "Squeeze-failure hedge: NEAR is the weakest large alt (-2.3% 7d, below d1 EMA20 2.63, d1 RSI 38). A drop to 2.34 = loss of h4 EMA20 (2.34) and h1 EMA50 (2.35) = the bounce is over, likely alongside BTC losing 46.2k where my longs stop out. Stop above the 2.461 24h high, target the 2.22 breakdown shelf."
    }
-  ]
+  ],
+  "market_view": "BTC 46,964 has chopped 46.55k-47.45k for 24h: squeeze neither confirmed nor failed, sitting above h4 EMA50 46.37k. My two resting orders (BTC short <46,150, ETH long >1,592) are the decision engine; LINK long holds above its 7.80 stop. No Polymarket edge of 10+ pts.",
+  "watch_next": "Which order fires: BTC < 46,150 (short, cancel ETH order) or ETH > 1,592 (long). BTC 4h close > 47.45k -> cancel BTC short, hunt SOL/LTC/BONK breakouts. LINK trail > 8.20 -> 7.92. Russia NO: watch Dec 28-31 decrees.",
+  "news": "No fresh market-moving crypto or Russia-mobilization headlines found for this weekend; thin Sunday liquidity.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 195.587515,
+ "cash_usd": 195.587632,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -182,20 +189,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 18.888064,
+ "other_value_usd": 18.911126,
  "predictions": [
   {
    "market": "3860600",
    "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
    "outcome": "No",
    "entry": 0.8260000000000001,
-   "mark": 0.819,
+   "mark": 0.8200000000000001,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "shares": 23.0623,
    "cost": 19.0495,
-   "value": 18.8881,
-   "pnl": -0.1614,
+   "value": 18.9111,
+   "pnl": -0.1384,
    "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
   }
  ],
