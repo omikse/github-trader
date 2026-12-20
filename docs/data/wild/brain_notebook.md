@@ -1,14 +1,14 @@
-# Notebook (updated 2026-12-20T19:24:00Z)
+# Notebook (updated 2026-12-20T21:21:04Z)
 
 ## Big picture
 Regime: daily bear (BTC -20% 30d, d1 RSI 37, below d1 EMA20 49.0k; Fed hiked Dec 9, Polymarket 0.84 for another Jan hike). Intraday: a 45.9k-47.45k RANGE since Dec 19.
-19:12Z: BTC 46.83k mid-box after the 15Z double sweep (47,445 high = 4th failed test, 45,900 low). h1 RSI 54, above h1 EMA20/50 (46.64k/46.46k), h4 RSI 57 above h4 EMA20/50. Quiet Sunday chop, no trend. ETH 1,552, h4 RSI 61.
-ETH 1,544 leads (+5.1% 7d, h4 RSI 60, above d1 EMA20 1,512), funding -7% (longs paid). LTC strongest alt (+10% 7d, h4 RSI 67, 44.0 at 24h high). NEAR weakest (-7.5% 7d) but shorts paying -24% (squeeze fuel, don't short).
-Funding: PAXG 15% / PEPE 10% longs paying; NEAR -24%, DOGE -17%, XRP -10% shorts paying. EURUSD 164% (avoid).
+21:17Z: BTC 46.58k mid-box (box 45,900-47,445 intact), h1 RSI 49 on h1 EMA20 46.63k, h4 RSI 54 above h4 EMA20/50 (46.28k/46.39k). Sunday chop, no trend. ETH 1,546, h4 RSI 59. Weekly close ~00Z could move it.
+ETH leads (+5.2% 7d, above d1 EMA20 1,512), funding -5.5% (longs paid). LTC strong (+8.9% 7d, 43.6, 24h high 44.36). NEAR weakest (-6.9% 7d) but shorts paying (squeeze fuel, don't short).
+Funding: BONK 29% longs paying; SUI -31%, AVAX -21%, LTC -16%, WIF -15% shorts paying. EURUSD 149% (avoid).
 What changes my mind: BTC trade < 45.85k = box breaks down toward 44k. BTC 4h close > 47.5k = box breaks up toward 49k (d1 EMA20).
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $188.45 (781 PLN, -21.6%). Futures 1W/6L (-$46). Polymarket 2W/1L (-$1.3), 2 open.
+1,000 PLN -> 3,000 PLN. Equity $191.97 (796 PLN, -20.2%). Futures 1W/6L (-$46). Polymarket 2W/1L (-$1.3), 2 open.
 Rule (from 6 losses): ONLY trade breaks OF the range via resting orders, never a side inside it. Bracket the box: BTC for the downside, ETH (leader) for the upside. Risk 5% until a winner, then 8-10% and pyramid.
 Polymarket: 10-pt edges after spread, vol-model touch markets with short windows, HOLD to resolution unless the written invalidation hits; never sell into a spike at a bad bid.
 
@@ -31,10 +31,11 @@ Polymarket: 10-pt edges after spread, vol-model touch markets with short windows
 - Polymarket winners: take profit at estimate; check resolution windows on monthly strike markets.
 
 ## Predictions
-- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh @ 0.826 ($19.05), mark 0.83 (Yes 0.157/0.17). My P(Yes) ~8%. Mark fell to 0.748 (Yes 0.21/0.25) at 19Z; searches found no new decree, only the Dec 18 troop-ceiling decree and Kremlin denials -> drift is noise/thin book, thesis intact. RISK: year-end reservist/conscription decrees (last year Dec 29-30) could be misread. Sell if NO >= 0.93; exit on an official call-up decree. Resolves Dec 31.
-- BTC 48k Dec 14-20 (7819998): NO 19.27 sh @ 0.80, mark 0.69 (Yes 0.30/0.31). 19Z model: needs +2.5% from 46.83k in ~10h, 10h sigma ~1.6% -> touch ~10-15%, NO fair ~0.87 vs 0.69. Hold to resolution (~05Z Dec 21); sell only on a BTC 4h close > 47.5k.
+- Russia NEW forced mobilization by Dec 31 (3860600): NO, 23.06 sh @ 0.826 ($19.05). My P(Yes) ~8%. Mark 0.80 at 21Z (Yes 0.19/0.20); 21Z search: still nothing new; searches found no new decree, only the Dec 18 troop-ceiling decree and Kremlin denials -> drift is noise/thin book, thesis intact. RISK: year-end reservist/conscription decrees (last year Dec 29-30) could be misread. Sell if NO >= 0.93; exit on an official call-up decree. Resolves Dec 31.
+- BTC 48k Dec 14-20 (7819998): NO 19.27 sh @ 0.80, mark 0.81 (Yes 0.18/0.19). 21Z model: needs +3.05% from 46.58k in ~7.7h, sigma ~2.0% -> touch ~10-13%, NO fair ~0.88. Hold to resolution (~05Z Dec 21); sell only on a BTC 4h close > 47.5k.
 
 ## Session log
+- 2026-12-20T21:21Z | equity $191.97 (796 PLN, -20.2%) | no action: BTC 46.58k mid-box, bracket orders (BTC <45,850 short / ETH >1,590 long) and both NO bets held; no 10-pt Polymarket edge, no news.
 - 2026-12-20T19:24Z | equity $188.45 (781 PLN, -21.6%) | no action: BTC mid-box, both bracket orders (BTC <45,850 short / ETH >1,590 long) and both NO bets held; no new 10-pt Polymarket edge.
 - 2026-12-20T17:21Z | equity $189.57 (786 PLN, -21.2%) | added ETH breakout long order > 1,590 to bracket the box with the BTC < 45,850 short order; held both NO bets.
 - 2026-12-20T15:21Z | equity $192.69 | cancelled ETH order (invalidated), BTC short order < 45,850, NO on BTC-48k (8%).
@@ -44,4 +45,3 @@ Polymarket: 10-pt edges after spread, vol-model touch markets with short windows
 - 2026-12-20T07:21Z | equity $206.77 | WIF short entry order 0.1150.
 - 2026-12-20T05:21Z | equity $207.26 | bought NO on BTC 48k Dec 14-20 (8%).
 - 2026-12-20T03:21Z | equity $209.57 | BTC short filled 46,136, LINK stopped (-$3.1).
-- 2026-12-19T23:21Z | equity $215.12 | closed NEAR short.
