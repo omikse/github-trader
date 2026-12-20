@@ -104,9 +104,22 @@
    "why": "stop",
    "opened": 1797736080000,
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
+  },
+  {
+   "id": "t25",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0113286,
+   "entry": 45836.245,
+   "exit": 46296.48478,
+   "pnl": -5.7879,
+   "time": 1797808896716,
+   "why": "manual close",
+   "opened": 1797805920000,
+   "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
   }
  ],
- "last_closed_check_ms": 1797808896716,
+ "last_closed_check_ms": 1797809376711,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -125,7 +138,22 @@
  "day": "2026-12-20",
  "day_start_equity": 214.89565067721458,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "position_closed",
+   "id": "t25",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0113286,
+   "entry": 45836.245,
+   "exit": 46296.48478,
+   "pnl": -5.7879,
+   "time": 1797808896716,
+   "why": "manual close",
+   "opened": 1797805920000,
+   "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
+  }
+ ],
  "control": {
   "equity": 241.3538778330758,
   "pos": null,
@@ -133,9 +161,9 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 46284.1,
+ "last_btc": 46310.4,
  "spx_start": 7196.60009765625,
- "spx_at": 1797808089.4184172,
+ "spx_at": 1797809288.3685277,
  "spx_last": 7301.33,
  "last_decision_id": "2026-12-20T23:21:03Z"
 }
