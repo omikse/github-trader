@@ -1,5 +1,5 @@
 {
- "cash": 163.75542771689163,
+ "cash": 173.7042984310101,
  "positions": {},
  "closed": [
   {
@@ -104,34 +104,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797772490473,
- "next_id": 21,
+ "last_ms": 1797772910507,
+ "next_id": 23,
  "orders": [
   {
-   "id": "o18",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "qty": 4.03876,
-   "trigger": 57.6,
-   "direction": "below",
-   "stop": 59.6,
-   "tp": 53.5,
-   "placed": 1797736928259,
-   "expires": 1797866528259,
-   "note": "Pyramid the BTC breakdown through another coin: a trade at 57.60 = SOL clearly below its h4 EMA20 58.10 and 24h low 58.85 while longs pay 18% APR funding (crowded). Fires only if the breakdown extends (core BTC short then in profit). Target 53.5 toward the December lows."
-  },
-  {
-   "id": "o19",
-   "symbol": "WIFUSDT",
-   "side": "short",
-   "qty": 932.23,
-   "trigger": 0.115,
-   "direction": "below",
-   "stop": 0.1215,
-   "tp": 0.104,
-   "placed": 1797751346977,
-   "expires": 1797880946977,
-   "note": "Breakdown pyramid of the BTC bear thesis via the weakest meme: WIF -3.6% 24h, below h1 EMA20 0.1181, longs paying 30% APR funding. A trade below 0.1150 (under the 0.116 24h low) = trapped longs unwind toward 0.104. Stop above h1 EMA20 and under the 0.122 24h high."
+   "id": "o22",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.24862399999999998,
+   "trigger": 1586,
+   "direction": "above",
+   "stop": 1541.0,
+   "tp": 1690.0,
+   "placed": 1797772910507,
+   "expires": 1797859310507,
+   "note": "ETH relative-strength breakout: +7% 7d vs BTC -1%, back above d1 EMA20 1,515 (d1 RSI 51 vs BTC 38), h4 RSI 65 above h4 EMA20/50. A trade above the 1,582.5 24h high = new leg toward 1,650-1,700 (d1 EMA50 1,719). Stop below the 1,545 range shelf / h1 EMA20 zone. Same rotation that paid +$6 on Dec 19."
   }
  ],
  "order_events": [
@@ -215,6 +202,24 @@
    "trigger": 1592,
    "time": 1797736928259,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o18",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 57.6,
+   "time": 1797772910507,
+   "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o19",
+   "symbol": "WIFUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 0.115,
+   "time": 1797772910507,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -245,25 +250,12 @@
    "shares": 23.06234866828087,
    "entry": 0.8260000000000001,
    "cost": 19.0495,
-   "mark": 0.835,
+   "mark": 0.819,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "note": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
-   "yes_bid": 0.163,
-   "yes_ask": 0.165
-  },
-  "7819998": {
-   "question": "Will Bitcoin reach $48,000 December 14-20?",
-   "outcome": "No",
-   "shares": 23.519577464788732,
-   "entry": 0.71,
-   "cost": 17.380967746478873,
-   "mark": 0.76,
-   "end": "2026-12-21T05:00:00Z",
-   "opened": 1797744087088,
-   "note": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71.",
-   "yes_bid": 0.23,
-   "yes_ask": 0.24
+   "yes_bid": 0.166,
+   "yes_ask": 0.181
   }
  },
  "pred_closed": [
@@ -296,12 +288,27 @@
    "opened": 1797628927428,
    "why": "sold",
    "reason": "My P ~58-60% vs ~0.45 ask. Bar is Spider-Man: Brand New Day's $360M opening. Doomsday's $75M record previews beat BND's $72M; the same 5.0x multiple gives ~$375M, and Boxoffice Pro forecasts $370-400M. The crowd is pricing it below a coin flip despite the tracking being above the bar."
+  },
+  {
+   "id": "p21",
+   "market": "7819998",
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "shares": 23.519577464788732,
+   "entry": 0.71,
+   "exit": 0.47,
+   "cost": 17.381,
+   "pnl": -7.4322,
+   "time": 1797772910507,
+   "opened": 1797744087088,
+   "why": "sold",
+   "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.15927151164309378,
   "carry": 0.0,
-  "interest": 0.04815764615014787
+  "interest": 0.04824709266299523
  }
 }
