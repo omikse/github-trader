@@ -1,14 +1,13 @@
 {
-  "id": "2026-12-20T03:21:34Z",
-  "decided_at": "2026-12-20T03:21:34Z",
+  "id": "2026-12-20T05:21:20Z",
+  "decided_at": "2026-12-20T05:21:20Z",
   "model": "claude-opus-5-5",
-  "market_view": "Friday's squeeze failed: BTC dumped 47.04k -> 46.12k in the 03Z 4h candle, losing h4/h1 EMA50 and filling my 46,150 short. Alts falling in lockstep; direction call is down until BTC reclaims 46.81k.",
-  "news": "No fresh catalyst found; no new Russian mobilization news (only last year's Dec 29-30 conscription decrees as a precedent to watch).",
-  "watch_next": "BTC follow-through below 46.07k (h4 EMA20) toward 45.6k to trail the stop to 46,400; SOL order fill at 57.60; any 4h close back above 46.81k = breakdown failed.",
+  "market_view": "BTC 46,399 grinding under h1 EMA20 46.75k after the failed 47.45k squeeze; h4 RSI 53, d1 bear (RSI 37, below d1 EMA20 49k). Quiet Sunday tape, core short slightly underwater but thesis intact until 46.81k reclaims.",
+  "news": "No new catalyst found: no fresh Russian mobilization decree (only last year's Dec 29-30 conscription/reservist decrees); Fed Jan hike ~0.82 priced.",
+  "watch_next": "BTC h1 close > 46.81k (thesis weakening) vs < 46.1k (h4 EMA20 / h1 EMA200 break -> trail to 46,400 once < 45,600). SOL 57.60 order. BTC 48k week market resolves ~Dec 21 05Z.",
   "actions": [
-    {"type": "cancel_order", "symbol": "ETHUSDT", "reason": "Plan rule: cancel the ETH breakout long if the BTC squeeze-failure short fires. It fired; ETH is 3.4% below the trigger and falling with BTC."},
-    {"type": "entry_order", "symbol": "SOLUSDT", "side": "short", "trigger": 57.6, "stop": 59.6, "take_profit": 53.5, "risk_pct": 0.04, "expires_hours": 36,
-      "reason": "Pyramid the BTC breakdown through another coin: a trade at 57.60 = SOL clearly below its h4 EMA20 58.10 and 24h low 58.85 while longs pay 18% APR funding (crowded). Fires only if the breakdown extends (core BTC short then in profit). Target 53.5 toward the December lows.",
-      "invalidation": "BTC 4h close back above 46.81k, or SOL reclaiming 59.6 (above h1 EMA20 / 24h mid)."}
+    {"type": "predict", "market": "7819998", "outcome": "No", "stake_pct": 0.08,
+      "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71.",
+      "invalidation": "BTC reclaims 47.45k (then 48k touch odds jump toward 50%); sell the NO if BTC trades > 47.3k."}
   ]
 }
