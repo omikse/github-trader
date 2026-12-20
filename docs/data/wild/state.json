@@ -106,7 +106,7 @@
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone."
   }
  ],
- "last_closed_check_ms": 1797772910507,
+ "last_closed_check_ms": 1797773390465,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -116,12 +116,35 @@
   "o10:filled",
   "o11:filled",
   "o14:filled",
-  "o15:cancelled"
+  "o15:cancelled",
+  "o18:cancelled",
+  "o19:cancelled"
  ],
  "day": "2026-12-20",
  "day_start_equity": 214.89565067721458,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o18",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 57.6,
+   "time": 1797772910507,
+   "detail": "cancelled by the brain"
+  },
+  {
+   "type": "order_cancelled",
+   "id": "o19",
+   "symbol": "WIFUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 0.115,
+   "time": 1797772910507,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "control": {
   "equity": 241.3538778330758,
   "pos": null,
@@ -129,7 +152,7 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 47023.2,
+ "last_btc": 47191.9,
  "spx_start": 7196.60009765625,
  "spx_at": 1797772641.2117379,
  "spx_last": 7301.33,
