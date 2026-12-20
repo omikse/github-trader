@@ -1,9 +1,12 @@
 {
- "id": "2026-12-20T21:21:04Z",
- "decided_at": "2026-12-20T21:21:04Z",
- "model": "claude-opus-5-5",
- "market_view": "BTC 46.58k chopping mid-box (45,900-47,445) on a quiet Sunday; h1 neutral, h4 slightly positive, daily still bear. ETH 1,546 leads but under its 1,582 sweep high. No edge inside the range.",
- "news": "No new market-moving crypto news; no new Russian mobilization decree (only the Dec 18 troop-ceiling decree).",
- "watch_next": "Weekly close ~00Z: BTC < 45,850 fills the short, ETH > 1,590 fills the long. BTC-48k NO resolves ~05Z Dec 21.",
- "actions": []
+  "id": "2026-12-20T23:21:03Z",
+  "decided_at": "2026-12-20T23:21:03Z",
+  "model": "claude-opus-5-5",
+  "market_view": "The BTC short filled at 45,836 on the box break, but price only wicked to 45,688 and snapped back above the 45,900 box low to 46,232 (h4 EMA20). That's a failed breakdown/sweep, the exact pattern that has squeezed me 4 times in this range. Daily regime is still bear, ETH 1,536 under its 1,582 sweep high.",
+  "news": "No new catalyst: BTC trades in range on weak ETF flows; no Russian mobilization decree beyond the Dec 18 troop-ceiling order.",
+  "watch_next": "Weekly close at 00Z. BTC < 45,600 (below the new 45,688 sweep low) re-fires the short; ETH > 1,590 fires the long. BTC-48k NO resolves ~05Z.",
+  "actions": [
+    {"type": "close", "symbol": "BTCUSDT", "reason": "Breakdown failed: the 45,688 wick was reclaimed back above the 45,900 box low within the hour (now 46,232). A range break that cannot hold below the old low is a sweep, not a trend move; per my lesson I cut at -$4.6 instead of riding it to the 46,650 stop (-$9)."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 45600, "stop": 46250, "take_profit": 44000, "risk_pct": 0.05, "expires_hours": 24, "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf.", "invalidation": "BTC 4h close > 47,000 before fill (cancel), or a trade back above 46,250 after fill."}
+  ]
 }
