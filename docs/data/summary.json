@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T01:55:24Z",
+ "updated": "2026-12-20T02:03:24Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1026.1,
- "return_pct": -3.75,
+ "equity_pln": 1025.43,
+ "return_pct": -3.81,
  "max_drawdown_pct": 13.94,
- "control_pln": 1369.0,
+ "control_pln": 1365.25,
  "control_trades": 25,
- "hodl_pln": 592.53,
+ "hodl_pln": 591.15,
  "spx_pln": 1003.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 0.04747,
    "entry": 1548.4643999999998,
-   "mark": 1564.08,
-   "upnl": 0.7412725320000041,
+   "mark": 1560.29,
+   "upnl": 0.5613612320000058,
    "stop": 1498.0,
    "tp": 1650.0,
    "liq": null,
    "leverage": null,
    "opened": 1797701100000,
    "reason": "Trend-continuation pullback buy in the breadth leader: ETH broke the 1,537 4h high and closed 1,557/1,575 on 4h, above d1 ema20 1,510 and h4 ema20/50. Buy the retest of the 1,545-1,557 breakout zone (rising h1 ema20) rather than chasing h1 RSI 76. Stop 1,498 below the 1,513 4h low and d1 ema20; TP 1,650 (~2R) beyond h4 ema200 1,581 and 1,588 high.",
-   "upnl_pln": 3.07
+   "upnl_pln": 2.33
   }
  ],
  "closed_trades": [
@@ -604,7 +604,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 240.207431,
+ "cash_usd": 240.218091,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -676,11 +676,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 61.36,
-   "earned": 0.3664,
+   "earned": 0.3783,
    "fees": 0.1841,
-   "net_if_closed_now": -0.0018,
-   "funding_pct_per_hour": 0.01946,
-   "funding_apr_pct": 170.4,
+   "net_if_closed_now": 0.0102,
+   "funding_pct_per_hour": 0.0202,
+   "funding_apr_pct": 176.9,
    "opened": 1797627097369,
    "reason": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
   }
@@ -754,7 +754,7 @@
  ],
  "income_pln": {
   "funding": 3.35,
-  "carry": -1.98,
+  "carry": -1.93,
   "interest": 6.19
  },
  "cash_rate_pct": 4.101
