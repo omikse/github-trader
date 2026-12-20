@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T05:15:26Z",
+ "updated": "2026-12-20T05:21:27Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 860.27,
- "return_pct": -13.71,
+ "equity_pln": 862.32,
+ "return_pct": -13.5,
  "max_drawdown_pct": 17.17,
  "control_pln": 1000.6,
  "control_trades": 2,
- "hodl_pln": 1034.21,
+ "hodl_pln": 1032.74,
  "spx_pln": 1011.41,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.012974399999999999,
    "entry": 46136.155,
-   "mark": 46380.3,
-   "upnl": -3.1676348880000527,
+   "mark": 46314.2,
+   "upnl": -2.310027047999977,
    "stop": 46950.0,
    "tp": 44000.0,
    "liq": null,
    "leverage": null,
    "opened": 1797736080000,
    "reason": "Squeeze failure: a trade below 46,150 = loss of h4 EMA50 46.31k and h1 EMA50 46.16k after the 47.45k high failed, with longs paying 19% APR funding (crowded). Bear regime (d1 RSI 37, -24% 30d, below d1 EMA20 49.26k) resumes toward the 44k-43.8k lows. Stop above the 46.78k h1 EMA20 / today's bounce zone.",
-   "upnl_pln": -13.13
+   "upnl_pln": -9.58
   }
  ],
  "closed_trades": [
@@ -117,69 +117,44 @@
  ],
  "trade_count": 6,
  "win_rate_pct": 16.7,
- "brain_calls_today": 2,
+ "brain_calls_today": 3,
  "last_decision": {
-  "time": "2026-12-20T03:22:08Z",
+  "time": "2026-12-20T05:21:27Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T03:21:34Z",
+  "decided_at": "2026-12-20T05:21:20Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 208.34,
-  "equity_pln": 863.72,
+  "equity_usd": 208.74,
+  "equity_pln": 865.38,
   "events": [
    {
-    "type": "position_closed",
-    "id": "t17",
-    "symbol": "LINKUSDT",
+    "type": "order_cancelled",
+    "id": "o15",
+    "symbol": "ETHUSDT",
     "side": "long",
-    "qty": 27.044500000000003,
-    "entry": 7.90237,
-    "exit": 7.7961,
-    "pnl": -3.1075,
-    "time": 1797735780000,
-    "why": "stop",
-    "opened": 1797640200000,
-    "reason": "Strongest large alt: +7.7% 7d, above h4 EMA20/50 (7.43/7.35), h4 RSI 67. Longs are PAID funding (-10.5% APR), so the move isn't crowded. A break above the 24h high 7.856 opens 8.5-8.7. Relative-strength leg next to the ETH long, against the BTC short."
-   },
-   {
-    "type": "order_filled",
-    "id": "o14",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "status": "filled",
-    "trigger": 46150,
-    "time": 1797736080000,
-    "detail": "filled at 46136.2"
+    "status": "cancelled",
+    "trigger": 1592,
+    "time": 1797736928259,
+    "detail": "cancelled by the brain"
    }
   ],
-  "market_view": "Friday's squeeze failed: BTC dumped 47.04k -> 46.12k in the 03Z 4h candle, losing h4/h1 EMA50 and filling my 46,150 short. Alts falling in lockstep; direction call is down until BTC reclaims 46.81k.",
-  "watch_next": "BTC follow-through below 46.07k (h4 EMA20) toward 45.6k to trail the stop to 46,400; SOL order fill at 57.60; any 4h close back above 46.81k = breakdown failed.",
-  "news": "No fresh catalyst found; no new Russian mobilization news (only last year's Dec 29-30 conscription decrees as a precedent to watch).",
+  "market_view": "BTC 46,399 grinding under h1 EMA20 46.75k after the failed 47.45k squeeze; h4 RSI 53, d1 bear (RSI 37, below d1 EMA20 49k). Quiet Sunday tape, core short slightly underwater but thesis intact until 46.81k reclaims.",
+  "watch_next": "BTC h1 close > 46.81k (thesis weakening) vs < 46.1k (h4 EMA20 / h1 EMA200 break -> trail to 46,400 once < 45,600). SOL 57.60 order. BTC 48k week market resolves ~Dec 21 05Z.",
+  "news": "No new catalyst found: no fresh Russian mobilization decree (only last year's Dec 29-30 conscription/reservist decrees); Fed Jan hike ~0.82 priced.",
   "actions": [
    {
-    "type": "cancel_order",
-    "symbol": "ETHUSDT",
-    "reason": "Plan rule: cancel the ETH breakout long if the BTC squeeze-failure short fires. It fired; ETH is 3.4% below the trigger and falling with BTC.",
+    "type": "predict",
+    "market": "7819998",
+    "outcome": "No",
+    "stake_pct": 0.08,
+    "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71.",
+    "invalidation": "BTC reclaims 47.45k (then 48k touch odds jump toward 50%); sell the NO if BTC trades > 47.3k.",
     "result": "done",
-    "detail": "cancelled 1 order(s)"
-   },
-   {
-    "type": "entry_order",
-    "symbol": "SOLUSDT",
-    "side": "short",
-    "trigger": 57.6,
-    "stop": 59.6,
-    "take_profit": 53.5,
-    "risk_pct": 0.04,
-    "expires_hours": 36,
-    "reason": "Pyramid the BTC breakdown through another coin: a trade at 57.60 = SOL clearly below its h4 EMA20 58.10 and 24h low 58.85 while longs pay 18% APR funding (crowded). Fires only if the breakdown extends (core BTC short then in profit). Target 53.5 toward the December lows.",
-    "invalidation": "BTC 4h close back above 46.81k, or SOL reclaiming 59.6 (above h1 EMA20 / 24h mid).",
-    "result": "done",
-    "detail": "short 4.03876 when price goes below 57.6 (risk 4.0%, stop 59.6, target 53.5, expires in 36h) ok"
+    "detail": "bought 23.5 No shares at 0.710 for 16.70 USD on 'Will Bitcoin reach $48,000 December 14-20?' ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 192.290776,
+ "cash_usd": 174.909887,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -219,21 +194,35 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 18.380692,
+ "other_value_usd": 35.397892,
  "predictions": [
   {
    "market": "3860600",
    "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
    "outcome": "No",
    "entry": 0.8260000000000001,
-   "mark": 0.7969999999999999,
+   "mark": 0.821,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797657750314,
    "shares": 23.0623,
    "cost": 19.0495,
-   "value": 18.3807,
-   "pnl": -0.6688,
+   "value": 18.9342,
+   "pnl": -0.1153,
    "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
+  },
+  {
+   "market": "7819998",
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "entry": 0.71,
+   "mark": 0.7,
+   "end": "2026-12-21T05:00:00Z",
+   "opened": 1797744087088,
+   "shares": 23.5196,
+   "cost": 17.381,
+   "value": 16.4637,
+   "pnl": -0.9173,
+   "reason": "BTC needs +3.45% (46.4k -> 48k) within ~24h on a quiet Sunday after the 47.45k squeeze high failed twice; h1 ATR 0.68%, recent daily ranges ~1-2k. Touch model ~12-15% Yes vs 0.29-0.30 priced = ~14 pt edge on NO at ~0.71."
   }
  ],
  "pred_closed": [
