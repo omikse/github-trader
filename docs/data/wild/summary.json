@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-21T19:56:01Z",
+ "updated": "2026-12-21T20:04:01Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.142,
- "equity_pln": 843.85,
- "return_pct": -15.28,
+ "equity_pln": 851.26,
+ "return_pct": -14.53,
  "max_drawdown_pct": 24.27,
- "control_pln": 1024.19,
+ "control_pln": 1028.42,
  "control_trades": 2,
- "hodl_pln": 998.24,
- "spx_pln": 1015.37,
+ "hodl_pln": 995.34,
+ "spx_pln": 1015.26,
  "positions": [
   {
    "symbol": "BTCUSDT",
    "side": "short",
    "size": 0.0134889,
    "entry": 45586.32,
-   "mark": 44808.9,
-   "upnl": 10.486540637999976,
+   "mark": 44677.9,
+   "upnl": 12.253586537999976,
    "stop": 45480.0,
    "tp": 42600.0,
    "liq": null,
    "leverage": null,
    "opened": 1797821700000,
    "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf.",
-   "upnl_pln": 43.44
+   "upnl_pln": 50.75
   }
  ],
  "closed_trades": [
@@ -250,7 +250,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 193.232253,
+ "cash_usd": 193.265748,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -259,7 +259,7 @@
    "side": "short",
    "entry": 45586.5953,
    "qty": 0.00785028824626373,
-   "stop": 45566.06825313195
+   "stop": 45518.09027634335
   }
  },
  "pairs": {
@@ -383,19 +383,19 @@
   {
    "symbol": "EURUSDT",
    "notional": 123.15,
-   "earned": 0.0,
+   "earned": 0.0205,
    "fees": 0.3695,
-   "net_if_closed_now": -0.7389,
-   "funding_pct_per_hour": 0.01663,
-   "funding_apr_pct": 145.7,
+   "net_if_closed_now": -0.7184,
+   "funding_pct_per_hour": 0.01357,
+   "funding_apr_pct": 118.9,
    "opened": 1797881041791,
    "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
   }
  ],
  "carry_closed": [],
  "income_pln": {
-  "funding": -0.08,
-  "carry": -1.53,
+  "funding": -0.02,
+  "carry": -1.45,
   "interest": 0.29
  },
  "cash_rate_pct": 4.101
