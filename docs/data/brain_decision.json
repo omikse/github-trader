@@ -1,9 +1,22 @@
 {
-  "id": "2026-12-21T00:51:16Z",
-  "decided_at": "2026-12-21T00:51:16Z",
+  "id": "2026-12-21T20:51:36Z",
+  "decided_at": "2026-12-21T20:51:36Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 46.1k swept 45,688 in the 20-24Z candle but closed it at 46,405, so the 45.7-47.6k range is intact with a slightly heavy tone. d1 still bearish, alts soft, ETH holding above its h4 ema20. No confirmed break, so no trade.",
-  "news": "US spot BTC ETFs lost about $902M in the week to 18 Dec and a BoJ hike to 1.50% takes effect 21 Dec: headwinds, but no trigger.",
-  "watch_next": "4h close below 45,700 with ETH < 1,510 (short the retest) or daily close above 47,600 (long the retest); ETH 4h close above 1,585. BTC-48k NO resolves 05Z; EUR funding must stay > 40% APR.",
-  "actions": []
+  "market_view": "BTC broke the 45.7k floor of its inner range on 4h closes and trades 44.6k, with every alt down 4-8% and ETH back below 1,510. d1 trend is bearish, but h1 RSI 30 is too stretched to sell at market, so I want the retest.",
+  "news": "US spot BTC ETFs lost about $902M in the week to 18 Dec and roughly $263-270M was liquidated in 24h, mostly longs; US PCE on 23 Dec and a large options expiry on 25 Dec are ahead.",
+  "watch_next": "Whether the 45,250 short fills; 4h close above 46,050 cancels the idea; below 43,900 unfilled, re-anchor. EUR funding must stay > 40% APR.",
+  "actions": [
+    {
+      "type": "entry_order",
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "trigger": 45250,
+      "stop": 46200,
+      "take_profit": 43150,
+      "risk_pct": 0.01,
+      "expires_hours": 24,
+      "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses.",
+      "invalidation": "4h close back above 46,050 (breakdown failed, back in range)."
+    }
+  ]
 }
