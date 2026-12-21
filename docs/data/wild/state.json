@@ -119,7 +119,7 @@
    "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
   }
  ],
- "last_closed_check_ms": 1797848240443,
+ "last_closed_check_ms": 1797848720473,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -163,6 +163,22 @@
    "trigger": 45600,
    "time": 1797821700000,
    "detail": "filled at 45586.3"
+  },
+  {
+   "type": "prediction_settled",
+   "id": "p27",
+   "market": "7819998",
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "shares": 19.268624999999997,
+   "entry": 0.8,
+   "exit": 1.0,
+   "cost": 15.8003,
+   "pnl": 3.4684,
+   "time": 1797848300479,
+   "opened": 1797780110529,
+   "why": "resolved win",
+   "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20."
   }
  ],
  "control": {
@@ -177,9 +193,9 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 45144.8,
+ "last_btc": 45151.3,
  "spx_start": 7196.60009765625,
- "spx_at": 1797847132.0829952,
+ "spx_at": 1797848332.3696463,
  "spx_last": 7301.33,
  "last_decision_id": "2026-12-20T23:21:03Z"
 }
