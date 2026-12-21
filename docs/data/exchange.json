@@ -1,5 +1,5 @@
 {
- "cash": 238.13110321704667,
+ "cash": 250.7235281499827,
  "positions": {},
  "closed": [
   {
@@ -542,8 +542,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797848271604,
- "next_id": 142,
+ "last_ms": 1797848751676,
+ "next_id": 143,
  "orders": [],
  "order_events": [
   {
@@ -1484,21 +1484,7 @@
    "reason": "EUR perp funding has stayed > +75% APR for 4+ sessions and is now +220% APR (0.6%/day): break-even ~1 day at current rate, ~3 days at 80%. Non-meme, low-vol underlying. Close if funding < 30% APR for 2 sessions or negative."
   }
  ],
- "predictions": {
-  "7819998": {
-   "question": "Will Bitcoin reach $48,000 December 14-20?",
-   "outcome": "No",
-   "shares": 12.59230769230769,
-   "entry": 0.39,
-   "cost": 5.4021,
-   "mark": 0.997,
-   "end": "2026-12-21T05:00:00Z",
-   "opened": 1797699120032,
-   "note": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair.",
-   "yes_bid": null,
-   "yes_ask": 0.001
-  }
- },
+ "predictions": {},
  "pred_closed": [
   {
    "id": "p61",
@@ -1514,12 +1500,27 @@
    "opened": 1792704918998,
    "why": "resolved win",
    "reason": "My P(Fed holds 28 Oct) ~97% vs 0.94 ask: news flow says consensus hold, hike talk moved to December, hike odds fell 22pts in a week. EV ~+3% over 6 days; sized small because payoff is asymmetric against me."
+  },
+  {
+   "id": "p142",
+   "market": "7819998",
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "outcome": "No",
+   "shares": 12.59230769230769,
+   "entry": 0.39,
+   "exit": 1.0,
+   "cost": 5.4021,
+   "pnl": 7.1902,
+   "time": 1797848331325,
+   "opened": 1797699120032,
+   "why": "resolved win",
+   "reason": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.7928766461930713,
   "carry": -0.09428998555740756,
-  "interest": 1.5184747081375798
+  "interest": 1.5185919487659356
  }
 }

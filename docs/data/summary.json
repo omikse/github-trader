@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21T10:17:51Z",
+ "updated": "2026-12-21T10:25:51Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1458,
- "equity_pln": 1039.29,
- "return_pct": -2.51,
+ "equity_pln": 1039.45,
+ "return_pct": -2.5,
  "max_drawdown_pct": 13.94,
- "control_pln": 1365.24,
+ "control_pln": 1367.02,
  "control_trades": 26,
- "hodl_pln": 569.33,
+ "hodl_pln": 568.82,
  "spx_pln": 1003.41,
  "positions": [],
  "closed_trades": [
@@ -602,7 +602,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 238.131103,
+ "cash_usd": 250.723528,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -635,24 +635,25 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 12.554531,
- "predictions": [
+ "other_value_usd": 0,
+ "predictions": [],
+ "pred_closed": [
   {
+   "id": "p142",
    "market": "7819998",
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "outcome": "No",
+   "shares": 12.59230769230769,
    "entry": 0.39,
-   "mark": 0.997,
-   "end": "2026-12-21T05:00:00Z",
-   "opened": 1797699120032,
-   "shares": 12.5923,
+   "exit": 1.0,
    "cost": 5.4021,
-   "value": 12.5545,
-   "pnl": 7.1524,
-   "reason": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair."
-  }
- ],
- "pred_closed": [
+   "pnl": 7.1902,
+   "time": 1797848331325,
+   "opened": 1797699120032,
+   "why": "resolved win",
+   "reason": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair.",
+   "pnl_pln": 29.81
+  },
   {
    "id": "p61",
    "market": "2589812",
