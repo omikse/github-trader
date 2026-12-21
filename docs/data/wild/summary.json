@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21T19:22:01Z",
+ "updated": "2026-12-21T19:24:01Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.142,
- "equity_pln": 846.74,
- "return_pct": -14.98,
+ "equity_pln": 848.6,
+ "return_pct": -14.8,
  "max_drawdown_pct": 24.27,
- "control_pln": 1025.21,
+ "control_pln": 1026.95,
  "control_trades": 2,
- "hodl_pln": 997.54,
+ "hodl_pln": 996.35,
  "spx_pln": 1015.06,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0134889,
    "entry": 45586.32,
-   "mark": 44780.3,
-   "upnl": 10.872323177999956,
-   "stop": 46250.0,
-   "tp": 44000.0,
+   "mark": 44723.1,
+   "upnl": 11.643888258000015,
+   "stop": 45480.0,
+   "tp": 42600.0,
    "liq": null,
    "leverage": null,
    "opened": 1797821700000,
    "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf.",
-   "upnl_pln": 45.03
+   "upnl_pln": 48.23
   }
  ],
  "closed_trades": [
@@ -145,55 +145,112 @@
  ],
  "trade_count": 8,
  "win_rate_pct": 12.5,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-20T23:21:36Z",
+  "time": "2026-12-21T19:24:01Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-20T23:21:03Z",
+  "decided_at": "2026-12-21T19:23:14Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 188.89,
-  "equity_pln": 783.1,
+  "equity_usd": 205.25,
+  "equity_pln": 850.13,
   "events": [
    {
+    "type": "position_closed",
+    "id": "t25",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "qty": 0.0113286,
+    "entry": 45836.245,
+    "exit": 46296.48478,
+    "pnl": -5.7879,
+    "time": 1797808896716,
+    "why": "manual close",
+    "opened": 1797805920000,
+    "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
+   },
+   {
     "type": "order_filled",
-    "id": "o23",
+    "id": "o26",
     "symbol": "BTCUSDT",
     "side": "short",
     "status": "filled",
-    "trigger": 45850,
-    "time": 1797805920000,
-    "detail": "filled at 45836.2"
+    "trigger": 45600,
+    "time": 1797821700000,
+    "detail": "filled at 45586.3"
+   },
+   {
+    "type": "prediction_settled",
+    "id": "p27",
+    "market": "7819998",
+    "question": "Will Bitcoin reach $48,000 December 14-20?",
+    "outcome": "No",
+    "shares": 19.268624999999997,
+    "entry": 0.8,
+    "exit": 1.0,
+    "cost": 15.8003,
+    "pnl": 3.4684,
+    "time": 1797848300479,
+    "opened": 1797780110529,
+    "why": "resolved win",
+    "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20."
+   },
+   {
+    "type": "order_expired",
+    "id": "o24",
+    "symbol": "ETHUSDT",
+    "side": "long",
+    "status": "expired",
+    "trigger": 1590,
+    "time": 1797873780000,
+    "detail": ""
    }
   ],
-  "market_view": "The BTC short filled at 45,836 on the box break, but price only wicked to 45,688 and snapped back above the 45,900 box low to 46,232 (h4 EMA20). That's a failed breakdown/sweep, the exact pattern that has squeezed me 4 times in this range. Daily regime is still bear, ETH 1,536 under its 1,582 sweep high.",
-  "watch_next": "Weekly close at 00Z. BTC < 45,600 (below the new 45,688 sweep low) re-fires the short; ETH > 1,590 fires the long. BTC-48k NO resolves ~05Z.",
-  "news": "No new catalyst: BTC trades in range on weak ETF flows; no Russian mobilization decree beyond the Dec 18 troop-ceiling order.",
+  "market_view": "The 45.7k floor broke for real: BTC 44.78k, 24h low 44,569, under h1/h4/d1 EMAs, h4 RSI 39, d1 RSI 34. My 45,586 short is +$11 and longs still pay 19% APR funding. Every alt is down 3-8% on the day; NEAR sits just above its 30d low.",
+  "watch_next": "BTC < 44,000: trail to 44,900. BTC reclaim of 45,480 = trail out, cancel NEAR order. EUR funding must stay > 40% APR for the carry. Core PCE print.",
+  "news": "BTC ETFs lost ~$0.9B last week and ~$8B since November while stocks rallied; year-end thin liquidity, core PCE due this week, 85% odds of a January hike.",
   "actions": [
    {
-    "type": "close",
-    "symbol": "BTCUSDT",
-    "reason": "Breakdown failed: the 45,688 wick was reclaimed back above the 45,900 box low within the hour (now 46,232). A range break that cannot hold below the old low is a sweep, not a trend move; per my lesson I cut at -$4.6 instead of riding it to the 46,650 stop (-$9).",
+    "type": "predict_sell",
+    "market": "3860600",
+    "reason": "NO at ~0.97 vs 0.826 paid: past my written >= 0.93 take-profit. Under 3 points left against the Dec 29-31 decree risk; recycle the cash.",
     "result": "done",
-    "detail": "closed 0.0113286 at ~46284.1"
+    "detail": "sold at 0.971, P/L +3.34 USD"
+   },
+   {
+    "type": "move_stop",
+    "symbol": "BTCUSDT",
+    "stop": 45480,
+    "take_profit": 42600,
+    "reason": "Breakdown held 16h. Plan said trail once < 44,900: stop goes just above the last 4h candle high (45,422) and h1 EMA20 (45,340), locking a small profit. Target extended from 44,000 to 42,600, just above last week's 42.4k low, to let the first winning short run.",
+    "result": "done",
+    "detail": "stop 45480.0, target 42600.0"
    },
    {
     "type": "entry_order",
-    "symbol": "BTCUSDT",
+    "symbol": "NEARUSDT",
     "side": "short",
-    "trigger": 45600,
-    "stop": 46250,
-    "take_profit": 44000,
+    "trigger": 2.105,
+    "stop": 2.205,
+    "take_profit": 1.9,
     "risk_pct": 0.05,
-    "expires_hours": 24,
-    "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf.",
-    "invalidation": "BTC 4h close > 47,000 before fill (cancel), or a trade back above 46,250 after fill.",
+    "expires_hours": 48,
+    "reason": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk.",
+    "invalidation": "BTC back above 45,480 before the fill (cancel), or NEAR back above 2.17 within the hour after the fill (cut).",
     "result": "done",
-    "detail": "short 0.0134889 when price goes below 45600 (risk 5.0%, stop 46250.0, target 44000.0, expires in 24h) ok"
+    "detail": "short 100.3 when price goes below 2.105 (risk 5.0%, stop 2.205, target 1.9, expires in 48h) ok"
+   },
+   {
+    "type": "carry_open",
+    "symbol": "EURUSDT",
+    "size_pct": 0.6,
+    "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR.",
+    "result": "done",
+    "detail": "carry on EURUSDT: 123.15 USD, cost 0.37 USD, funding now 145.7%/yr ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 171.208025,
+ "cash_usd": 193.232139,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -224,26 +281,39 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [],
- "balance_warning": false,
- "other_value_usd": 22.347416,
- "predictions": [
+ "orders": [
   {
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "trigger": 2.105,
+   "direction": "below",
+   "stop": 2.205,
+   "tp": 1.9,
+   "qty": 100.3,
+   "expires": 1798053841791,
+   "note": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk."
+  }
+ ],
+ "balance_warning": false,
+ "other_value_usd": 0,
+ "predictions": [],
+ "pred_closed": [
+  {
+   "id": "p28",
    "market": "3860600",
    "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
    "outcome": "No",
+   "shares": 23.06234866828087,
    "entry": 0.8260000000000001,
-   "mark": 0.969,
-   "end": "2027-01-01T04:59:00Z",
-   "opened": 1797657750314,
-   "shares": 23.0623,
+   "exit": 0.971,
    "cost": 19.0495,
-   "value": 22.3474,
-   "pnl": 3.2979,
-   "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
-  }
- ],
- "pred_closed": [
+   "pnl": 3.344,
+   "time": 1797881041791,
+   "opened": 1797657750314,
+   "why": "sold",
+   "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
+   "pnl_pln": 13.85
+  },
   {
    "id": "p27",
    "market": "7819998",
@@ -309,11 +379,23 @@
    "pnl_pln": 13.6
   }
  ],
- "carry": [],
+ "carry": [
+  {
+   "symbol": "EURUSDT",
+   "notional": 123.15,
+   "earned": 0.0,
+   "fees": 0.3695,
+   "net_if_closed_now": -0.7389,
+   "funding_pct_per_hour": 0.01663,
+   "funding_apr_pct": 145.7,
+   "opened": 1797881041791,
+   "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
+  }
+ ],
  "carry_closed": [],
  "income_pln": {
   "funding": -0.08,
-  "carry": 0.0,
+  "carry": -1.53,
   "interest": 0.29
  },
  "cash_rate_pct": 4.101

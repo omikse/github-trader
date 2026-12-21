@@ -11,7 +11,8 @@
  "calls": {
   "2026-12-18": 9,
   "2026-12-19": 12,
-  "2026-12-20": 12
+  "2026-12-20": 12,
+  "2026-12-21": 1
  },
  "closed_trades": [
   {
@@ -119,7 +120,7 @@
    "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
   }
  ],
- "last_closed_check_ms": 1797880921718,
+ "last_closed_check_ms": 1797881041791,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -140,58 +141,7 @@
  "day": "2026-12-21",
  "day_start_equity": 192.73828282958087,
  "paused_day": null,
- "pending_events": [
-  {
-   "type": "position_closed",
-   "id": "t25",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0113286,
-   "entry": 45836.245,
-   "exit": 46296.48478,
-   "pnl": -5.7879,
-   "time": 1797808896716,
-   "why": "manual close",
-   "opened": 1797805920000,
-   "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
-  },
-  {
-   "type": "order_filled",
-   "id": "o26",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "status": "filled",
-   "trigger": 45600,
-   "time": 1797821700000,
-   "detail": "filled at 45586.3"
-  },
-  {
-   "type": "prediction_settled",
-   "id": "p27",
-   "market": "7819998",
-   "question": "Will Bitcoin reach $48,000 December 14-20?",
-   "outcome": "No",
-   "shares": 19.268624999999997,
-   "entry": 0.8,
-   "exit": 1.0,
-   "cost": 15.8003,
-   "pnl": 3.4684,
-   "time": 1797848300479,
-   "opened": 1797780110529,
-   "why": "resolved win",
-   "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20."
-  },
-  {
-   "type": "order_expired",
-   "id": "o24",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "status": "expired",
-   "trigger": 1590,
-   "time": 1797873780000,
-   "detail": ""
-  }
- ],
+ "pending_events": [],
  "control": {
   "equity": 241.1570504807769,
   "pos": {
@@ -204,9 +154,9 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 44776.7,
+ "last_btc": 44723.1,
  "spx_start": 7196.60009765625,
  "spx_at": 1797880293.361216,
  "spx_last": 7334.43,
- "last_decision_id": "2026-12-20T23:21:03Z"
+ "last_decision_id": "2026-12-21T19:23:14Z"
 }

@@ -1,15 +1,15 @@
 {
- "cash": 171.20802530673586,
+ "cash": 193.23213882683444,
  "positions": {
   "BTCUSDT": {
    "side": "short",
    "qty": 0.0134889,
    "entry": 45586.32,
-   "stop": 46250.0,
-   "tp": 44000.0,
+   "stop": 45480.0,
+   "tp": 42600.0,
    "opened": 1797821700000,
    "entry_fee": 0.33820012151640005,
-   "mark": 44780.3,
+   "mark": 44723.1,
    "note": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf."
   }
  },
@@ -129,9 +129,23 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797880921718,
- "next_id": 28,
- "orders": [],
+ "last_ms": 1797881041791,
+ "next_id": 30,
+ "orders": [
+  {
+   "id": "o29",
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "qty": 100.3,
+   "trigger": 2.105,
+   "direction": "below",
+   "stop": 2.205,
+   "tp": 1.9,
+   "placed": 1797881041791,
+   "expires": 1798053841791,
+   "note": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -288,23 +302,18 @@
   "PAXGUSDT": 2.395920833333e-06,
   "EURUSDT": 0.000166323175
  },
- "carry": {},
- "carry_closed": [],
- "predictions": {
-  "3860600": {
-   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
-   "outcome": "No",
-   "shares": 23.06234866828087,
-   "entry": 0.8260000000000001,
-   "cost": 19.0495,
-   "mark": 0.969,
-   "end": "2027-01-01T04:59:00Z",
-   "opened": 1797657750314,
-   "note": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83.",
-   "yes_bid": 0.022,
-   "yes_ask": 0.031
+ "carry": {
+  "EURUSDT": {
+   "notional": 123.15,
+   "opened": 1797881041791,
+   "earned": 0.0,
+   "fees": 0.36945,
+   "rate_at_open": 0.000166323175,
+   "note": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
   }
  },
+ "carry_closed": [],
+ "predictions": {},
  "pred_closed": [
   {
    "id": "p5",
@@ -365,12 +374,27 @@
    "opened": 1797780110529,
    "why": "resolved win",
    "reason": "BTC must touch 48,000 by ~05Z Dec 21 (about 14h): +3.9% from 46.18k. Realized hourly vol 0.55% gives a 14h sigma ~2.1% (z~1.9, touch ~6%); with fat tails ~9%. Yes bid 0.18 = NO at ~0.82 vs ~0.91 fair, ~9-10 pt edge. BTC just failed at 47.45k for the 4th time and is below its h1 EMA20."
+  },
+  {
+   "id": "p28",
+   "market": "3860600",
+   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+   "outcome": "No",
+   "shares": 23.06234866828087,
+   "entry": 0.8260000000000001,
+   "exit": 0.971,
+   "cost": 19.0495,
+   "pnl": 3.344,
+   "time": 1797881041791,
+   "opened": 1797657750314,
+   "why": "sold",
+   "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.018392421038876273,
-  "carry": 0.0,
-  "interest": 0.06886903443166309
+  "carry": -0.36945,
+  "interest": 0.0688919976295118
  }
 }
