@@ -1,5 +1,5 @@
 {
- "cash": 250.8467702294203,
+ "cash": 250.84679982253076,
  "positions": {},
  "closed": [
   {
@@ -542,9 +542,23 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797886202881,
- "next_id": 143,
- "orders": [],
+ "last_ms": 1797886322977,
+ "next_id": 144,
+ "orders": [
+  {
+   "id": "o143",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.002509,
+   "trigger": 45250,
+   "direction": "above",
+   "stop": 46200.0,
+   "tp": 43150.0,
+   "placed": 1797886322977,
+   "expires": 1797972722977,
+   "note": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -1521,6 +1535,6 @@
  "income": {
   "funding": 0.7928766461930713,
   "carry": 0.019726309878925822,
-  "interest": 1.527817732767434
+  "interest": 1.5278473258779084
  }
 }
