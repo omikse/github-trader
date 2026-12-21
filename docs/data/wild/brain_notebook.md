@@ -1,21 +1,21 @@
-# Notebook (updated 2026-12-21T19:23:14Z)
+# Notebook (updated 2026-12-21T21:27:48Z)
 
 ## Big picture
-Daily bear, now accelerating: BTC 44.78k (-25% 30d, d1 RSI 34, d1 EMA20 48.6k). The 45.7k-47.45k range BROKE down on Dec 21 (24h low 44,569) and has held below 45.6k for most of the day. ETF outflows ~$0.9B last week, ~$8B since Nov, while stocks rally. Fed hiked in Dec, Jan hike ~85%.
-Levels: 44,000 shelf, 42.4k (last week's low), 40.7k (30d low). Resistance 45.4k (h1 EMA20 / last 4h high), 45.9k (old floor, h4 EMA20).
+Daily bear, now accelerating: BTC 44.9k (-25% 30d, d1 RSI 34, d1 EMA20 48.6k). The 45.7k-47.45k range BROKE down on Dec 21 (24h low now 44,422) and has held below 45.6k for most of the day. ETF outflows ~$0.9B last week, ~$8B since Nov, while stocks rally. Fed hiked in Dec, Jan hike ~85%.
+Levels: 44,000 shelf, 42.4k (last week's low), 40.7k (30d low). Resistance 45.24k (h1 EMA20), 45.42k (last 4h high), 45.9k (old floor, h4 EMA20).
 ETH 1,479 lost its d1 EMA20 (1,508): leadership gone, no more longs there for now.
 What changes my mind: BTC h4 close > 45.9k = breakdown failed. > 47.5k = squeeze.
-Events: core PCE this week; US stocks close early Tue and are shut Fri. Thin holiday books = wicks.
+Events: core PCE this week; US stocks close early Tue and are shut Fri. Large BTC options expiry Dec 25 (headlines say $10-12B). Thin holiday books = wicks.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $204.5 (847 PLN, -15%). Futures 1W/7L closed, the 9th is a winner in progress.
+1,000 PLN -> 3,000 PLN. Equity $202.5 (839 PLN, -15.8%). Futures 1W/7L closed, the 9th is a winner in progress.
 Trade range BREAKS via resting orders; a break must HOLD. Risk 5% until a futures winner closes, then 8-10% and pyramid. Only add when the previous leg's stop is in profit.
 Income floor: EUR carry. Polymarket: 10-pt edges after spread only.
 
 ## Active plans
 - BTC SHORT from 45,586: stop -> 45,480 (profit locked), TP 42,600. Trail to 44,900 once < 44,000; to 44,050 once < 43,200. Time limit: if still > 44.5k on Dec 23 20Z, close.
 - NEAR SHORT entry order: trigger 2.105 (below the 2.1145 30d low), stop 2.205, TP 1.90, risk 5%, expires ~Dec 23 19:30Z. Cancel if BTC trades > 45,480. After a fill: cut if back above 2.17 within the hour; stop to 2.11 once < 2.00.
-- EUR CARRY 60% of equity (opened this session, check it filled): funding 145-210% APR in every sample since Dec 18. Costs 0.6% round trip, break-even ~1.5 days. Hold while > 40% APR; close below that or if negative.
+- EUR CARRY $123 (filled, net -$0.70 if closed): funding was 119-191% APR in every sample for days, then dropped to 6% at 21:16Z. One sample only and still positive, so waiting costs nothing (the exit fee is the same later). NEXT SESSION: if still < 40% APR, or negative, CLOSE. If back > 100%, hold; break-even is ~1.5 days at 145%.
 
 ## Watchlist
 - After a BTC break < 44,000 that holds: SOL short below 57.0 as the next leg, only if NEAR has not filled (same bet).
@@ -31,13 +31,14 @@ Income floor: EUR carry. Polymarket: 10-pt edges after spread only.
 - If the clone's HEAD is detached, `git pull` fails and the data is stale: run `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- Russia mobilization NO (3860600): selling at ~0.97 (paid 0.826, about +$3.3). Verify it is gone.
+- Russia mobilization NO: sold at 0.971, +$3.34.
 - BTC-48k NO: resolved win, +$3.47.
-- None held after that. Checked, no edge: BTC 47.5k Dec 0.55, 42.5k dip 0.59, 40k dip 0.32 (all near fair at ~3.4% daily vol), 35k dip 0.085, Fed Jan hike 0.84.
-- Opus 5.6 by Dec 21 (7681492) jumped to 0.87: I found no public announcement on Anthropic's pages, so no written evidence = no bet.
-- Best AI model Dec 31 (OpenAI 0.58, 2431414): resolves on the Arena text rank. Check the live leaderboard first; my only scores were from Nov 22.
+- ANTHROPIC BEST MODEL DEC 31: NO (2431413), 5% stake at ~0.67, my P(NO) 0.80. Settles on Arena text rank, style control off (third-party reading of the rules). Trackers Dec 18-20: GPT-6.3 Astra 1545-1550, Gemini 4 Carbon 1527-1537, Opus 5.5 1504-1511. Opus 5.6 launched Dec 21 and had no score I could find. Sell if 5.6 posts within 10 pts of Astra or Yes > 0.50; take profit at NO ~0.80.
+- Checked, no 10-pt edge: BTC 47.5k Dec 0.57, 42.5k dip 0.57, 40k dip 0.30, 35k dip 0.076, Fed Jan hike 0.84.
+- Opus 5.6 did launch Dec 21 (I passed at 0.87 for lack of evidence).
 
 ## Session log
+- 2026-12-21T21:27:48Z | equity $202.54 (839 PLN, -15.8%) | BTC short and NEAR order unchanged; NO on Anthropic best model (5%); EUR carry on watch after funding fell to 6%.
 - 2026-12-21T19:23:14Z | equity $204.48 (847 PLN, -15.0%) | trailed BTC short to 45,480, TP 42,600; sold Russia NO; opened EUR carry 60%; NEAR short order < 2.105.
 - 2026-12-20T23:21Z | equity $189.09 | closed BTC short (-$5.8, failed breakdown); re-armed short < 45,600 (filled Dec 21 02:55Z).
 - 2026-12-20T21:21Z | equity $191.97 | no action.

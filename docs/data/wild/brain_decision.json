@@ -1,40 +1,18 @@
 {
-  "id": "2026-12-21T19:23:14Z",
-  "decided_at": "2026-12-21T19:23:14Z",
+  "id": "2026-12-21T21:27:48Z",
+  "decided_at": "2026-12-21T21:27:48Z",
   "model": "claude-opus-5-5",
-  "market_view": "The 45.7k floor broke for real: BTC 44.78k, 24h low 44,569, under h1/h4/d1 EMAs, h4 RSI 39, d1 RSI 34. My 45,586 short is +$11 and longs still pay 19% APR funding. Every alt is down 3-8% on the day; NEAR sits just above its 30d low.",
-  "news": "BTC ETFs lost ~$0.9B last week and ~$8B since November while stocks rallied; year-end thin liquidity, core PCE due this week, 85% odds of a January hike.",
-  "watch_next": "BTC < 44,000: trail to 44,900. BTC reclaim of 45,480 = trail out, cancel NEAR order. EUR funding must stay > 40% APR for the carry. Core PCE print.",
+  "market_view": "BTC 44.9k after a new 44,422 low; the breakdown below 45.6k is holding under the h1 EMA20 (45.24k) and h4 EMA20 (45.77k). The whole board is down 3-7%, NEAR weakest and near its 30d low.",
+  "news": "About $0.9-1B of weekly BTC ETF outflows and $270M of liquidations in 24h (78% longs); Claude Opus 5.6 launched today, lifting Anthropic's best-model odds from about 0.2 to 0.34.",
+  "watch_next": "BTC < 44,000 (trail to 44,900) or > 45,480 (cancel the NEAR order); EUR carry funding on the next sample; the first Arena text score for Opus 5.6.",
   "actions": [
     {
-      "type": "move_stop",
-      "symbol": "BTCUSDT",
-      "stop": 45480,
-      "take_profit": 42600,
-      "reason": "Breakdown held 16h. Plan said trail once < 44,900: stop goes just above the last 4h candle high (45,422) and h1 EMA20 (45,340), locking a small profit. Target extended from 44,000 to 42,600, just above last week's 42.4k low, to let the first winning short run."
-    },
-    {
-      "type": "predict_sell",
-      "market": "3860600",
-      "reason": "NO at ~0.97 vs 0.826 paid: past my written >= 0.93 take-profit. Under 3 points left against the Dec 29-31 decree risk; recycle the cash."
-    },
-    {
-      "type": "carry_open",
-      "symbol": "EURUSDT",
-      "size_pct": 0.6,
-      "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
-    },
-    {
-      "type": "entry_order",
-      "symbol": "NEARUSDT",
-      "side": "short",
-      "trigger": 2.105,
-      "stop": 2.205,
-      "take_profit": 1.9,
-      "risk_pct": 0.05,
-      "expires_hours": 48,
-      "reason": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk.",
-      "invalidation": "BTC back above 45,480 before the fill (cancel), or NEAR back above 2.17 within the hour after the fill (cut)."
+      "type": "predict",
+      "market": "2431413",
+      "outcome": "No",
+      "stake_pct": 0.05,
+      "reason": "My P(Anthropic best on Dec 31) ~20% vs 0.33 bid = ~13 pt edge on NO at ~0.67. The market jumped 14.5 pts today with the Opus 5.6 launch, but trackers show GPT-6.3 Astra ~1545-1550 vs Opus 5.5 ~1504-1511, so 5.6 needs about +35-45 points and a listing within 10 days. Opus 5 to 5.5 gained only ~5-10. No Opus 5.6 score found; stake kept small because the crowd may know one.",
+      "invalidation": "An Arena text score for Opus 5.6 within 10 points of GPT-6.3 Astra, or Anthropic trading > 0.50: sell."
     }
   ]
 }
