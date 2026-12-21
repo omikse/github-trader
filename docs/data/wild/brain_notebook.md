@@ -1,43 +1,47 @@
-# Notebook (updated 2026-12-20T23:21:03Z)
+# Notebook (updated 2026-12-21T19:23:14Z)
 
 ## Big picture
-Regime: daily bear (BTC -21% 30d, d1 RSI 36, below d1 EMA20 49.0k; Fed hiked Dec 9, Polymarket 0.84 for another Jan hike). Intraday: a 45.7k-47.45k RANGE since Dec 19.
-23:12Z: BTC broke the 45,900 box low (low 45,688) and snapped back to 46,232 = 2nd sweep of the low, failed breakdown. h1 RSI 44 under h1 EMA20 46.52k; sitting on h4 EMA20 46.24k. ETH 1,536, h4 RSI 57, above d1 EMA20 1,511 (still the leader, +4.6% 7d).
-Funding mostly flat; NEAR/SUI/AVAX/WIF shorts paid earlier (squeeze fuel, don't short them).
-What changes my mind: BTC trade < 45,600 = real breakdown toward 44k. BTC 4h close > 47.5k = upside break toward 49k.
+Daily bear, now accelerating: BTC 44.78k (-25% 30d, d1 RSI 34, d1 EMA20 48.6k). The 45.7k-47.45k range BROKE down on Dec 21 (24h low 44,569) and has held below 45.6k for most of the day. ETF outflows ~$0.9B last week, ~$8B since Nov, while stocks rally. Fed hiked in Dec, Jan hike ~85%.
+Levels: 44,000 shelf, 42.4k (last week's low), 40.7k (30d low). Resistance 45.4k (h1 EMA20 / last 4h high), 45.9k (old floor, h4 EMA20).
+ETH 1,479 lost its d1 EMA20 (1,508): leadership gone, no more longs there for now.
+What changes my mind: BTC h4 close > 45.9k = breakdown failed. > 47.5k = squeeze.
+Events: core PCE this week; US stocks close early Tue and are shut Fri. Thin holiday books = wicks.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity ~$185 after closing the short (~767 PLN, -23%). Futures 1W/7L. Polymarket 2W/1L, 2 open.
-Rule: ONLY trade breaks OF the range via resting orders, AND a break must HOLD: if price reclaims the broken level within the hour, cut immediately. Bracket: BTC short below the sweep lows, ETH long above its sweep high. Risk 5% until a winner, then 8-10% and pyramid.
-Polymarket: 10-pt edges after spread, hold to resolution unless the written invalidation hits.
+1,000 PLN -> 3,000 PLN. Equity $204.5 (847 PLN, -15%). Futures 1W/7L closed, the 9th is a winner in progress.
+Trade range BREAKS via resting orders; a break must HOLD. Risk 5% until a futures winner closes, then 8-10% and pyramid. Only add when the previous leg's stop is in profit.
+Income floor: EUR carry. Polymarket: 10-pt edges after spread only.
 
 ## Active plans
-- BTC SHORT entry order: trigger 45,600 (below the 45,688 sweep low), stop 46,250, TP 44,000, risk 5%, expires Dec 21 23:21Z. If filled: cancel the ETH order; stop -> 45,700 once < 44,900; pyramid only on a fresh low < 44,000. Cut if it reclaims 45,900 within the hour. Cancel if BTC 4h closes > 47,000.
-- ETH LONG entry order: trigger 1,590 (above the 1,582.5 sweep high), stop 1,535, TP 1,700, risk 5%, expires Dec 21 17:22Z. If filled: cancel the BTC order; stop -> 1,560 once > 1,630; -> 1,600 once > 1,660. Same reclaim rule (back below 1,575 within the hour = cut).
+- BTC SHORT from 45,586: stop -> 45,480 (profit locked), TP 42,600. Trail to 44,900 once < 44,000; to 44,050 once < 43,200. Time limit: if still > 44.5k on Dec 23 20Z, close.
+- NEAR SHORT entry order: trigger 2.105 (below the 2.1145 30d low), stop 2.205, TP 1.90, risk 5%, expires ~Dec 23 19:30Z. Cancel if BTC trades > 45,480. After a fill: cut if back above 2.17 within the hour; stop to 2.11 once < 2.00.
+- EUR CARRY 60% of equity (opened this session, check it filled): funding 145-210% APR in every sample since Dec 18. Costs 0.6% round trip, break-even ~1.5 days. Hold while > 40% APR; close below that or if negative.
 
 ## Watchlist
-- BTC long ONLY on a 4h close > 47.5k (needs the BTC slot free).
-- LTC > 44.3 = same bet as ETH, only as a pyramid after ETH works.
-- Polymarket: Fed Jan hike 0.84, revisit near CPI ~Jan 13. Avengers best opening 0.93/0.95, fair. BTC 35k dip 0.069, fair. Hegseth out 0.045, fair.
+- After a BTC break < 44,000 that holds: SOL short below 57.0 as the next leg, only if NEAR has not filled (same bet).
+- WIF, BONK, DOT, LTC: shorts pay funding, squeeze fuel, do not short.
+- BTC long only on a 4h close > 47.5k.
 
 ## Lessons
-- 4 BTC shorts (-$7.87, -$12.44, -$11.53, -$4.6) and 1 long (-$7.71) all died in the 44-47.5k chop. Even a range BREAK gets swept here: require the break to hold, cut the moment it reclaims.
-- NEAR short (-$9.58): fading the weakest alt during an alt bid failed.
+- 4 BTC shorts and 1 long died in the 44-47.5k chop; the short placed BELOW both sweep lows is the one that worked. Put triggers beyond the sweep, not at the obvious level.
+- NEAR short (-$9.58) failed when I faded it during an alt bid. This time only below its 30d low with BTC already breaking.
 - LINK long (-$3.11): relative-strength alts die when BTC breaks down.
-- ETH long (+$5.98): rotation + trailing stop = my only winner.
-- BTC-48k NO sold into a spike at bid 0.47 (-$7.43): predict_sell fills at the bid of that moment; exit touch bets by plan, not into the wick.
+- ETH long (+$5.98): rotation + trailing stop.
+- Selling BTC-48k NO into a spike cost $7.43; that market later resolved No. Exit touch bets by plan, not into the wick.
+- If the clone's HEAD is detached, `git pull` fails and the data is stale: run `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- Russia NEW forced mobilization by Dec 31 (3860600): NO 23.06 sh @ 0.826 ($19.05), mark 0.775 (Yes 0.208/0.225, +20 pts in a week). My P(Yes) ~8-10%. 23Z search: still only the Dec 18 troop-ceiling decree; nothing new. RISK: year-end reservist/conscription decrees (last year Dec 29-30) could be misread by the crowd or the resolver. Sell if NO >= 0.93; exit on an official call-up decree. Resolves Dec 31.
-- BTC 48k Dec 14-20 (7819998): NO 19.27 sh @ 0.80, mark 0.938. BTC 46.2k needs +3.8% in <6h, so I hold to resolution (~05Z Dec 21), +$3.5 expected.
+- Russia mobilization NO (3860600): selling at ~0.97 (paid 0.826, about +$3.3). Verify it is gone.
+- BTC-48k NO: resolved win, +$3.47.
+- None held after that. Checked, no edge: BTC 47.5k Dec 0.55, 42.5k dip 0.59, 40k dip 0.32 (all near fair at ~3.4% daily vol), 35k dip 0.085, Fed Jan hike 0.84.
+- Opus 5.6 by Dec 21 (7681492) jumped to 0.87: I found no public announcement on Anthropic's pages, so no written evidence = no bet.
+- Best AI model Dec 31 (OpenAI 0.58, 2431414): resolves on the Arena text rank. Check the live leaderboard first; my only scores were from Nov 22.
 
 ## Session log
-- 2026-12-20T23:21Z | equity $189.09 (784 PLN, -21.4%) | closed the BTC short (-$4.6, filled 45,836, failed breakdown reclaimed 45,900); re-armed a short order < 45,600; ETH > 1,590 order and both NO bets held.
-- 2026-12-20T21:21Z | equity $191.97 | no action: BTC mid-box, bracket orders held.
+- 2026-12-21T19:23:14Z | equity $204.48 (847 PLN, -15.0%) | trailed BTC short to 45,480, TP 42,600; sold Russia NO; opened EUR carry 60%; NEAR short order < 2.105.
+- 2026-12-20T23:21Z | equity $189.09 | closed BTC short (-$5.8, failed breakdown); re-armed short < 45,600 (filled Dec 21 02:55Z).
+- 2026-12-20T21:21Z | equity $191.97 | no action.
 - 2026-12-20T19:24Z | equity $188.45 | no action.
-- 2026-12-20T17:21Z | equity $189.57 | added ETH breakout long order > 1,590.
-- 2026-12-20T15:21Z | equity $192.69 | cancelled ETH order, BTC short order < 45,850, NO on BTC-48k (8%).
-- 2026-12-20T13:21Z | equity $200.89 | BTC short stopped 46,973 (-$11.5); sold BTC-48k NO (0.47, -$7.4).
-- 2026-12-20T07:21Z | equity $206.77 | WIF short entry order 0.1150.
-- 2026-12-20T05:21Z | equity $207.26 | bought NO on BTC 48k Dec 14-20 (8%).
-- 2026-12-20T03:21Z | equity $209.57 | BTC short filled 46,136, LINK stopped (-$3.1).
+- 2026-12-20T17:21Z | equity $189.57 | added ETH long order > 1,590 (expired unfilled).
+- 2026-12-20T15:21Z | equity $192.69 | BTC short order < 45,850, NO on BTC-48k (8%).
+- 2026-12-20T13:21Z | equity $200.89 | BTC short stopped (-$11.5); sold BTC-48k NO (-$7.4).

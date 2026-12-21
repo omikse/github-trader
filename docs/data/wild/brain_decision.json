@@ -1,12 +1,40 @@
 {
-  "id": "2026-12-20T23:21:03Z",
-  "decided_at": "2026-12-20T23:21:03Z",
+  "id": "2026-12-21T19:23:14Z",
+  "decided_at": "2026-12-21T19:23:14Z",
   "model": "claude-opus-5-5",
-  "market_view": "The BTC short filled at 45,836 on the box break, but price only wicked to 45,688 and snapped back above the 45,900 box low to 46,232 (h4 EMA20). That's a failed breakdown/sweep, the exact pattern that has squeezed me 4 times in this range. Daily regime is still bear, ETH 1,536 under its 1,582 sweep high.",
-  "news": "No new catalyst: BTC trades in range on weak ETF flows; no Russian mobilization decree beyond the Dec 18 troop-ceiling order.",
-  "watch_next": "Weekly close at 00Z. BTC < 45,600 (below the new 45,688 sweep low) re-fires the short; ETH > 1,590 fires the long. BTC-48k NO resolves ~05Z.",
+  "market_view": "The 45.7k floor broke for real: BTC 44.78k, 24h low 44,569, under h1/h4/d1 EMAs, h4 RSI 39, d1 RSI 34. My 45,586 short is +$11 and longs still pay 19% APR funding. Every alt is down 3-8% on the day; NEAR sits just above its 30d low.",
+  "news": "BTC ETFs lost ~$0.9B last week and ~$8B since November while stocks rallied; year-end thin liquidity, core PCE due this week, 85% odds of a January hike.",
+  "watch_next": "BTC < 44,000: trail to 44,900. BTC reclaim of 45,480 = trail out, cancel NEAR order. EUR funding must stay > 40% APR for the carry. Core PCE print.",
   "actions": [
-    {"type": "close", "symbol": "BTCUSDT", "reason": "Breakdown failed: the 45,688 wick was reclaimed back above the 45,900 box low within the hour (now 46,232). A range break that cannot hold below the old low is a sweep, not a trend move; per my lesson I cut at -$4.6 instead of riding it to the 46,650 stop (-$9)."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 45600, "stop": 46250, "take_profit": 44000, "risk_pct": 0.05, "expires_hours": 24, "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf.", "invalidation": "BTC 4h close > 47,000 before fill (cancel), or a trade back above 46,250 after fill."}
+    {
+      "type": "move_stop",
+      "symbol": "BTCUSDT",
+      "stop": 45480,
+      "take_profit": 42600,
+      "reason": "Breakdown held 16h. Plan said trail once < 44,900: stop goes just above the last 4h candle high (45,422) and h1 EMA20 (45,340), locking a small profit. Target extended from 44,000 to 42,600, just above last week's 42.4k low, to let the first winning short run."
+    },
+    {
+      "type": "predict_sell",
+      "market": "3860600",
+      "reason": "NO at ~0.97 vs 0.826 paid: past my written >= 0.93 take-profit. Under 3 points left against the Dec 29-31 decree risk; recycle the cash."
+    },
+    {
+      "type": "carry_open",
+      "symbol": "EURUSDT",
+      "size_pct": 0.6,
+      "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
+    },
+    {
+      "type": "entry_order",
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "trigger": 2.105,
+      "stop": 2.205,
+      "take_profit": 1.9,
+      "risk_pct": 0.05,
+      "expires_hours": 48,
+      "reason": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk.",
+      "invalidation": "BTC back above 45,480 before the fill (cancel), or NEAR back above 2.17 within the hour after the fill (cut)."
+    }
   ]
 }
