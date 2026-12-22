@@ -1,17 +1,15 @@
 {
-  "id": "2026-12-22T08:50:55Z",
-  "decided_at": "2026-12-22T08:50:55Z",
+  "id": "2026-12-22T12:51:06Z",
+  "decided_at": "2026-12-22T12:51:06Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 45,443. The 04-08Z 4h swept 45,854 and closed 44,909 below the broken 45,700 floor (bearish rejection); now a 1h bounce toward h1 ema200 45,600. d1 downtrend and weak alts intact; short thesis alive.",
-  "news": "Holiday-thin, worst-December headlines, dollar strength; US PCE 23 Dec and big Deribit expiry 25 Dec ahead.",
-  "watch_next": "08-12Z 4h close: > 45,700 -> scratch the short; < 45,000 -> let it run toward 44,300 (+1R, move stop to ~45,300).",
+  "market_view": "BTC 45,490 chopping in a contracting 4h triangle (lower highs 45,854/45,698, higher lows 44,596/44,792/45,197) just under the h4 ema20 45,638; d1 still bearish and alts weaker than BTC (DOT/NEAR/WIF/AVAX/PAXG h4 RSI 27-35). Short is -0.3R and not yet working; keep it with a tighter stop and a hard time limit before PCE.",
+  "news": "Holiday-thin 'worst December in 13 years' tape, dollar strength, extreme fear; US PCE 23 Dec, Deribit expiry 25 Dec.",
+  "watch_next": "12-16Z 4h close: >45,700 -> scratch the short; <45,000 -> thesis alive. BTC-44k Yes resolves ~17Z. If BTC not below 45,000 by the 00Z 23 Dec session, scratch before PCE.",
   "actions": [
-    {
-      "type": "move_stop",
-      "symbol": "BTCUSDT",
-      "stop": 46050,
-      "take_profit": 43150,
-      "reason": "Reduce risk before PCE: stop ~200 above the 45,854 sweep high of the 04-08Z rejection candle; a move above it means the breakdown failed."
-    }
+    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 46000, "take_profit": 43150,
+      "reason": "Three 4h candles without follow-through; trim risk. 46,000 stays ~150 above the 45,854 sweep high (round-number buffer lesson) and above h4 ema50 46,017-ish zone."},
+    {"type": "predict", "market": "7837776", "outcome": "Yes", "stake_pct": 0.03,
+      "reason": "BTC 45,490 needs to fall >3.3% in ~4h to 17Z resolution; h1 ATR 0.9%, 4h sd ~1.2% -> ~2.8 sd. Fair ~0.97 (allowing thin-holiday wick risk) vs ask 0.91: ~6 pts edge after fee. Also hedges my BTC short.",
+      "invalidation": "A sharp breakdown below 44,600 before 17Z (would be the short paying anyway)."}
   ]
 }
