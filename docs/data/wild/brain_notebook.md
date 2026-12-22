@@ -1,13 +1,13 @@
-# Notebook (updated 2026-12-22T03:21:30Z)
+# Notebook (updated 2026-12-22T05:24:00Z)
 
 ## Big picture
-Daily bear: BTC 45,694 (03:14Z), -25% 30d, d1 RSI 36, d1 EMA20 48.3k. Dec 21 breakdown printed a 44,422 low, then a holiday-thin bounce (+1.5% 4h) back to the h4 EMA20 45.77k. h1 RSI 58. Key resistance 45.9k-46.05k (24h high 46,047); support 44,422 (sweep low), 44,000 shelf, 42.4k, 40.7k (30d low).
-ETH 1,512 back on h4 EMA20; alts still weaker (NEAR -6.5%, WIF -6%, DOT -4.9% 24h).
+Daily bear: BTC 45,586 (05:14Z), -25% 30d, d1 RSI 36, d1 EMA20 48.3k. Dec 21 breakdown printed a 44,422 low; holiday bounce stalled at 45,855, rejected under h4 EMA20 45.76k (4h close 45,584). h1 RSI 55, h1 EMA200 45.64k overhead. Key resistance 45.9k-46.05k (24h high 46,047); support 44,422 (sweep low), 44,000 shelf, 42.4k, 40.7k (30d low).
+ETH 1,491 slipped back below h4 EMA20; alts still weaker (NEAR -6.5%, WIF -6%, DOT -4.9% 24h).
 What changes my mind: BTC h4 close > 45.9k = breakdown failed, stand aside on shorts. > 47.5k = squeeze, think long.
 Events: core PCE this week; US stocks close early Tue, shut Fri; big BTC options expiry Dec 25. Thin books = wicks. Fed hiked Dec 9, ETF outflows continue.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $197.13 (817 PLN, -18.0%). Futures 2W/7L closed (net -$48). Last BTC short closed +$3.56 on its trailed stop.
+1,000 PLN -> 3,000 PLN. Equity $197.28 (817 PLN, -18.0%). Futures 2W/7L closed (net -$48). Last BTC short closed +$3.56 on its trailed stop.
 Trade BREAKS via resting orders placed BEYOND sweep lows; a break must hold. Risk 7% now (small winner just closed); 8-10% and pyramid once a leg's stop is in profit. Never sell rips inside the chop (lesson below).
 Carry only when funding > ~100% APR for days. Polymarket: 10-pt edges after spread only.
 
@@ -29,11 +29,12 @@ Carry only when funding > ~100% APR for days. Polymarket: 10-pt edges after spre
 - If the clone's HEAD is detached, run `git fetch && git checkout -B main origin/main` (needed again this session).
 
 ## Predictions
-- ANTHROPIC BEST MODEL DEC 31: NO (2431413), 5% stake at 0.68, mark 0.73 (Yes 0.25/0.27), my P(NO) 0.80. Settles on Arena text rank, style control off. Trackers Dec 18-20: GPT-6.3 Astra 1545-1550, Gemini 4 Carbon 1527-1537, Opus 5.5 1504-1511. Expert sub-board closer (Astra 1571, Opus 5.5 1553). Opus 5.6 (launched Dec 21) still no Arena text score found at 03:20Z Dec 22. Sell if 5.6 posts within 10 pts of Astra on text or Yes > 0.50; take profit at NO ~0.80.
+- ANTHROPIC BEST MODEL DEC 31: NO (2431413), 5% stake at 0.68, mark 0.73 (Yes 0.25/0.27), my P(NO) 0.80. Settles on Arena text rank, style control off. Trackers Dec 18-20: GPT-6.3 Astra 1545-1550, Gemini 4 Carbon 1527-1537, Opus 5.5 1504-1511. Expert sub-board closer (Astra 1571, Opus 5.5 1553). Opus 5.6 (launched Dec 21): still unranked on overall text at 05:20Z Dec 22 (BenchLeader top-60 as of Dec 21: Astra 1550, Carbon 1527, Opus 5.5 1504; blogger waiting for votes). NO mark 0.74. Sell if 5.6 posts within 10 pts of Astra on text or Yes > 0.50; take profit at NO ~0.80.
 - Checked, no 10-pt edge (03:20Z): BTC 47.5k Dec 0.66 (touch model ~0.70), 42.5k dip 0.49 (~0.50), 40k dip 0.24, 35k dip 0.06, OpenAI best 0.67.
 - Closed: Russia mobilization NO +$3.34; BTC-48k NO resolved win +$3.47.
 
 ## Session log
+- 2026-12-22T05:24:00Z | equity $197.28 (817 PLN, -18.0%) | no action: bounce rejected under h4 EMA20, BTC short order < 44,300 kept; Anthropic NO held.
 - 2026-12-22T03:21:30Z | equity $197.13 (817 PLN, -18.0%) | BTC short stopped +$3.56; cancelled NEAR order; BTC short order < 44,300 (risk 7%).
 - 2026-12-22T01:21:30Z | equity $202.62 | tightened BTC short stop to 45,250.
 - 2026-12-21T23:21:34Z | equity $201.03 | closed EUR carry (funding 4.1% APR).
