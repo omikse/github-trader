@@ -1,35 +1,33 @@
 {
- "updated": "2026-12-22T20:20:29Z",
+ "updated": "2026-12-22T20:28:29Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1351,
- "equity_pln": 1034.1,
- "return_pct": -2.75,
+ "equity_pln": 1028.1,
+ "return_pct": -3.31,
  "max_drawdown_pct": 13.94,
  "control_pln": 1349.0,
  "control_trades": 27,
- "hodl_pln": 571.56,
+ "hodl_pln": 581.85,
  "spx_pln": 1000.86,
- "positions": [
+ "positions": [],
+ "closed_trades": [
   {
+   "id": "t145",
    "symbol": "BTCUSDT",
    "side": "short",
-   "size": 0.002509,
+   "qty": 0.002509,
    "entry": 45236.425,
-   "mark": 45469.8,
-   "upnl": -0.585537875,
-   "stop": 46000.0,
-   "tp": 43150.0,
-   "liq": null,
-   "leverage": null,
+   "exit": 46023.0,
+   "pnl": -2.0995,
+   "time": 1797971160000,
+   "why": "stop",
    "opened": 1797906120000,
    "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses.",
-   "upnl_pln": -2.42
-  }
- ],
- "closed_trades": [
+   "pnl_pln": -8.68
+  },
   {
    "id": "t141",
    "symbol": "ETHUSDT",
@@ -601,8 +599,8 @@
    "pnl_pln": -22.32
   }
  ],
- "trade_count": 41,
- "win_rate_pct": 31.7,
+ "trade_count": 42,
+ "win_rate_pct": 31.0,
  "brain_calls_today": 5,
  "last_decision": {
   "time": "2026-12-22T16:52:29Z",
@@ -628,7 +626,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 250.663436,
+ "cash_usd": 248.626555,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
