@@ -1,22 +1,11 @@
 {
-  "id": "2026-12-21T20:51:36Z",
-  "decided_at": "2026-12-21T20:51:36Z",
+  "id": "2026-12-22T00:51:06Z",
+  "decided_at": "2026-12-22T00:51:06Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC broke the 45.7k floor of its inner range on 4h closes and trades 44.6k, with every alt down 4-8% and ETH back below 1,510. d1 trend is bearish, but h1 RSI 30 is too stretched to sell at market, so I want the retest.",
-  "news": "US spot BTC ETFs lost about $902M in the week to 18 Dec and roughly $263-270M was liquidated in 24h, mostly longs; US PCE on 23 Dec and a large options expiry on 25 Dec are ahead.",
-  "watch_next": "Whether the 45,250 short fills; 4h close above 46,050 cancels the idea; below 43,900 unfilled, re-anchor. EUR funding must stay > 40% APR.",
+  "market_view": "BTC 44,954 drifting below the broken 45.1-45.7k floor and under falling h1/h4 ema20; d1 downtrend, alts all -1 to -5% 24h. Bounce off 44,423 stalled under 45,170. Short-the-retest plan intact; no 4h close near 46,050.",
+  "news": "Holiday-thin December, BTC worst December in years headlines, dollar strength; US PCE 23 Dec and large Deribit expiry 25 Dec ahead.",
+  "watch_next": "Did the 45,250 short fill? If filled manage at +1R (~44,300) -> stop 45,300. If BTC < 43,900 unfilled, cancel and re-anchor. Daily close below 43,000 = outer breakdown.",
   "actions": [
-    {
-      "type": "entry_order",
-      "symbol": "BTCUSDT",
-      "side": "short",
-      "trigger": 45250,
-      "stop": 46200,
-      "take_profit": 43150,
-      "risk_pct": 0.01,
-      "expires_hours": 24,
-      "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses.",
-      "invalidation": "4h close back above 46,050 (breakdown failed, back in range)."
-    }
+    {"type": "carry_close", "symbol": "EURUSDT", "reason": "EUR funding collapsed from 119% to 2.7% APR, below my 40% exit rule. Net +0.505 if closed now; the capital earns 4.1% T-bill interest idle instead."}
   ]
 }
