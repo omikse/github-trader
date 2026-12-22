@@ -1,6 +1,18 @@
 {
- "cash": 198.0578054577687,
- "positions": {},
+ "cash": 197.7366762760371,
+ "positions": {
+  "BTCUSDT": {
+   "side": "long",
+   "qty": 0.0115248,
+   "entry": 48164.445,
+   "stop": 47000.0,
+   "tp": 50900.0,
+   "opened": 1797976500000,
+   "entry_fee": 0.3052970776548,
+   "mark": 48165.3,
+   "note": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
+  }
+ },
  "closed": [
   {
    "id": "t4",
@@ -130,23 +142,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797976485657,
+ "last_ms": 1797976965642,
  "next_id": 35,
- "orders": [
-  {
-   "id": "o34",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "qty": 0.0115248,
-   "trigger": 48150,
-   "direction": "above",
-   "stop": 47000.0,
-   "tp": 50900.0,
-   "placed": 1797974565732,
-   "expires": 1798147365732,
-   "note": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -300,6 +298,15 @@
    "trigger": 44300,
    "time": 1797974565732,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o34",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 48150,
+   "time": 1797976500000,
+   "detail": "filled at 48164.4"
   }
  ],
  "funding_rates": {
@@ -431,8 +438,8 @@
  ],
  "cash_rate": 0.04101,
  "income": {
-  "funding": 0.036873805404003174,
+  "funding": 0.02093032090423501,
   "carry": -0.6994884401373791,
-  "interest": 0.08926791389046493
+  "interest": 0.08937929431340266
  }
 }

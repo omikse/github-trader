@@ -1,18 +1,34 @@
 {
- "updated": "2026-12-22T21:54:45Z",
+ "updated": "2026-12-22T22:02:45Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1351,
- "equity_pln": 818.99,
- "return_pct": -17.63,
+ "equity_pln": 817.1,
+ "return_pct": -17.82,
  "max_drawdown_pct": 24.27,
  "control_pln": 1001.1,
  "control_trades": 3,
- "hodl_pln": 1067.68,
+ "hodl_pln": 1071.25,
  "spx_pln": 1011.11,
- "positions": [],
+ "positions": [
+  {
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "size": 0.0115248,
+   "entry": 48164.445,
+   "mark": 48165.3,
+   "upnl": 0.009853704000036895,
+   "stop": 47000.0,
+   "tp": 50900.0,
+   "liq": null,
+   "leverage": null,
+   "opened": 1797976500000,
+   "reason": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900.",
+   "upnl_pln": 0.04
+  }
+ ],
  "closed_trades": [
   {
    "id": "t31",
@@ -180,7 +196,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 198.057805,
+ "cash_usd": 197.736676,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -206,19 +222,7 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "trigger": 48150,
-   "direction": "above",
-   "stop": 47000.0,
-   "tp": 50900.0,
-   "qty": 0.0115248,
-   "expires": 1798147365732,
-   "note": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
-  }
- ],
+ "orders": [],
  "balance_warning": false,
  "other_value_usd": 0,
  "predictions": [],
@@ -337,7 +341,7 @@
   }
  ],
  "income_pln": {
-  "funding": 0.15,
+  "funding": 0.09,
   "carry": -2.89,
   "interest": 0.37
  },
