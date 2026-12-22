@@ -119,9 +119,22 @@
    "why": "manual close",
    "opened": 1797805920000,
    "reason": "Range-BREAK short only (my rule after 3 in-range losses): a trade below 45,850 = below the 45,900 liquidation-sweep low, i.e. the 45.9k-47.45k range breaks down after both edges were swept and the top failed for the 4th time. Daily bear regime (d1 RSI 36, -21% 30d, below d1 EMA20 49k). Stop above h1 EMA20 46.56k, target the 44k shelf."
+  },
+  {
+   "id": "t31",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0134889,
+   "entry": 45586.32,
+   "exit": 45272.625,
+   "pnl": 3.5573,
+   "time": 1797906120000,
+   "why": "stop",
+   "opened": 1797821700000,
+   "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf."
   }
  ],
- "last_closed_check_ms": 1797905935560,
+ "last_closed_check_ms": 1797906415564,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -142,7 +155,22 @@
  "day": "2026-12-22",
  "day_start_equity": 202.08889710731435,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "position_closed",
+   "id": "t31",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0134889,
+   "entry": 45586.32,
+   "exit": 45272.625,
+   "pnl": 3.5573,
+   "time": 1797906120000,
+   "why": "stop",
+   "opened": 1797821700000,
+   "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf."
+  }
+ ],
  "control": {
   "equity": 241.1570504807769,
   "pos": {
@@ -155,9 +183,9 @@
   "trades": 2,
   "wins": 1
  },
- "last_btc": 45088.4,
+ "last_btc": 45231.8,
  "spx_start": 7196.60009765625,
- "spx_at": 1797905067.7188718,
+ "spx_at": 1797906267.2074738,
  "spx_last": 7349.16,
  "last_decision_id": "2026-12-22T01:21:30Z"
 }
