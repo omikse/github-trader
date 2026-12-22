@@ -134,7 +134,7 @@
    "reason": "Real breakdown confirmation: a trade below 45,600 takes out the fresh 45,688 sweep low as well as the 45,900 box low, so trapped longs from both sweeps capitulate. Daily bear (d1 RSI 36, below d1 EMA20 49k). Stop 46,250 above the reclaim zone / h4 EMA20, target the 44k shelf."
   }
  ],
- "last_closed_check_ms": 1797909715652,
+ "last_closed_check_ms": 1797910195548,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -150,12 +150,24 @@
   "o22:cancelled",
   "o23:filled",
   "o26:filled",
-  "o24:expired"
+  "o24:expired",
+  "o29:cancelled"
  ],
  "day": "2026-12-22",
  "day_start_equity": 202.08889710731435,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o29",
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 2.105,
+   "time": 1797909715652,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "control": {
   "equity": 242.0975620578848,
   "pos": null,
@@ -163,7 +175,7 @@
   "trades": 3,
   "wins": 2
  },
- "last_btc": 45562.1,
+ "last_btc": 45606.4,
  "spx_start": 7196.60009765625,
  "spx_at": 1797909567.9433374,
  "spx_last": 7349.16,
