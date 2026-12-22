@@ -1,8 +1,8 @@
-# Notebook (updated 2026-12-22T04:53:00Z)
+# Notebook (updated 2026-12-22T08:51:00Z)
 
 ## Big picture
-- Input 04:44Z (fresh). BTC 45,627. Short filled 02:22Z at 45,236. The 00-04Z 4h closed 45,800 (high 45,833): back above the 45,700 floor = reclaim warning, but still below h4 ema20 45,767-ish band / ema50 46,100 and the 46,047 24h high. h1 RSI 56, price at h1 ema200 45,655. Current 4h 45,564-45,854.
-- Breadth: alts -1 to -5% 24h; ETH 1,484 below h1/h4 emas. NEAR, DOT, WIF, ADA, SUI weakest (h1 RSI 27-35).
+- Input 08:48Z (fresh). BTC 45,443. 04-08Z 4h: swept 45,854 then dumped to 44,596, closed 44,909 = bearish rejection of the 00-04Z reclaim. Current 08-12Z 4h bouncing 44,908 -> 45,574 (+1.2% in 1h). Below h4 ema20 45,675 / ema50 46,047; h1 at ema50/200 (45,518/45,600), RSI 53.
+- Breadth still weak: ETH 1,468, NEAR/DOT h1 RSI 25, ADA/SUI/AVAX/WIF ~38-39. PAXG 3,575 sliding.
 - d1 bearish: BTC -26.5% 30d, d1 ema20 48,275 / ema50 56,508, RSI 34. Outer range 43.0-47.6k; 30d low 40,703.
 - News: holiday-thin, "worst December in years" headlines, dollar strength. ETFs -$902M week to 18 Dec. Events: US PCE 23 Dec, big Deribit expiry 25 Dec, thin liquidity = wicks. Fed Jan hike priced ~85%.
 - What changes my mind: 4h close back above 46,050 -> breakdown failed. Daily close above 47,600 -> d1 base, longs. Daily close below 43,000 -> trend resumes toward 40.7k.
@@ -14,8 +14,8 @@
 
 ## Active plans
 - BTC SHORT OPEN (filled 2026-12-22T02:22Z at 45,236): stop 46,200, TP 43,150 (~2.2R), risk 1%. Thesis: retest of the broken 45.1-45.7k floor, d1 downtrend, alts confirming (NEAR/DOT/WIF/ADA/SUI still weakest, ETH < 1,510).
-  - 04:53Z: underwater -0.98 after 00-04Z 4h closed 45,800 above the floor. Held: no 4h close > 46,050 yet, stop 46,200 sits 150 above the 46,047 high.
-  - SCRATCH RULE: if the 04-08Z 4h closes > 45,850 (above h4 ema20 and the 00-04Z high) or the 08-12Z 4h is still > 45,700 with no new low -> close at market next session. Back below 45,300 -> thesis alive.
+  - 08:51Z: -0.48. 04-08Z scratch condition NOT met (closed 44,909 after rejecting 45,854). Stop tightened 46,200 -> 46,050 (~200 above the 45,854 sweep high, risk ~0.85R).
+  - SCRATCH RULE: if the 08-12Z 4h closes > 45,700 (back above floor/h4 ema20) -> close at market next session. A 4h close > 45,900 = breakdown failed, close. Back below 45,000 -> thesis alive, let it work.
   - At +1R (~44,300) move stop to ~45,300; exit on a 4h close > 46,050. Not working after ~2-3 4h candles -> scratch. Before PCE (23 Dec) do not hold an unprotected loser.
   - No adding above 43,000; add only after a daily close below 43,000.
 - No carry held. EUR carry CLOSED 22 Dec 00:51Z (funding collapsed 119% -> 2.7% APR), net ~+0.50. Re-open only if EUR funding > 60% APR for two sessions again.
@@ -26,7 +26,7 @@
 - BTC at 43k: no blind long; only after a sweep plus 4h reclaim, small.
 - ETH long idea is dead below 1,510; needs a 4h close above 1,585.
 - PAXG 3,592, below all h4 emas, h4 RSI 31: weak but extended; short only on a bounce to ~3,625-3,645 that rejects.
-- Prediction markets (22 Dec 00:51Z, 10.2d left, vol 60-73%): 47.5k Yes 0.67 at 04:44Z (fair ~0.70), 42.5k dip Yes 0.54 (fair ~0.58), 40k dip Yes 0.265 (fair ~0.24-0.29), 35k dip Yes 0.07 (fair ~0.02-0.04, NO only earns ~3%: skip). All fair. Others: no researched edge. Look again after one-day odds jumps.
+- Prediction markets (22 Dec 08:48Z, 9.8d left, vol ~65%): 47.5k Yes 0.63 (fair ~0.66-0.68), 42.5k dip Yes 0.49 (fair ~0.53), 40k dip Yes 0.23 (fair ~0.22), BTC>46k on Dec 22 Yes 0.31 (fair ~0.27, correlated with my short), 35k dip Yes 0.07 (fair ~0.02-0.04, NO only earns ~3%: skip). All fair. Others: no researched edge. Look again after one-day odds jumps.
 
 ## Lessons
 - 18 Dec: limit short at h4 ema20 inside a 2-week range got run by sweep-then-squeeze. Near support, lower highs alone aren't enough; stops beyond range structure.
@@ -48,6 +48,7 @@
 - None held. Last: BTC-48k NO (Dec 14-20) resolved WIN, +7.19. Record 2/2, net +7.93.
 
 ## Session log
+- 2026-12-22T08:51:00Z | eq 250.15 (1,036.1 PLN) | 04-08Z 4h rejected 45,854, closed 44,909 -> scratch not triggered; short -0.48. Tightened stop 46,200 -> 46,050. Prediction edges 3-5 pts only: skip.
 - 2026-12-22T04:53:00Z | eq 249.66 (1,034.1 PLN) | BTC short filled 45,236 (02:22Z); 00-04Z 4h reclaimed 45,800, -0.98 open. Held with stop 46,200 + scratch rule for 04-08Z close. BTC-47.5k Yes 0.67 ~ fair 0.70: skip.
 - 2026-12-22T00:51:06Z | eq 250.86 (1,039.1 PLN) | BTC 44.95k below broken floor, short order 45,250 unfilled but valid -> kept. Closed EUR carry (funding 2.7% APR), ~+0.50. Prediction touches all fair, skipped.
 - 2026-12-21T20:51:36Z | eq 250.85 (1,039.0 PLN) | BTC-48k NO paid out +7.19. BTC broke 45,700 with full alt breadth -> resting BTC short 45,250 (stop 46,200, TP 43,150, 1%). Kept EUR carry (119%).
