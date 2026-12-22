@@ -1,9 +1,14 @@
 {
-  "id": "2026-12-22T19:22:00Z",
-  "decided_at": "2026-12-22T19:22:00Z",
+  "id": "2026-12-22T21:21:34Z",
+  "decided_at": "2026-12-22T21:21:34Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 45.1k dead centre of the 44.4-45.9k box under h4 EMA20/50 with lower h4 highs; alts keep bleeding (NEAR -5.4% 24h) but are oversold. No edge in the middle of the range: the break-short order below the 44,422 sweep low stays armed for PCE/GDP.",
-  "news": "Pre-Christmas thin liquidity, extreme fear, ETF outflows paused; Nov PCE + Q3 GDP Wed Dec 23 13:30Z; big options expiry Dec 25-26.",
-  "watch_next": "BTC trade < 44,300 (order fills, manage stop to 44,700 below 43,500); 4h close > 45,900 cancels the short order; ETH < 1,400 pyramid only once BTC short stop is in profit; fresh Polymarket mispricings (Anthropic Yes spike > 0.30, BTC touch markets).",
-  "actions": []
+  "market_view": "BTC squeezed 45.4k -> 47.4k in two hours, killing the 44.4-45.9k box and my breakdown thesis; whole board +3-5%, longs now paying funding. Price sits right under the 47.5k/48k stall zone with h1 RSI 72: no chase, buy only acceptance beyond 48k.",
+  "news": "BTC +5.4% on the day to ~47.3k after weeks of extreme fear and heavy ETF outflows; Nov PCE + Q3 GDP Wed 13:30Z and Dec 25-26 options expiry ahead in thin holiday books.",
+  "watch_next": "Does BTC accept above 48k (long fills) or close an h4 back under 46k (cancel long, think squeeze-failure short)? Polymarket BTC $50k Dec if the edge reaches 10 points.",
+  "actions": [
+    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "Breakdown thesis invalidated: BTC traded 47.4k, far above the 45.9k cancel level written in the plan."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 48150, "stop": 47000, "take_profit": 50900, "risk_pct": 0.07, "expires_hours": 48,
+      "reason": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900.",
+      "invalidation": "Price back below 47,000 after the trigger = breakout failed; h4 close < 46,000 before the fill = cancel."}
+  ]
 }
