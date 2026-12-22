@@ -1,5 +1,5 @@
 {
- "cash": 186.19134110688321,
+ "cash": 198.0517317439117,
  "positions": {},
  "closed": [
   {
@@ -130,8 +130,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797952723391,
- "next_id": 33,
+ "last_ms": 1797952903372,
+ "next_id": 34,
  "orders": [
   {
    "id": "o32",
@@ -327,21 +327,7 @@
    "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
   }
  ],
- "predictions": {
-  "2431413": {
-   "question": "Will Anthropic have the best AI model at the end of December 2026?",
-   "outcome": "No",
-   "shares": 14.994117647058825,
-   "entry": 0.6799999999999999,
-   "cost": 10.675811764705882,
-   "mark": 0.81,
-   "end": "2027-01-01T04:59:00Z",
-   "opened": 1797888481908,
-   "note": "My P(Anthropic best on Dec 31) ~20% vs 0.33 bid = ~13 pt edge on NO at ~0.67. The market jumped 14.5 pts today with the Opus 5.6 launch, but trackers show GPT-6.3 Astra ~1545-1550 vs Opus 5.5 ~1504-1511, so 5.6 needs about +35-45 points and a listing within 10 days. Opus 5 to 5.5 gained only ~5-10. No Opus 5.6 score found; stake kept small because the crowd may know one.",
-   "yes_bid": 0.18,
-   "yes_ask": 0.19
-  }
- },
+ "predictions": {},
  "pred_closed": [
   {
    "id": "p5",
@@ -417,12 +403,27 @@
    "opened": 1797657750314,
    "why": "sold",
    "reason": "Yes jumped ~16 pts in a week to 0.17-0.20 on Putin's 5th 2026 decree raising authorized troop strength to 2.44M and NATO-border garrisons. That is a troop-ceiling decree, not an announced forced mobilization; the Kremlin has avoided a declared wave since 2022 and relies on contract/covert recruitment, and 13 days into the holidays is short. My P(Yes) ~7% vs ~17-20% priced = 10+ pt edge on NO at ~0.83."
+  },
+  {
+   "id": "p33",
+   "market": "2431413",
+   "question": "Will Anthropic have the best AI model at the end of December 2026?",
+   "outcome": "No",
+   "shares": 14.994117647058825,
+   "entry": 0.6799999999999999,
+   "exit": 0.81,
+   "cost": 10.6758,
+   "pnl": 1.1845,
+   "time": 1797952903372,
+   "opened": 1797888481908,
+   "why": "sold",
+   "reason": "My P(Anthropic best on Dec 31) ~20% vs 0.33 bid = ~13 pt edge on NO at ~0.67. The market jumped 14.5 pts today with the Opus 5.6 launch, but trackers show GPT-6.3 Astra ~1545-1550 vs Opus 5.5 ~1504-1511, so 5.6 needs about +35-45 points and a listing within 10 days. Opus 5 to 5.5 gained only ~5-10. No Opus 5.6 score found; stake kept small because the crowd may know one."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.036873805404003174,
   "carry": -0.6994884401373791,
-  "interest": 0.08315062182849643
+  "interest": 0.08319420003342312
  }
 }
