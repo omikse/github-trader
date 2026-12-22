@@ -1,5 +1,5 @@
 {
- "cash": 186.18082637995522,
+ "cash": 186.18092809019927,
  "positions": {},
  "closed": [
   {
@@ -130,21 +130,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797909295558,
- "next_id": 32,
+ "last_ms": 1797909715652,
+ "next_id": 33,
  "orders": [
   {
-   "id": "o29",
-   "symbol": "NEARUSDT",
+   "id": "o32",
+   "symbol": "BTCUSDT",
    "side": "short",
-   "qty": 100.3,
-   "trigger": 2.105,
+   "qty": 0.0153303,
+   "trigger": 44300,
    "direction": "below",
-   "stop": 2.205,
-   "tp": 1.9,
-   "placed": 1797881041791,
-   "expires": 1798053841791,
-   "note": "Pyramid the BTC breakdown through the weakest large alt: NEAR -24% 30d, -4.9% 7d, below every EMA, funding flat so shorts are not crowded. A trade at 2.105 takes out the 2.1145 30-day low. BTC short stop is already in profit, so this is the only new price risk."
+   "stop": 45150.0,
+   "tp": 42500.0,
+   "placed": 1797909715652,
+   "expires": 1798082515652,
+   "note": "Breakdown continuation: a trade below 44,300 takes out the Dec 21 44,422 sweep low, trapping dip buyers from the holiday bounce; daily bear (d1 RSI 36, below d1 EMA20 48.3k, -25% 30d), ETF outflows, hawkish Fed. Stop 45,150 above the h1 EMA20 reclaim zone, target the 42.4k-42.5k level."
   }
  ],
  "order_events": [
@@ -282,6 +282,15 @@
    "trigger": 1590,
    "time": 1797873780000,
    "detail": ""
+  },
+  {
+   "id": "o29",
+   "symbol": "NEARUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 2.105,
+   "time": 1797909715652,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -325,12 +334,12 @@
    "shares": 14.994117647058825,
    "entry": 0.6799999999999999,
    "cost": 10.675811764705882,
-   "mark": 0.73,
+   "mark": 0.71,
    "end": "2027-01-01T04:59:00Z",
    "opened": 1797888481908,
    "note": "My P(Anthropic best on Dec 31) ~20% vs 0.33 bid = ~13 pt edge on NO at ~0.67. The market jumped 14.5 pts today with the Opus 5.6 launch, but trackers show GPT-6.3 Astra ~1545-1550 vs Opus 5.5 ~1504-1511, so 5.6 needs about +35-45 points and a listing within 10 days. Opus 5 to 5.5 gained only ~5-10. No Opus 5.6 score found; stake kept small because the crowd may know one.",
-   "yes_bid": 0.25,
-   "yes_ask": 0.27
+   "yes_bid": 0.28,
+   "yes_ask": 0.29
   }
  },
  "pred_closed": [
@@ -414,6 +423,6 @@
  "income": {
   "funding": 0.036873805404003174,
   "carry": -0.6994884401373791,
-  "interest": 0.07263589490005967
+  "interest": 0.07273760514411791
  }
 }
