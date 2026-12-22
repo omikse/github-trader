@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22T16:46:29Z",
+ "updated": "2026-12-22T16:52:29Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1351,
- "equity_pln": 1035.07,
- "return_pct": -2.65,
+ "equity_pln": 1035.23,
+ "return_pct": -2.64,
  "max_drawdown_pct": 13.94,
  "control_pln": 1349.0,
  "control_trades": 27,
- "hodl_pln": 570.31,
+ "hodl_pln": 570.12,
  "spx_pln": 1000.54,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.002509,
    "entry": 45236.425,
-   "mark": 45366.4,
-   "upnl": -0.32610727499999637,
-   "stop": 46050.0,
+   "mark": 45355.6,
+   "upnl": -0.29901007499998905,
+   "stop": 46000.0,
    "tp": 43150.0,
    "liq": null,
    "leverage": null,
    "opened": 1797906120000,
    "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses.",
-   "upnl_pln": -1.35
+   "upnl_pln": -1.24
   }
  ],
  "closed_trades": [
@@ -603,22 +603,32 @@
  ],
  "trade_count": 41,
  "win_rate_pct": 31.7,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-22T14:54:29Z",
+  "time": "2026-12-22T16:52:29Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-22T12:51:06Z",
+  "decided_at": "2026-12-22T16:52:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 250.45,
-  "equity_pln": 1035.63,
+  "equity_usd": 250.35,
+  "equity_pln": 1035.23,
   "events": [],
-  "market_view": "BTC 45,490 chopping in a contracting 4h triangle (lower highs 45,854/45,698, higher lows 44,596/44,792/45,197) just under the h4 ema20 45,638; d1 still bearish and alts weaker than BTC (DOT/NEAR/WIF/AVAX/PAXG h4 RSI 27-35). Short is -0.3R and not yet working; keep it with a tighter stop and a hard time limit before PCE.",
-  "watch_next": "12-16Z 4h close: >45,700 -> scratch the short; <45,000 -> thesis alive. BTC-44k Yes resolves ~17Z. If BTC not below 45,000 by the 00Z 23 Dec session, scratch before PCE.",
-  "news": "Holiday-thin 'worst December in 13 years' tape, dollar strength, extreme fear; US PCE 23 Dec, Deribit expiry 25 Dec.",
-  "error": "not executed: decision is 123 min old (limit 45)"
+  "market_view": "BTC 45,386 still coiling in a contracting 4h triangle (highs 45,854/45,698/45,602, lows 44,596/44,792/45,025) under h4 ema20 45,616 / ema50 45,993; the 12-16Z 4h closed 45,518 (< 45,700, no scratch). d1 bearish, alts weaker than BTC (DOT/NEAR/AVAX/WIF h4 RSI 26-33). Short -0.16% of equity; hold with a slightly tighter stop and the pre-PCE time limit.",
+  "watch_next": "16-20Z 4h close: > 45,700 -> scratch; any 4h close > 45,900 -> close. < 45,000 revives thesis, +1R ~44,300 -> stop to 45,300. If BTC not below 45,000 at the 00Z 23 Dec session, scratch before PCE.",
+  "news": "Holiday-thin, extreme-fear tape; US PCE 23 Dec 13:30Z, large Deribit expiry 25 Dec. Previous 12:51Z decision was not executed (engine picked it up 123 min late), so its stop move is re-sent here.",
+  "actions": [
+   {
+    "type": "move_stop",
+    "symbol": "BTCUSDT",
+    "stop": 46000,
+    "take_profit": 43150,
+    "reason": "Four 4h candles without follow-through; trim risk. 46,000 stays ~150 above the 45,854 sweep high and just above h4 ema50 45,993; above it the breakdown has failed.",
+    "result": "done",
+    "detail": "stop 46000.0, target 43150.0"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 250.65197,
+ "cash_usd": 250.652077,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
