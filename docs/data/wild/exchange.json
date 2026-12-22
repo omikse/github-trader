@@ -1,5 +1,5 @@
 {
- "cash": 198.05721823713017,
+ "cash": 198.05731096627002,
  "positions": {},
  "closed": [
   {
@@ -130,21 +130,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1797974205699,
- "next_id": 34,
+ "last_ms": 1797974565732,
+ "next_id": 35,
  "orders": [
   {
-   "id": "o32",
+   "id": "o34",
    "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0153303,
-   "trigger": 44300,
-   "direction": "below",
-   "stop": 45150.0,
-   "tp": 42500.0,
-   "placed": 1797909715652,
-   "expires": 1798082515652,
-   "note": "Breakdown continuation: a trade below 44,300 takes out the Dec 21 44,422 sweep low, trapping dip buyers from the holiday bounce; daily bear (d1 RSI 36, below d1 EMA20 48.3k, -25% 30d), ETF outflows, hawkish Fed. Stop 45,150 above the h1 EMA20 reclaim zone, target the 42.4k-42.5k level."
+   "side": "long",
+   "qty": 0.0115248,
+   "trigger": 48150,
+   "direction": "above",
+   "stop": 47000.0,
+   "tp": 50900.0,
+   "placed": 1797974565732,
+   "expires": 1798147365732,
+   "note": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
   }
  ],
  "order_events": [
@@ -291,6 +291,15 @@
    "trigger": 2.105,
    "time": 1797909715652,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o32",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 44300,
+   "time": 1797974565732,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -424,6 +433,6 @@
  "income": {
   "funding": 0.036873805404003174,
   "carry": -0.6994884401373791,
-  "interest": 0.08868069325189021
+  "interest": 0.08877342239174359
  }
 }
