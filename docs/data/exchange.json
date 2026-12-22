@@ -1,5 +1,5 @@
 {
- "cash": 250.859949058794,
+ "cash": 250.67588385095632,
  "positions": {},
  "closed": [
   {
@@ -542,8 +542,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1797900654668,
- "next_id": 144,
+ "last_ms": 1797900714694,
+ "next_id": 145,
  "orders": [
   {
    "id": "o143",
@@ -1426,16 +1426,7 @@
   "PAXGUSDT": 7.376229166667e-06,
   "EURUSDT": 3.033818548387e-06
  },
- "carry": {
-  "EURUSDT": {
-   "notional": 61.36,
-   "opened": 1797627097369,
-   "earned": 0.8734650950024305,
-   "fees": 0.18408,
-   "rate_at_open": 0.000215244137096774,
-   "note": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
-  }
- },
+ "carry": {},
  "carry_closed": [
   {
    "id": "c20",
@@ -1496,6 +1487,18 @@
    "pnl": 0.0665,
    "why": "manual close",
    "reason": "EUR perp funding has stayed > +75% APR for 4+ sessions and is now +220% APR (0.6%/day): break-even ~1 day at current rate, ~3 days at 80%. Non-meme, low-vol underlying. Close if funding < 30% APR for 2 sessions or negative."
+  },
+  {
+   "id": "c144",
+   "symbol": "EURUSDT",
+   "notional": 61.36,
+   "opened": 1797627097369,
+   "time": 1797900714694,
+   "earned": 0.8735,
+   "fees": 0.3682,
+   "pnl": 0.5053,
+   "why": "manual close",
+   "reason": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
   }
  ],
  "predictions": {},
@@ -1534,7 +1537,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.7928766461930713,
-  "carry": 0.029343848683420434,
-  "interest": 1.5313790233365434
+  "carry": -0.15473615131657956,
+  "interest": 1.5313938154988618
  }
 }
