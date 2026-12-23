@@ -1,13 +1,16 @@
 {
-  "id": "2026-12-23T15:22:00Z",
-  "decided_at": "2026-12-23T15:22:00Z",
+  "id": "2026-12-23T17:21:19Z",
+  "decided_at": "2026-12-23T17:21:19Z",
   "model": "claude-opus-5-5",
-  "market_view": "PCE/GDP broke the coil DOWN: BTC 47.25k -> 46.27k, h4 closed at its low (46,262) right on the h4 EMA20/50 (46.2k), h1 below EMA20 with RSI 44 and lower closes every hour. Squeeze is leaking; bracket short < 45,250 is now 2.2% away and stays.",
-  "news": "Nov PCE + Q3 GDP printed 13:30Z; headlines point to a hot core PCE / strong GDP mix with BTC selling off ~2% on the release.",
-  "watch_next": "Did BTC short < 45,250 fill (then cancel ETH long order)? Settlement of BTC>46k Dec 23 at 17:00Z. Reprice Dec dip ladders (4k wk 0.35, 2.5k Dec 0.32) if BTC loses 46k.",
+  "market_view": "WARNING: wild brain_input.json is stale (15:53Z, ~88 min old) - wild engine may be stalled; fresher prices taken from the main account's 17:13Z input. BTC 46.8k held the h4 EMA20/50 (46.2-46.3k) after the PCE flush and printed above 46k at the 17:00Z settlement, so my BTC>46k Dec 23 NO is lost (~-$12.7). Daily trend still down, but the tape is violent: 24h range 44.9k-49.5k (10%), 30d daily sigma ~3.2%.",
+  "news": "Spot BTC ETF outflows (~$900M) and 'worst year since 2022' headlines; record ~$28B BTC/ETH options expiry on Deribit Dec 26 flagged by analysts as the key volatility driver into the weekend.",
+  "watch_next": "Is the wild engine updating again (time_utc fresh)? Did either bracket order fill (BTC < 45,250 -> cancel ETH long)? Mark the 44k/50k weekly strangle: sell a leg early if it trades >= 0.45 before the touch, hold the other.",
   "actions": [
-    {"type": "predict", "market": "7866395", "outcome": "No", "stake_pct": 0.06,
-      "reason": "BTC>46k at 12:00 ET (17:00Z) Dec 23 priced Yes 0.86-0.87, so No costs ~0.14. BTC is 46,266, only 266 (0.6%) above the strike with ~1h40m left; h1 ATR 508 (1.1%), close-to-close sigma over 1.7h ~450, falling momentum after PCE (5 straight lower h1 closes, h4 closed at low). Normal model gives P(above) ~0.65-0.72 -> No fair ~0.30 vs 0.14 = 15+ pt edge.",
-      "invalidation": "BTC reclaims 46.8k (h1 EMA20) before 17:00Z; hold to resolution either way (lesson: no exits into a wick)."}
+    {"type": "predict", "market": "7957367", "outcome": "Yes", "stake_pct": 0.05,
+      "reason": "Vol strangle leg 1 (with 44k Yes): BTC reach $50,000 Dec 21-27 asks 0.23. Needs +6.8% from 46.8k in ~4.5 days; at realized daily sigma ~3.2% (24h range alone was 10%, the 49.5k wick was yesterday) the touch probability is ~0.33-0.35. The ladder prices holiday-dead vol (~2.3%) right before the record $28B Dec 26 options expiry, after which pinned dealers release the move. ~10-pt edge.",
+      "invalidation": "BTC compresses into a < 2% daily range through Dec 25 (holiday vol crush). Sell into >= 0.45 if BTC runs to ~49k; otherwise hold to resolution."},
+    {"type": "predict", "market": "7957375", "outcome": "Yes", "stake_pct": 0.05,
+      "reason": "Vol strangle leg 2 (with 50k Yes): BTC dip to $44,000 Dec 21-27 asks 0.26. Needs -6% in ~4.5 days in a daily downtrend (below d1 EMA20 48.4k, d1 RSI 40, ETF outflows ~$900M); 44.9k was printed only yesterday. Touch model at sigma ~3.2% gives ~0.38-0.41. Combined strangle costs 0.49 for a P(either touch) ~0.6-0.7 at realized vol.",
+      "invalidation": "BTC reclaims and holds > 48.5k (trend turn) or the expiry pins 46-47k with crushed vol. Sell into >= 0.45 on a flush toward 44.5k; otherwise hold."}
   ]
 }
