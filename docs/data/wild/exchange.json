@@ -1,5 +1,5 @@
 {
- "cash": 179.1214606104233,
+ "cash": 179.12533218981062,
  "positions": {},
  "closed": [
   {
@@ -143,8 +143,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798041249937,
- "next_id": 38,
+ "last_ms": 1798057870946,
+ "next_id": 39,
  "orders": [
   {
    "id": "o36",
@@ -338,23 +338,23 @@
   }
  ],
  "funding_rates": {
-  "BTCUSDT": 3.07125e-07,
-  "ETHUSDT": -1.0987666666667e-05,
-  "SOLUSDT": -3.617375e-07,
-  "XRPUSDT": -2.804208333333e-06,
-  "DOGEUSDT": 1.451904166667e-06,
-  "ADAUSDT": -5.365195833333e-06,
-  "AVAXUSDT": 1.2095633333333e-05,
-  "LINKUSDT": 6.040495833333e-06,
-  "SUIUSDT": -1.4562320833333e-05,
-  "PEPEUSDT": -2.6919341666667e-05,
-  "WIFUSDT": -3.8048545833333e-05,
-  "BONKUSDT": -4.3618954166667e-05,
-  "LTCUSDT": 2.1449475e-05,
-  "DOTUSDT": 4.7653625e-06,
-  "NEARUSDT": 3.4635170833333e-05,
-  "PAXGUSDT": 1.6070733333333e-05,
-  "EURUSDT": 2.4885391666667e-05
+  "BTCUSDT": 9.21815e-06,
+  "ETHUSDT": 7.927204166667e-06,
+  "SOLUSDT": 1.8604720833333e-05,
+  "XRPUSDT": 1.7990675e-05,
+  "DOGEUSDT": -1.270879166667e-06,
+  "ADAUSDT": -7.9831125e-06,
+  "AVAXUSDT": 1.8768045833333e-05,
+  "LINKUSDT": 1.624116666667e-06,
+  "SUIUSDT": 2.5500291666667e-05,
+  "PEPEUSDT": -4.2716816666667e-05,
+  "WIFUSDT": -2.3445616666667e-05,
+  "BONKUSDT": 4.44435625e-05,
+  "LTCUSDT": 1.8942879166667e-05,
+  "DOTUSDT": -3.73429166667e-07,
+  "NEARUSDT": -1.606e-05,
+  "PAXGUSDT": 2.13227875e-05,
+  "EURUSDT": -9.95345833333e-07
  },
  "carry": {},
  "carry_closed": [
@@ -371,21 +371,7 @@
    "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
   }
  ],
- "predictions": {
-  "7866395": {
-   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
-   "outcome": "No",
-   "shares": 32.59688385269122,
-   "entry": 0.353,
-   "cost": 12.65737,
-   "mark": 0.125,
-   "end": "2026-12-23T17:00:00Z",
-   "opened": 1798039330052,
-   "note": "BTC>46k at 12:00 ET (17:00Z) Dec 23 priced Yes 0.86-0.87, so No costs ~0.14. BTC is 46,266, only 266 (0.6%) above the strike with ~1h40m left; h1 ATR 508 (1.1%), close-to-close sigma over 1.7h ~450, falling momentum after PCE (5 straight lower h1 closes, h4 closed at low). Normal model gives P(above) ~0.65-0.72 -> No fair ~0.30 vs 0.14 = 15+ pt edge.",
-   "yes_bid": 0.856,
-   "yes_ask": 0.875
-  }
- },
+ "predictions": {},
  "pred_closed": [
   {
    "id": "p5",
@@ -476,12 +462,27 @@
    "opened": 1797888481908,
    "why": "sold",
    "reason": "My P(Anthropic best on Dec 31) ~20% vs 0.33 bid = ~13 pt edge on NO at ~0.67. The market jumped 14.5 pts today with the Opus 5.6 launch, but trackers show GPT-6.3 Astra ~1545-1550 vs Opus 5.5 ~1504-1511, so 5.6 needs about +35-45 points and a listing within 10 days. Opus 5 to 5.5 gained only ~5-10. No Opus 5.6 score found; stake kept small because the crowd may know one."
+  },
+  {
+   "id": "p38",
+   "market": "7866395",
+   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+   "outcome": "No",
+   "shares": 32.59688385269122,
+   "entry": 0.353,
+   "exit": 0.0,
+   "cost": 12.6574,
+   "pnl": -12.6574,
+   "time": 1798057870946,
+   "opened": 1798039330052,
+   "why": "resolved loss",
+   "reason": "BTC>46k at 12:00 ET (17:00Z) Dec 23 priced Yes 0.86-0.87, so No costs ~0.14. BTC is 46,266, only 266 (0.6%) above the strike with ~1h40m left; h1 ATR 508 (1.1%), close-to-close sigma over 1.7h ~450, falling momentum after PCE (5 straight lower h1 closes, h4 closed at low). Normal model gives P(above) ~0.65-0.72 -> No fair ~0.30 vs 0.14 = 15+ pt edge."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.023036572620765253,
   "carry": -0.6994884401373791,
-  "interest": 0.1052046896605623
+  "interest": 0.10907626904789575
  }
 }
