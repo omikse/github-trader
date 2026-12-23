@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T01:47:48Z",
+ "updated": "2026-12-23T01:55:48Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1351,
- "equity_pln": 1025.65,
- "return_pct": -3.54,
+ "equity_pln": 1024.94,
+ "return_pct": -3.61,
  "max_drawdown_pct": 13.94,
  "control_pln": 1326.82,
  "control_trades": 28,
@@ -627,7 +627,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 233.433066,
+ "cash_usd": 233.433212,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -655,20 +655,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 14.601173,
+ "other_value_usd": 14.431276,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.86,
+   "mark": 0.857,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 7.5377,
-   "pnl": -0.0517,
+   "value": 7.5114,
+   "pnl": -0.078,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   },
   {
@@ -676,13 +676,13 @@
    "question": "Will the price of Bitcoin be above $46,000 on December 23?",
    "outcome": "Yes",
    "entry": 0.831,
-   "mark": 0.787,
+   "mark": 0.771,
    "end": "2026-12-23T17:00:00Z",
    "opened": 1797987108860,
    "shares": 8.9752,
    "cost": 7.6101,
-   "value": 7.0635,
-   "pnl": -0.5466,
+   "value": 6.9199,
+   "pnl": -0.6902,
    "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
   }
  ],
@@ -804,7 +804,7 @@
  "income_pln": {
   "funding": 3.4,
   "carry": -0.64,
-  "interest": 6.44
+  "interest": 6.45
  },
  "cash_rate_pct": 4.101
 }
