@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T06:28:13Z",
+ "updated": "2026-12-23T06:36:13Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1351,
- "equity_pln": 1027.96,
- "return_pct": -3.32,
+ "equity_pln": 1026.71,
+ "return_pct": -3.44,
  "max_drawdown_pct": 13.94,
  "control_pln": 1326.82,
  "control_trades": 28,
- "hodl_pln": 593.35,
+ "hodl_pln": 591.39,
  "spx_pln": 1003.11,
  "positions": [],
  "closed_trades": [
@@ -616,7 +616,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 233.438173,
+ "cash_usd": 233.438319,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -644,20 +644,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 15.156374,
+ "other_value_usd": 14.852058,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.866,
+   "mark": 0.862,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 7.5903,
-   "pnl": 0.0009,
+   "value": 7.5552,
+   "pnl": -0.0342,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   },
   {
@@ -665,13 +665,13 @@
    "question": "Will the price of Bitcoin be above $46,000 on December 23?",
    "outcome": "Yes",
    "entry": 0.831,
-   "mark": 0.843,
+   "mark": 0.813,
    "end": "2026-12-23T17:00:00Z",
    "opened": 1797987108860,
    "shares": 8.9752,
    "cost": 7.6101,
-   "value": 7.5661,
-   "pnl": -0.044,
+   "value": 7.2968,
+   "pnl": -0.3132,
    "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
   }
  ],
