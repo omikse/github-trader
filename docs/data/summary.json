@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T17:16:12Z",
+ "updated": "2026-12-23T17:24:12Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 1038.4,
+ "equity_pln": 1038.44,
  "return_pct": -2.79,
  "max_drawdown_pct": 13.94,
  "control_pln": 1332.95,
  "control_trades": 28,
- "hodl_pln": 590.91,
+ "hodl_pln": 592.54,
  "spx_pln": 1009.72,
  "positions": [],
  "closed_trades": [
@@ -627,7 +627,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 228.384522,
+ "cash_usd": 237.359879,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -655,7 +655,7 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 21.579734,
+ "other_value_usd": 12.613499,
  "predictions": [
   {
    "market": "1339768",
@@ -670,20 +670,6 @@
    "value": 7.5026,
    "pnl": -0.0868,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
-  },
-  {
-   "market": "7866395",
-   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
-   "outcome": "Yes",
-   "entry": 0.831,
-   "mark": 0.999,
-   "end": "2026-12-23T17:00:00Z",
-   "opened": 1797987108860,
-   "shares": 8.9752,
-   "cost": 7.6101,
-   "value": 8.9662,
-   "pnl": 1.3562,
-   "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
   },
   {
    "market": "7957378",
@@ -701,6 +687,22 @@
   }
  ],
  "pred_closed": [
+  {
+   "id": "p146",
+   "market": "7866395",
+   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+   "outcome": "Yes",
+   "shares": 8.975210589651024,
+   "entry": 0.831,
+   "exit": 1.0,
+   "cost": 7.6101,
+   "pnl": 1.3651,
+   "time": 1798046292636,
+   "opened": 1797987108860,
+   "why": "resolved win",
+   "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge.",
+   "pnl_pln": 5.67
+  },
   {
    "id": "p142",
    "market": "7819998",
@@ -818,7 +820,7 @@
  "income_pln": {
   "funding": 3.41,
   "carry": -0.64,
-  "interest": 6.54
+  "interest": 6.55
  },
  "cash_rate_pct": 4.101
 }

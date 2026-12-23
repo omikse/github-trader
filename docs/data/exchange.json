@@ -1,5 +1,5 @@
 {
- "cash": 228.3845216180547,
+ "cash": 237.35987895905419,
  "positions": {},
  "closed": [
   {
@@ -555,8 +555,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798046172668,
- "next_id": 146,
+ "last_ms": 1798046652640,
+ "next_id": 147,
  "orders": [],
  "order_events": [
   {
@@ -1523,19 +1523,6 @@
    "yes_bid": 0.141,
    "yes_ask": 0.144
   },
-  "7866395": {
-   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
-   "outcome": "Yes",
-   "shares": 8.975210589651024,
-   "entry": 0.831,
-   "cost": 7.610081058965102,
-   "mark": 0.999,
-   "end": "2026-12-23T17:00:00Z",
-   "opened": 1797987108860,
-   "note": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge.",
-   "yes_bid": 0.999,
-   "yes_ask": 1.0
-  },
   "7957378": {
    "question": "Will Bitcoin dip to $42,000 December 21-27?",
    "outcome": "No",
@@ -1580,12 +1567,27 @@
    "opened": 1797699120032,
    "why": "resolved win",
    "reason": "BTC must touch 48,000 (+1.8%) within ~31h on a quiet weekend: 4h ranges ~0.85%, h1 ATR 0.77%; touch model gives ~0.45-0.53. Yes ask 0.64 (jumped +0.49 in a day on the breakout) -> NO at ~0.37 vs my ~0.50 fair."
+  },
+  {
+   "id": "p146",
+   "market": "7866395",
+   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+   "outcome": "Yes",
+   "shares": 8.975210589651024,
+   "entry": 0.831,
+   "exit": 1.0,
+   "cost": 7.6101,
+   "pnl": 1.3651,
+   "time": 1798046292636,
+   "opened": 1797987108860,
+   "why": "resolved win",
+   "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.8219103220040173,
   "carry": -0.15473615131657956,
-  "interest": 1.5753688198854268
+  "interest": 1.5755155712339346
  }
 }

@@ -615,11 +615,28 @@
    "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses."
   }
  ],
- "last_closed_check_ms": 1798046172668,
+ "last_closed_check_ms": 1798046652640,
  "day": "2026-12-23",
  "day_start_equity": 248.84179304586837,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "prediction_settled",
+   "id": "p146",
+   "market": "7866395",
+   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+   "outcome": "Yes",
+   "shares": 8.975210589651024,
+   "entry": 0.831,
+   "exit": 1.0,
+   "cost": 7.6101,
+   "pnl": 1.3651,
+   "time": 1798046292636,
+   "opened": 1797987108860,
+   "why": "resolved win",
+   "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
+  }
+ ],
  "last_brain": "2026-10-21T22:31:35Z",
  "control": {
   "equity": 320.86819191509755,
@@ -628,7 +645,7 @@
   "trades": 28,
   "wins": 15
  },
- "last_btc": 46793.2,
+ "last_btc": 46922.1,
  "seen_order_events": [
   "o2:filled",
   "o1:cancelled",
