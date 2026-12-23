@@ -1,9 +1,9 @@
-# Notebook (updated 2026-12-23T08:51:25Z)
+# Notebook (updated 2026-12-23T12:51:04Z)
 
 ## Big picture
-- Input 08:45Z (fresh). BTC 47,185. 4h candles since the 49,500 wick: 46,987 close, 47,385 close, now 47,185 in a tight 46,880-47,450 coil. Still just under 47,600 range top -> breakout unconfirmed. h4 ema20/50 ~46,190 support; h1 RSI 57.
+- Input 12:41Z (fresh). BTC 47,280. 4h closes since the 49,500 wick: 46,987, 47,385, 47,187; current 4h range only 47,142-47,354 (coil tightening into PCE). Still just under 47,600 range top -> breakout unconfirmed. h4 ema20/50 ~46,190 support; h1 RSI 58.
 - Bearish d1 overhead: ema20 48,430, ema50 56,259, RSI 42, -23% 30d. Breadth WEAK: ETH 1,520 (needs 4h > 1,585), SOL 59 flat. PAXG 3,586 flat.
-- Crowd: BTC 50k-in-Dec Yes 0.51, 40k-dip Dec Yes 0.134, 42k-dip Dec21-27 Yes 0.135, 42.5k-dip Dec Yes 0.27 (~fair 0.21-0.25).
+- Crowd (12:41Z): 50k-in-Dec Yes 0.52 (touch fair ~0.51), 40k-dip Dec Yes 0.14, 42k-dip Dec21-27 Yes 0.125, 42.5k-dip Dec 0.27, 55k Dec 0.12. All ~fair except dip tails slightly rich.
 - Events: US PCE 23 Dec 13:30Z, Deribit expiry 25 Dec (wicks), holiday-thin liquidity. Fed Jan hike priced high.
 - What changes my mind: 4h close > 48,500 with alt breadth -> base confirmed, look for longs. 4h close < 46,000 -> breakout failed, range 43-47.6k. Daily close < 43,000 -> downtrend resumes to 40.7k.
 
@@ -38,11 +38,12 @@
 - Touch markets: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%. Crowd overprices BTC dip tails in fear.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.865 at 08:45Z. At 47.2k, 8.8d: fair Yes ~0.05-0.07 -> NO fair ~0.94. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
-- BTC above 46,000 on Dec 23 (7866395) YES, 3% filled 0.831; mark 0.864 at 08:45Z. 8h left, z~1.5 -> fair ~0.91 after PCE haircut. Hold to resolution unless bid >= 0.95; reassess if BTC < 46,500 after PCE. Resolves ~17Z 23 Dec.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.86 at 12:41Z. At 47.3k, 8.8d: fair Yes ~0.05-0.07 -> NO fair ~0.94. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
+- BTC above 46,000 on Dec 23 (7866395) YES, 3% filled 0.831; bid 0.916 at 12:41Z. 4.3h left, BTC 47,280, z~2.3 -> model 0.99, ~0.95 after PCE haircut. Hold to resolution unless bid >= 0.95; reassess if BTC < 46,500 after PCE. Resolves ~17Z 23 Dec.
 - Record before these: 2/2, net +7.93.
 
 ## Session log
+- 2026-12-23T12:51:04Z | eq 249.20 (1,035.2 PLN) | BTC coil 47.1-47.35k, 40 min pre-PCE, weak breadth -> stand aside. Held both predictions (46k-Dec23 bid 0.916).
 - 2026-12-23T08:51:25Z | eq 248.78 (1,028.7 PLN) | BTC coiling 46.9-47.45k pre-PCE, under 47.6k, weak breadth -> stand aside. Held both predictions.
 - 2026-12-23T04:51:16Z | eq 248.57 (1,027.9 PLN) | BTC faded 49.5k spike to 47.2k; mid-range pre-PCE -> stand aside. Held both predictions.
 - 2026-12-23T00:51:18Z | eq 248.61 (1,028.0 PLN) | BTC spiked to 49.5k, closed day 47,966; weak breadth -> no perp. Bought BTC>46k Dec23 YES 3% at 0.835.
