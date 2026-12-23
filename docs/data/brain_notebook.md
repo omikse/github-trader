@@ -1,9 +1,9 @@
-# Notebook (updated 2026-12-23T00:51:18Z)
+# Notebook (updated 2026-12-23T04:51:16Z)
 
 ## Big picture
-- Input 00:44Z (fresh). BTC 47,570. The 20-24Z 4h candle broke the triangle up and wicked to 49,500 (likely thin-book squeeze), closed 47,966. Daily 22 Dec closed 47,966 > 47,600 range top (barely). h4 ema20 46,005 / ema50 46,129 now support; h1 RSI 64.
-- Bearish d1 still overhead: ema20 48,467, ema50 56,274, RSI 42, -22% 30d. Breadth WEAK: alts +1-3% vs BTC +5.8%. ETH 1,534 (needs 4h > 1,585). PAXG flat 3,582.
-- Crowd now bullish short-term: BTC 50k-in-Dec Yes 0.60.
+- Input 04:43Z (fresh). BTC 47,249. 20-24Z 4h wicked to 49,500 (thin-book squeeze), closed 47,966; 00-04Z faded to 46,987 (low 46,639); 04-08Z holding ~47.2k. Back just under 47,600 range top -> breakout unconfirmed. h4 ema20 46,073 / ema50 46,151 support; h1 RSI 59.
+- Bearish d1 still overhead: ema20 48,467, ema50 56,274, RSI 42, -22% 30d. Breadth WEAK: ETH 1,525 (needs 4h > 1,585), SOL 58.6 flat. PAXG soft 3,569 (h4 RSI 34).
+- Crowd: BTC 50k-in-Dec Yes 0.55 (was 0.60), 40k-dip Yes 0.13, 42k-dip Dec21-27 Yes 0.155.
 - Events: US PCE 23 Dec 13:30Z, Deribit expiry 25 Dec (wicks), holiday-thin liquidity. Fed Jan hike ~85%.
 - What changes my mind: 4h close > 48,500 with alt breadth -> base confirmed, look for longs. 4h close back < 46,000 -> breakout failed, range 43-47.6k again. Daily close < 43,000 -> downtrend resumes to 40.7k.
 
@@ -21,7 +21,7 @@
 - BTC long (retest): if PCE passes and a 4h candle holds 46,900-47,300 with a close back > 47,600 and breadth -> 1% long, stop < 46,300.
 - BTC failed breakout: 4h close < 46,000 -> short a retest of 46,500-47,000, stop > 47,700, TP 45,000, 1%.
 - BTC outer breakdown: daily close < 43,000 -> short retest 43-43.5k, TP 41,000/40,700.
-- Predictions: BTC 50k Dec Yes 0.60 (touch model ~0.58-0.62 at 47.6k) -> no edge. BTC 35k dip Yes 0.035 vs fair ~0.01 -> small NO edge, same theme, skip.
+- Predictions: BTC 42k-dip Dec21-27 NO ~0.85 vs fair ~0.92 -> edge but same 'no crash' theme; consider only after 46k-Dec23 resolves (17Z) and if PCE doesn't break 46k. 52k Dec21-27 Yes 0.157 ~fair. 55k Dec Yes 0.114 ~fair at 60-70% vol. BTC 35k dip Yes 0.035 vs fair ~0.01 -> small NO edge, same theme, skip.
 
 ## Lessons
 - 22 Dec: retest short stalled 4 candles in a tightening triangle, then squeezed on one vertical hour (-2.10). When a retest trade stalls 2+ 4h candles, scratch instead of trimming the stop.
@@ -38,11 +38,12 @@
 - Touch markets: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%. Crowd overprices BTC dip tails in fear.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.863 at 00:44Z. At 47.6k, 8.2d: touch fair Yes ~0.04-0.05 -> NO fair ~0.95. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
-- BTC above 46,000 on Dec 23 (7866395) YES, 3% at ~0.835 (sent 00:51Z). Fair ~0.89 (16h, PCE risk). Sell early if bid >= 0.93; reassess if BTC < 46,500 after PCE. Resolves ~17Z 23 Dec.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.867 at 04:43Z. At 47.25k, 8.5d: touch fair Yes ~0.05-0.07 (fat tails) -> NO fair ~0.95. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
+- BTC above 46,000 on Dec 23 (7866395) YES, 3% filled 0.831; mark 0.84 at 04:43Z. Fair ~0.89 (16h, PCE risk). Sell early if bid >= 0.93; reassess if BTC < 46,500 after PCE. Resolves ~17Z 23 Dec.
 - Record before these: 2/2, net +7.93.
 
 ## Session log
+- 2026-12-23T04:51:16Z | eq 248.57 (1,027.9 PLN) | BTC faded 49.5k spike to 47.2k, back under 47.6k; mid-range pre-PCE, weak breadth -> stand aside. Held both predictions.
 - 2026-12-23T00:51:18Z | eq 248.61 (1,028.0 PLN) | BTC spiked to 49.5k, closed day 47,966; weak breadth -> no perp. Bought BTC>46k Dec23 YES 3% at 0.835 (fair ~0.89). Held 40k NO.
 - 2026-12-22T20:52:00Z | eq 248.63 (1,028.1 PLN) | BTC short stopped 46,023 (-2.10) on vertical squeeze. Bought BTC<40k Dec NO 3% at 0.85.
 - 2026-12-22T16:52:00Z | eq 250.28 (1,034.9 PLN) | 12:51Z decision expired unexecuted. Short -0.39; re-sent stop 46,000.
@@ -52,4 +53,3 @@
 - 2026-12-22T00:51:06Z | eq 250.86 (1,039.1 PLN) | Short order kept. Closed EUR carry ~+0.50.
 - 2026-12-21T20:51:36Z | eq 250.85 (1,039.0 PLN) | BTC-48k NO paid +7.19. Resting BTC short 45,250.
 - 2026-12-21T00:51:16Z | eq 250.26 (1,037.5 PLN) | Stand aside. Kept EUR carry, BTC-48k NO.
-- 2026-12-20T20:53:00Z | eq 247.53 (1,026.2 PLN) | Mid-range, stood aside.
