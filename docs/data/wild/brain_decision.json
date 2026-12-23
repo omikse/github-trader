@@ -1,16 +1,16 @@
 {
-  "id": "2026-12-23T17:21:19Z",
-  "decided_at": "2026-12-23T17:21:19Z",
+  "id": "2026-12-23T19:21:30Z",
+  "decided_at": "2026-12-23T19:21:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "WARNING: wild brain_input.json is stale (15:53Z, ~88 min old) - wild engine may be stalled; fresher prices taken from the main account's 17:13Z input. BTC 46.8k held the h4 EMA20/50 (46.2-46.3k) after the PCE flush and printed above 46k at the 17:00Z settlement, so my BTC>46k Dec 23 NO is lost (~-$12.7). Daily trend still down, but the tape is violent: 24h range 44.9k-49.5k (10%), 30d daily sigma ~3.2%.",
-  "news": "Spot BTC ETF outflows (~$900M) and 'worst year since 2022' headlines; record ~$28B BTC/ETH options expiry on Deribit Dec 26 flagged by analysts as the key volatility driver into the weekend.",
-  "watch_next": "Is the wild engine updating again (time_utc fresh)? Did either bracket order fill (BTC < 45,250 -> cancel ETH long)? Mark the 44k/50k weekly strangle: sell a leg early if it trades >= 0.45 before the touch, hold the other.",
+  "market_view": "WARNING: wild brain_input.json still stale (time_utc 15:53Z, ~3.5h old) - wild engine stalled; the 17:21Z strangle decision never executed and is now past the 45-min age limit, so it is re-issued here. Prices from the main account's 19:13Z input: BTC 46,933, h1 back above EMA20 (46.85k), h4 above EMA20/50 (46.3k), d1 still bearish (below EMA20 48.4k, RSI 41). Range 45.4k-49.5k, waiting for a break.",
+  "news": "No new catalyst since PCE: ETF outflows ~$900M, 'worst year since 2022' headlines, record ~$28B BTC/ETH options expiry Dec 26 is the volatility event.",
+  "watch_next": "Is the wild engine fresh again? Did the strangle fill (check fill prices vs 0.23)? Did a bracket order fill (BTC < 45,250 -> cancel ETH long)?",
   "actions": [
-    {"type": "predict", "market": "7957367", "outcome": "Yes", "stake_pct": 0.05,
-      "reason": "Vol strangle leg 1 (with 44k Yes): BTC reach $50,000 Dec 21-27 asks 0.23. Needs +6.8% from 46.8k in ~4.5 days; at realized daily sigma ~3.2% (24h range alone was 10%, the 49.5k wick was yesterday) the touch probability is ~0.33-0.35. The ladder prices holiday-dead vol (~2.3%) right before the record $28B Dec 26 options expiry, after which pinned dealers release the move. ~10-pt edge.",
-      "invalidation": "BTC compresses into a < 2% daily range through Dec 25 (holiday vol crush). Sell into >= 0.45 if BTC runs to ~49k; otherwise hold to resolution."},
-    {"type": "predict", "market": "7957375", "outcome": "Yes", "stake_pct": 0.05,
-      "reason": "Vol strangle leg 2 (with 50k Yes): BTC dip to $44,000 Dec 21-27 asks 0.26. Needs -6% in ~4.5 days in a daily downtrend (below d1 EMA20 48.4k, d1 RSI 40, ETF outflows ~$900M); 44.9k was printed only yesterday. Touch model at sigma ~3.2% gives ~0.38-0.41. Combined strangle costs 0.49 for a P(either touch) ~0.6-0.7 at realized vol.",
-      "invalidation": "BTC reclaims and holds > 48.5k (trend turn) or the expiry pins 46-47k with crushed vol. Sell into >= 0.45 on a flush toward 44.5k; otherwise hold."}
+    {"type": "predict", "market": "7957367", "outcome": "Yes", "stake_pct": 0.04,
+      "reason": "Vol strangle leg 1 (with 44k Yes): BTC reach $50,000 Dec 21-27 asks 0.23 (main input 19:13Z). Needs +6.5% from 46.9k in ~4.4 days; at realized daily sigma ~3% the touch probability is ~0.30-0.34, and the record Dec 26 expiry releases pinned dealer gamma. 49.5k was printed 36h ago. ~8-10 pt edge, sized down to 4% because holiday vol could crush.",
+      "invalidation": "Daily range < 2% through Dec 25 (vol crush). Sell into >= 0.45 if BTC runs to ~49k; otherwise hold to resolution. Skip if the fill is > 0.28."},
+    {"type": "predict", "market": "7957375", "outcome": "Yes", "stake_pct": 0.04,
+      "reason": "Vol strangle leg 2 (with 50k Yes): BTC dip to $44,000 Dec 21-27 asks 0.23. Needs -6.2% in ~4.4 days inside a daily downtrend (below d1 EMA20, ETF outflows); 45.37k low printed within 24h and 44.9k this week. Touch model at sigma ~3% ~0.32-0.36. Strangle costs 0.46 for P(either) ~0.6.",
+      "invalidation": "BTC accepts > 48.5k or expiry pins 46-47k with crushed vol. Sell into >= 0.45 on a flush toward 44.5k; otherwise hold."}
   ]
 }
