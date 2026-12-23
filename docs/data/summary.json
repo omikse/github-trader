@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:47:11Z",
+ "updated": "2026-12-23T20:51:12Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 13.94,
  "control_pln": 1332.95,
  "control_trades": 28,
- "hodl_pln": 597.36,
+ "hodl_pln": 594.19,
  "spx_pln": 1014.18,
  "positions": [],
  "closed_trades": [
@@ -601,33 +601,39 @@
  ],
  "trade_count": 42,
  "win_rate_pct": 31.0,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-23T16:52:12Z",
+  "time": "2026-12-23T20:51:12Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-23T16:51:22Z",
+  "decided_at": "2026-12-23T20:52:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 249.87,
-  "equity_pln": 1037.99,
-  "events": [],
-  "market_view": "BTC's pre-PCE coil broke down to a 46,075 wick and bounced to 46,750: mid-range between 46,000 support and 47,600 resistance, under a bearish daily trend with weak alt breadth. No clean perp setup.",
-  "watch_next": "4h close > 48,500 with breadth (long) or 4h close < 46,000 (short a retest 46.3-46.8k). 46k-Dec23 resolution payout; NO bets marks.",
-  "news": "PCE released 13:30Z; BTC dipped then recovered, holiday-thin liquidity into the 25 Dec Deribit expiry.",
-  "actions": [
+  "equity_usd": 250.38,
+  "equity_pln": 1040.15,
+  "events": [
    {
-    "type": "predict",
-    "market": "7957378",
-    "outcome": "No",
-    "stake_pct": 0.02,
-    "reason": "BTC 46,750, 4.5 days left, needs -10.2% to touch 42k. Touch model 2*N(-0.107/(0.55*sqrt(4.5/365))) = ~0.08; with fat tails fair Yes ~0.09 -> NO fair ~0.91 vs ask ~0.88. Same 'BTC not crashing' theme as the 40k NO, so sized small (theme total 5%).",
-    "invalidation": "BTC 4h close < 45,000 or daily close < 44,000.",
-    "result": "done",
-    "detail": "bought 5.7 No shares at 0.880 for 5.00 USD on 'Will Bitcoin dip to $42,000 December 21-27?' ok"
+    "type": "prediction_settled",
+    "id": "p146",
+    "market": "7866395",
+    "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+    "outcome": "Yes",
+    "shares": 8.975210589651024,
+    "entry": 0.831,
+    "exit": 1.0,
+    "cost": 7.6101,
+    "pnl": 1.3651,
+    "time": 1798046292636,
+    "opened": 1797987108860,
+    "why": "resolved win",
+    "reason": "BTC 47,570, ~16h to resolution, needs to stay above 46,000 (-3.3%). Close-above model N(0.0336/(0.55*sqrt(16.3/8760))) = N(1.42) = 0.92; haircut for PCE 13:30Z and fat tails -> fair ~0.89 vs ask 0.835: ~5 pt edge."
    }
-  ]
+  ],
+  "market_view": "BTC 47,261 bought back the post-PCE 46,075 wick and holds h4 ema20/50 (~46,350), but is still inside the 46,000-47,600 range under a bearish daily (ema20 48,440). Alt breadth weak. No A setup.",
+  "watch_next": "4h close > 47,600 with ETH > 1,585 -> breakout plan; 4h close < 46,000 -> failed-breakout short. NO bets: sell if NO bid >= 0.95. Deribit expiry 25 Dec.",
+  "news": "",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 237.363638,
+ "cash_usd": 237.363712,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
