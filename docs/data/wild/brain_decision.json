@@ -1,16 +1,16 @@
 {
-  "id": "2026-12-23T19:21:30Z",
-  "decided_at": "2026-12-23T19:21:30Z",
+  "id": "2026-12-23T21:21:08Z",
+  "decided_at": "2026-12-23T21:21:08Z",
   "model": "claude-opus-5-5",
-  "market_view": "WARNING: wild brain_input.json still stale (time_utc 15:53Z, ~3.5h old) - wild engine stalled; the 17:21Z strangle decision never executed and is now past the 45-min age limit, so it is re-issued here. Prices from the main account's 19:13Z input: BTC 46,933, h1 back above EMA20 (46.85k), h4 above EMA20/50 (46.3k), d1 still bearish (below EMA20 48.4k, RSI 41). Range 45.4k-49.5k, waiting for a break.",
-  "news": "No new catalyst since PCE: ETF outflows ~$900M, 'worst year since 2022' headlines, record ~$28B BTC/ETH options expiry Dec 26 is the volatility event.",
-  "watch_next": "Is the wild engine fresh again? Did the strangle fill (check fill prices vs 0.23)? Did a bracket order fill (BTC < 45,250 -> cancel ETH long)?",
+  "market_view": "Wild engine is fresh again (21:16Z) but holds NO predictions: the 19:21Z strangle was dropped as too old. BTC 46,889 pinned on the h1 EMA20 (46.89k), above h4 EMA20/50 (46.3k), d1 still bearish (below EMA20 48.4k, RSI 41). Range 46.07k-49.5k, holiday-thin, record ~8B options expiry Dec 26 = vol release catalyst.",
+  "news": "BTC on course for worst year since 2022; ~02M ETF outflows; record 8B Boxing Day options expiry flagged as the key volatility driver.",
+  "watch_next": "Strangle fills (vs 0.23/0.25 asks). Bracket: if BTC < 45,250 short fills, cancel ETH long order. Sell either strangle leg at >= 0.45.",
   "actions": [
     {"type": "predict", "market": "7957367", "outcome": "Yes", "stake_pct": 0.04,
-      "reason": "Vol strangle leg 1 (with 44k Yes): BTC reach $50,000 Dec 21-27 asks 0.23 (main input 19:13Z). Needs +6.5% from 46.9k in ~4.4 days; at realized daily sigma ~3% the touch probability is ~0.30-0.34, and the record Dec 26 expiry releases pinned dealer gamma. 49.5k was printed 36h ago. ~8-10 pt edge, sized down to 4% because holiday vol could crush.",
-      "invalidation": "Daily range < 2% through Dec 25 (vol crush). Sell into >= 0.45 if BTC runs to ~49k; otherwise hold to resolution. Skip if the fill is > 0.28."},
+      "reason": "BTC reach 50k Dec 21-27 ask 0.23. Needs +6.6% in 4.3d; realized daily sigma over the last 10 closes ~3.2% -> 4.3d sigma ~6.6%, touch P ~0.30-0.33 (haircut for holiday). Dec 26 record options expiry can release pinned vol. ~8-10 pt edge; strangle leg 1.",
+      "invalidation": "Daily ranges < 2% through Dec 25 (vol crush) -> fair ~0.2; sell >= 0.45 if BTC ~49k."},
     {"type": "predict", "market": "7957375", "outcome": "Yes", "stake_pct": 0.04,
-      "reason": "Vol strangle leg 2 (with 50k Yes): BTC dip to $44,000 Dec 21-27 asks 0.23. Needs -6.2% in ~4.4 days inside a daily downtrend (below d1 EMA20, ETF outflows); 45.37k low printed within 24h and 44.9k this week. Touch model at sigma ~3% ~0.32-0.36. Strangle costs 0.46 for P(either) ~0.6.",
-      "invalidation": "BTC accepts > 48.5k or expiry pins 46-47k with crushed vol. Sell into >= 0.45 on a flush toward 44.5k; otherwise hold."}
+      "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
+      "invalidation": "Vol crush or BTC accepting above 48.4k d1 EMA20; sell >= 0.45 on a flush to ~44.5k."}
   ]
 }
