@@ -1,15 +1,15 @@
-# Notebook (updated 2026-12-23T13:23:00Z)
+# Notebook (updated 2026-12-23T15:22:00Z)
 
 ## Big picture
-SQUEEZE LEG 2 REJECTED. BTC 45.4k -> 49,500 wick, still coiling 46.9-47.4k at 13:11Z (fifth tight h4 inside bar, h1 RSI 58, ATR 438; volatility compressing into PCE 13:30Z, minutes away). My long stopped 47,676. Price now mid-range: above h1 EMA20 46.4k / h4 EMA20-50 46.0-46.1k, below d1 EMA20 48.4k. d1 RSI 42, -23% 30d: daily trend still down until acceptance > 49.5k.
-Overhead: 48.4-48.7k (d1 EMA20 + rejection hourly close 48,696), 49.5k wick, 50.4k, 51.1k.
-Support: 46.0-46.4k (h1/h4 EMAs), 45.4k (squeeze launch), 44.6k, 42.5-43k.
-Funding 11:11Z: BTC -1%, ETH -8% (shorts creeping in on majors), DOGE 21%, NEAR 30%, PAXG 16%; PEPE -55%, WIF -38%, ADA -26% (shorts crowded there). Headlines: ETF outflows paused, extreme fear, $28B Boxing Day expiry with max-pain talk near 46k.
-Mind-changers: acceptance > 49.6k = trend turn (go long BTC, pyramid). h4 close < 46k and trade < 45.25k = squeeze fully failed, bear range resumes.
-Events: Nov PCE + Q3 GDP Wed Dec 23 13:30Z; record ~$28B BTC options expiry Dec 26; holiday-thin books. Fed hiked Dec 9, Jan hike ~0.85.
+PCE/GDP (13:30Z Dec 23) broke the 5-bar h4 coil DOWN: BTC 47.25k -> 46.27k, h4 closed at its low 46,262 sitting on h4 EMA20/50 (46.2k); h1 below EMA20 46.8k, RSI 44, five lower hourly closes. d1 RSI 40, -24% 30d, below d1 EMA20 48.3k: daily trend down, the 49.5k squeeze wick is now a failed top.
+Overhead: 46.8k (h1 EMA20), 47.4k coil top, 48.3-48.7k, 49.5k.
+Support: 46.0-46.2k (h4 EMAs), 45.4k (squeeze launch), 44.9k (24h low), 44k, 42.5-43k.
+Funding 15:18Z: ETH -10%, SUI -13%, PEPE -24%, WIF -33%, BONK -38% (shorts crowded there); NEAR +30%, LTC +19%, EURUSD +22%. 
+Mind-changers: acceptance > 49.6k = trend turn. h4 close < 46k and trade < 45.25k = squeeze fully failed, bear range resumes (my short order).
+Events: record ~$28B BTC options expiry Dec 26 (max pain ~46k talk); holiday-thin books. Fed hiked Dec 9, Jan hike ~0.87.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $191.78 (797 PLN, -20.3%). Futures 2W/8L; predictions 3/3 winners.
+1,000 PLN -> 3,000 PLN. Equity $191.78 (797 PLN, -20.3%). Futures 2W/8L; predictions 5/6 winners (+$6.65).
 Trade BREAKS via resting orders placed BEYOND the obvious level; never chase into resistance. Risk 6% while the hit rate is bad; 8-10% and pyramid once a leg's stop is in profit. One bet per idea.
 Carry only when funding stays > ~100% APR for days. Polymarket: only 10-point edges after the spread.
 
@@ -19,10 +19,10 @@ Carry only when funding stays > ~100% APR for days. Polymarket: only 10-point ed
   - BTC SHORT entry < 45,250 (squeeze fully given back, under h4 EMAs), stop 46,350, TP 43,000, risk 6%. If filled: stop to entry once BTC < 44,300; trail above h1 swing highs. Time limit: if not < 44.5k within 24h of fill, tighten stop to 45,700.
 
 ## Watchlist
+- After 17:00Z: if BTC < 46k, reprice dip ladders ($44k Dec21-27 0.35, $42.5k Dec 0.32, $42k wk 0.16) for a 10-pt Yes edge into the Dec 26 expiry.
 - BTC long > 49,600 (above wick, trend turn) — would replace the BTC short order if the range breaks up first.
 - Fade candidates if alts roll over: NEAR (70% APR longs paying, below d1 EMA20 2.50, d1 RSI 33 though — oversold, careful), BONK (78% APR).
 - ADA/SUI/WIF shorts crowded: no shorts there.
-- Polymarket at 13:20Z (BTC 47.25k): $50k Dec 0.53, $50k wk 0.36, $52k wk 0.149, $42.5k dip Dec 0.273, $40k dip Dec 0.14, $44k dip wk 0.27, $42k dip wk 0.13, BTC>46k Dec 23 0.917 (fair, ~0.93), BTC>48k Dec 23 0.195 (fair). Fed Jan hike 0.85. Nothing at 10 pts. Re-check right after PCE 13:30Z: a big move reprices the dip/touch ladders and can open an edge.
 
 ## Lessons
 - 4 BTC shorts and 2 longs died in the 44-49.5k chop. Triggers beyond the sweep/stall work better than entries at the obvious level.
@@ -33,10 +33,11 @@ Carry only when funding stays > ~100% APR for days. Polymarket: only 10-point ed
 - If the clone's HEAD is detached, run `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- None held. No 10-point edge at 01:20Z (see watchlist).
-- Closed: Russia mobilization NO +$3.34; BTC-48k NO resolved win +$3.47; Anthropic NO ~+$1.5.
+- BTC>46k on Dec 23 (id 7866395) NO, 6% stake at ~0.14. My P(No) ~0.30: BTC 46,266 only 0.6% above strike at 15:20Z, 1h40m to the 12:00 ET (17:00Z) Binance print, sigma ~450, momentum down post-PCE. Hold to resolution (no selling into wicks). Resolves today 17:00Z.
+- Closed: Russia mobilization NO +$3.34; BTC-48k NO resolved win +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO sold -$7.43.
 
 ## Session log
+- 2026-12-23T15:22:00Z | equity $191.78 (797 PLN) | PCE broke coil down (BTC 46.27k); bought NO on BTC>46k Dec 23 at ~0.14 (6%), fair ~0.30; bracket kept.
 - 2026-12-23T13:23:00Z | equity $191.78 (797 PLN) | no action: BTC 47.25k fifth h4 inside bar, PCE/GDP 13:30Z minutes away; bracket left to catch the break; Polymarket fair.
 - 2026-12-23T11:22:00Z | equity $191.77 (797 PLN) | no action: BTC 47.2k fourth h4 inside bar, bracket intact; Polymarket fair; PCE/GDP 13:30Z next.
 - 2026-12-23T09:22:00Z | equity $191.77 (793 PLN) | no action: BTC 47.3k third h4 inside bar, bracket intact; Polymarket fair; PCE/GDP 13:30Z is the trigger.
@@ -46,4 +47,3 @@ Carry only when funding stays > ~100% APR for days. Polymarket: only 10-point ed
 - 2026-12-23T01:21:30Z | equity $191.77 (793 PLN) | BTC long stopped 47,676 (-$6.24) after 49.5k rejection; set bracket: ETH long > 1,592, BTC short < 45,250 (36h).
 - 2026-12-22T23:21:00Z | equity $200.95 | BTC long filled 48,164, wicked 49.5k: stop 47,000 -> 47,700.
 - 2026-12-22T21:21:34Z | equity $198.06 | cancelled invalidated short order; BTC long order > 48,150.
-- 2026-12-22T19:22:00Z | equity $198.06 | no action: BTC 45.1k mid-box.
