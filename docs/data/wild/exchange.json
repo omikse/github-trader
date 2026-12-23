@@ -1,5 +1,5 @@
 {
- "cash": 191.77835345342586,
+ "cash": 179.12101340666908,
  "positions": {},
  "closed": [
   {
@@ -143,7 +143,7 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798039209947,
+ "last_ms": 1798039330052,
  "next_id": 38,
  "orders": [
   {
@@ -371,7 +371,21 @@
    "reason": "EUR perp funding has stayed at ~145-210% APR in every sample since Dec 18 16:38Z (now 146% = ~0.40%/day). Break-even 0.6/0.40 = ~1.5 days; each extra day adds ~0.24% of equity with no price risk. Close if funding < 40% APR."
   }
  ],
- "predictions": {},
+ "predictions": {
+  "7866395": {
+   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+   "outcome": "No",
+   "shares": 32.59688385269122,
+   "entry": 0.353,
+   "cost": 12.65737,
+   "mark": 0.31999999999999995,
+   "end": "2026-12-23T17:00:00Z",
+   "opened": 1798039330052,
+   "note": "BTC>46k at 12:00 ET (17:00Z) Dec 23 priced Yes 0.86-0.87, so No costs ~0.14. BTC is 46,266, only 266 (0.6%) above the strike with ~1h40m left; h1 ATR 508 (1.1%), close-to-close sigma over 1.7h ~450, falling momentum after PCE (5 straight lower h1 closes, h4 closed at low). Normal model gives P(above) ~0.65-0.72 -> No fair ~0.30 vs 0.14 = 15+ pt edge.",
+   "yes_bid": 0.647,
+   "yes_ask": 0.68
+  }
+ },
  "pred_closed": [
   {
    "id": "p5",
@@ -468,6 +482,6 @@
  "income": {
   "funding": -0.023036572620765253,
   "carry": -0.6994884401373791,
-  "interest": 0.10472753266318323
+  "interest": 0.10475748590636808
  }
 }
