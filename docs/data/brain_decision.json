@@ -1,9 +1,13 @@
 {
-  "id": "2026-12-23T12:51:04Z",
-  "decided_at": "2026-12-23T12:51:04Z",
+  "id": "2026-12-23T16:51:22Z",
+  "decided_at": "2026-12-23T16:51:22Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 47,280 still coiling 47.1-47.35k (4h ranges shrinking) under the 47.6k range top, 40 min before US PCE. h4 EMAs ~46.25k support, d1 bearish overhead (ema20 48.4k). Alt breadth still weak (ETH 1,521, SOL 59). No clean setup -> stand aside.",
-  "news": "US PCE 13:30Z today; Deribit expiry 25 Dec; holiday-thin liquidity.",
-  "watch_next": "Post-PCE 4h close: >47,600 with ETH >1,585 = breakout path (wait for 48.5k close or retest); <46,000 = failed breakout, short retest 46.5-47k. 46k-Dec23 YES resolves 17Z.",
-  "actions": []
+  "market_view": "BTC's pre-PCE coil broke down to a 46,075 wick and bounced to 46,750: mid-range between 46,000 support and 47,600 resistance, under a bearish daily trend with weak alt breadth. No clean perp setup.",
+  "news": "PCE released 13:30Z; BTC dipped then recovered, holiday-thin liquidity into the 25 Dec Deribit expiry.",
+  "watch_next": "4h close > 48,500 with breadth (long) or 4h close < 46,000 (short a retest 46.3-46.8k). 46k-Dec23 resolution payout; NO bets marks.",
+  "actions": [
+    {"type": "predict", "market": "7957378", "outcome": "No", "stake_pct": 0.02,
+      "reason": "BTC 46,750, 4.5 days left, needs -10.2% to touch 42k. Touch model 2*N(-0.107/(0.55*sqrt(4.5/365))) = ~0.08; with fat tails fair Yes ~0.09 -> NO fair ~0.91 vs ask ~0.88. Same 'BTC not crashing' theme as the 40k NO, so sized small (theme total 5%).",
+      "invalidation": "BTC 4h close < 45,000 or daily close < 44,000."}
+  ]
 }
