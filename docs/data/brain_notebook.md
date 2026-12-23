@@ -1,9 +1,9 @@
-# Notebook (updated 2026-12-23T16:51:22Z)
+# Notebook (updated 2026-12-23T20:52:00Z)
 
 ## Big picture
-- Input 16:48Z (fresh). BTC 46,750. Coil broke DOWN post-PCE: 4h 47,186 -> 46,620, wick 46,075, now 46,760. Still inside range 46,000-47,600; h4 ema20/50 ~46,250 support; h1 RSI 51. No edge mid-range.
-- Bearish d1 overhead: ema20 48,390, ema50 56,240, RSI 41, -24% 30d. Breadth WEAK: ETH 1,504 (needs 4h > 1,585), SOL 58.7 flat.
-- Crowd (16:48Z): 50k-Dec Yes 0.42 (touch fair ~0.42), 42k-dip Dec21-27 Yes 0.12-0.13 (fair ~0.08-0.09), 44k-dip Dec21-27 Yes 0.30 (fair ~0.32), 40k-dip Dec Yes 0.15 (fair ~0.07-0.09), 55k Dec 0.07 fair.
+- Input 20:46Z (fresh). BTC 47,261: post-PCE wick 46,075 bought back; 4h closes 46,620 -> 47,032 -> 47,261 (in progress), h4 ema20/50 ~46,300-46,400 held as support, h1 RSI 58. Still mid-range 46,000-47,600; no edge until 47,600 breaks with breadth.
+- Bearish d1 overhead: ema20 48,390, ema50 56,240, RSI 41, -24% 30d. Breadth still weak: ETH 1,522 (needs 4h > 1,585), SOL 59.5, XRP 0.774.
+- Crowd (20:46Z): 50k-Dec Yes 0.48 (touch fair ~0.50), 50k Dec21-27 Yes 0.28 (fair ~0.30, holiday vol lower), 44k-dip Dec21-27 0.21 (fair ~0.22), 42k-dip Dec21-27 0.07, 40k-Dec 0.117 (fair ~0.07-0.08), 55k-Dec 0.085 fair. No clear edge left.
 - Events: Deribit expiry 25 Dec (wicks), holiday-thin liquidity. Fed Jan hike priced ~0.87.
 - What changes my mind: 4h close > 48,500 with alt breadth -> base confirmed, longs. 4h close < 46,000 -> breakout failed, range 43-47.6k. Daily close < 43,000 -> downtrend resumes to 40.7k.
 
@@ -14,7 +14,7 @@
 
 ## Active plans
 - No perp positions or resting orders.
-- Theme "BTC not crashing" (one bet, cap 5-6% total): 40k-Dec NO 3% + 42k-dip Dec21-27 NO 2% (bought now). 46k-Dec23 YES resolving 17Z at ~0.999 (win ~+1.36). No further BTC-downside-NO bets.
+- Theme "BTC not crashing" (one bet, cap 5-6% total): 40k-Dec NO 3% + 42k-dip Dec21-27 NO 2%. Both in profit. No further BTC-downside-NO bets. 46k-Dec23 YES settled win +1.37.
 
 ## Watchlist
 - BTC long (breakout confirmed): 4h close > 48,500 with alts joining -> limit long on pullback ~47,700-48,000, stop < 46,900, TP 51,000, 1%.
@@ -38,12 +38,12 @@
 - Touch markets: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%. Crowd overprices BTC dip tails in fear. Close-above short-dated bets worked well (46k-Dec23 0.83 -> 1.0).
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.85. At 46.75k, 8.5d: fair Yes ~0.07-0.09 -> NO fair ~0.92. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
-- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at ~0.88 (new). Fair Yes ~0.08-0.09 (z 1.75, fat tails). Hold; sell if NO bid >= 0.95; reassess on 4h close < 45,000. Resolves 27 Dec.
-- BTC above 46,000 on Dec 23 (7866395) YES, 3% at 0.831; bid 0.999, resolving 17Z -> win.
-- Record before these: 2/2, net +7.93.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.883. At 47.26k, 8.3d: fair Yes ~0.07-0.09 -> NO fair ~0.92. Hold; sell if NO bid >= 0.95. Re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
+- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at 0.88; mark 0.93 (NO bid ~0.93). Fair Yes now ~0.05; was Yes ~0.08-0.09 (z 1.75, fat tails). Hold; sell if NO bid >= 0.95; reassess on 4h close < 45,000. Resolves 27 Dec.
+- Closed: BTC>46k Dec23 YES won +1.37. Recent prediction record strong (BTC-level bets 3/3 + Fed).
 
 ## Session log
+- 2026-12-23T20:52:00Z | eq 250.38 (1,040.2 PLN) | BTC reclaimed 47.26k mid-range, weak breadth, crowd fair -> stand aside. 46k-Dec23 YES won +1.37. Held 2 NO bets.
 - 2026-12-23T16:51:22Z | eq 249.87 (1,038.0 PLN) | Post-PCE coil broke to 46,075 wick, BTC 46,750 mid-range -> no perp. Bought 42k-dip Dec21-27 NO 2%. 46k-Dec23 YES resolving ~1.0.
 - 2026-12-23T12:51:04Z | eq 249.20 (1,035.2 PLN) | BTC coil 47.1-47.35k pre-PCE, weak breadth -> stand aside. Held both predictions.
 - 2026-12-23T08:51:25Z | eq 248.78 (1,028.7 PLN) | BTC coiling pre-PCE -> stand aside. Held both predictions.
