@@ -1,5 +1,5 @@
 {
- "cash": 163.37068583480203,
+ "cash": 163.37069863641815,
  "positions": {},
  "closed": [
   {
@@ -143,34 +143,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798096897145,
- "next_id": 39,
+ "last_ms": 1798096957402,
+ "next_id": 40,
  "orders": [
   {
-   "id": "o36",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "qty": 0.236013,
-   "trigger": 1592,
-   "direction": "above",
-   "stop": 1545.0,
-   "tp": 1700.0,
-   "placed": 1797988905834,
-   "expires": 1798118505834,
-   "note": "Upside breakout bracket: ETH above 1,592 clears the 1,584.8 squeeze-wick high and the Dec 20-21 1,563 closes, d1 back over EMA20 1,513, funding only 2% APR (not crowded unlike BTC/alts). Target 1,700 (below d1 EMA50 1,696 zone). Stop 1,545 back inside the post-wick range."
-  },
-  {
-   "id": "o37",
+   "id": "o39",
    "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0100071,
-   "trigger": 45250,
-   "direction": "below",
-   "stop": 46350.0,
-   "tp": 43000.0,
-   "placed": 1797988905834,
-   "expires": 1798118505834,
-   "note": "Squeeze-failure short: a trade below 45,250 means the whole 45.4k->49.5k squeeze has been given back and price is under the h4 EMA20/50 (46.0-46.1k) and the 45.4k launch point; d1 trend still down (RSI 42, -23% 30d, below d1 EMA20 48.4k), hawkish Fed. Target 43,000 above the 42.5-43k lows. Stop 46,350 above the h4 EMAs."
+   "side": "long",
+   "qty": 0.008816,
+   "trigger": 48450,
+   "direction": "above",
+   "stop": 47300.0,
+   "tp": 51000.0,
+   "placed": 1798096957402,
+   "expires": 1798269757402,
+   "note": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
   }
  ],
  "order_events": [
@@ -335,6 +322,24 @@
    "trigger": 48150,
    "time": 1797976500000,
    "detail": "filled at 48164.4"
+  },
+  {
+   "id": "o37",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 45250,
+   "time": 1798096957402,
+   "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o36",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1592,
+   "time": 1798096957402,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -510,6 +515,6 @@
  "income": {
   "funding": -0.023036572620765253,
   "carry": -0.6994884401373791,
-  "interest": 0.11742991403922357
+  "interest": 0.11744271565535574
  }
 }
