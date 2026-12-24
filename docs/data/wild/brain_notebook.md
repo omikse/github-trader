@@ -1,14 +1,14 @@
-# Notebook (updated 2026-12-24T07:21:09Z)
+# Notebook (updated 2026-12-24T09:21:14Z)
 
 ## Big picture
-Engine fresh (07:11Z). BTC 47,673: broke UP out of the 46.0-47.5k holiday box (4h +1.2%, high 47.92k), above h1 EMA20 47.15k and h4 EMA20/50 (46.56k/46.36k), h1 RSI 65, h1 ATR 0.77%. d1 still below EMA20 48.34k (RSI 43, -20% 30d, +6.5% 7d). Realized daily sigma ~3.2%.
+Engine fresh (09:17Z). BTC 48,140: breakout from the 46.0-47.5k box is HOLDING and grinding up (24h +2.2%, high 48.23k), h1 EMA20 47.33k, h4 EMA20/50 46.72k/46.43k, h1 RSI 71 (hot), ATR 0.76%. Now pressing d1 EMA20 48.39k (d1 RSI 45, -19% 30d, +7.5% 7d). Broad alt bid (ETH +3.5%, AVAX/NEAR/WIF +4%), ETH 1,570 leading slightly. Realized daily sigma ~3.2%.
 Overhead: 47.9k (24h high), 48.3-48.7k (stall zone + d1 EMA20), 49.5k wick, 50.4k. Support: 47.3k (old box top), 47.0k, 46.0-46.3k, 45.4k, 44k.
 Funding: BTC +6.6% APR, ETH +11%; earlier WIF/PEPE/ADA shorts crowded, BONK/SUI/PAXG longs paying.
 Mind-changers: acceptance > 48.4k = d1 trend reclaim (long order). Back below 47.0k = breakout failed, chop resumes; h4 close < 46k = bear range resumes.
 Events: record ~$28B BTC/ETH options expiry Dec 26 (pin then release); holiday-thin books; Fed Jan hike ~0.87.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $177.1 (736 PLN, -26.4%). Futures 2W/8L; predictions 5W/2L.
+1,000 PLN -> 3,000 PLN. Equity $178.9 (743 PLN, -25.6%). Futures 2W/8L; predictions 5W/2L.
 Futures: trade BREAKS via resting orders beyond the obvious level with stops > 2-3 h1 ATR; risk 6% while hit rate is bad; 8-10% and pyramid once a leg's stop is in profit.
 Polymarket: 10-pt edges only; touch models on realized vol. No near-the-money same-day strikes.
 
@@ -36,11 +36,12 @@ Polymarket: 10-pt edges only; touch models on realized vol. No near-the-money sa
 - Detached HEAD: `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- 7957367 BTC reach 50k Dec 21-27 YES, 29.85 sh @0.24 ($7.88), mark/bid 0.34. Needs +4.9% in 3.9d; my P ~0.38 (touch model 0.44, holiday haircut). Sell >= 0.45 (BTC ~49k), else hold. Resolves Dec 27.
-- 7957375 BTC dip 44k Dec 21-27 YES, 29.85 sh @0.24, bid 0.12. Needs -7.7%; my P ~0.13-0.15. Only $3.6 left: hold as the downside lottery; sell >= 0.35 on a flush to ~45k.
+- 7957367 BTC reach 50k Dec 21-27 YES, 29.85 sh @0.24 ($7.88), bid 0.42 (+$4.7). Needs +3.9% in 3.8d; touch model ~0.54, my P ~0.47 after holiday haircut. Sell >= 0.50 or if BTC tags 49.3k (raise from 0.45: P rose with spot), else hold. Resolves Dec 27.
+- 7957375 BTC dip 44k Dec 21-27 YES, 29.85 sh @0.24, bid 0.10. Needs -8.6%; my P ~0.10. Only $3.0 left; hedge for the BTC long: hold as the downside lottery; sell >= 0.35 on a flush to ~45k.
 - Closed: BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO -$7.43.
 
 ## Session log
+- 2026-12-24T09:21:14Z | equity $178.90 (743 PLN) | BTC 48.14k pressing d1 EMA20, 210 pts under trigger: kept BTC long order >48,450 + strangle (50k Yes bid 0.42 vs sell line 0.45). No new bets: no 10-pt edge, no stacking.
 - 2026-12-24T07:21:09Z | equity $177.10 (736 PLN) | BTC broke box up to 47.7k: cancelled BTC short <45,250 + ETH long >1,592; new BTC long order >48,450 (stop 47,300, TP 51k, 6%); strangle held (50k Yes 0.34).
 - 2026-12-24T05:20:55Z | equity $175.91 (731 PLN) | BTC 47.2k at range top, no edge -> no action.
 - 2026-12-24T01:20:45Z | equity $176.20 (732 PLN) | BTC flat 47.1k -> no action.
