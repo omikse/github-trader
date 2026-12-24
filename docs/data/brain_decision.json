@@ -1,22 +1,27 @@
 {
-  "id": "2026-12-24T08:55:30Z",
-  "decided_at": "2026-12-24T08:55:30Z",
+  "id": "2026-12-24T12:52:00Z",
+  "decided_at": "2026-12-24T12:52:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC broke the 47,600 range top: 4h closed 47,758, now 47,983 (h1 RSI 69, overbought short-term). Alts joining (ETH +3% 24h at 1,565, SOL 60.1, XRP 0.79) but d1 ema20 48,370 and the 49.5k wick overhead. Watchlist retest-long condition met; buy the retest of the broken level, not the extended print.",
-  "news": "Christmas-eve holiday trade, extreme fear lingering, ETF outflows paused; Deribit Christmas options expiry 25 Dec can wick.",
-  "watch_next": "Did the 47,650 retest long fill? 4h close back < 47,300 = breakout failing -> cancel/scratch. ETH 4h > 1,585 confirms breadth. Predictions: 50k-Dec crowd ~fair.",
+  "market_view": "BTC 48,446 holding the 47.6k range breakout: 4h closed 48,271, current 4h 48,171-48,486, h4 ema20 46,895 rising, sitting on d1 ema20 48,416. h1 RSI 75 is stretched; ETH 1,567 still below its 1,585 confirm. Breadth positive but funding warming (BTC 14.6% APR).",
+  "news": "Holiday-thin market, extreme fear easing, ETF outflows paused; Deribit Christmas expiry 25 Dec can wick price.",
+  "watch_next": "Fill of the 48,050 retest long; 4h close > 48,500 with ETH > 1,585 (trend up toward 49.5-50k); 4h close < 47,300 (breakout failing, cancel).",
   "actions": [
+    {
+      "type": "cancel_order",
+      "symbol": "BTCUSDT",
+      "reason": "47,650 retest is now 1.6% below price and unlikely to fill; replacing with a retest of the newer broken level (47,915 prior 4h high / 48,000)."
+    },
     {
       "type": "entry_order",
       "symbol": "BTCUSDT",
       "side": "long",
-      "trigger": 47650,
-      "stop": 46850,
-      "take_profit": 50700,
+      "trigger": 48050,
+      "stop": 47150,
+      "take_profit": 50600,
       "risk_pct": 0.01,
       "expires_hours": 24,
-      "reason": "Range-breakout retest: 4h closed 47,758 above the 46,000-47,600 holiday range with alt breadth (ETH/SOL/XRP +2-3% 24h). Limit at the broken 47,600 level (best-trade pattern), stop below the breakout 4h candle low 47,075 and >150 below 47,000, TP before 51k/round-number and the 49.5k wick zone at 50,700. 1% risk (first trade back after 3 losses).",
-      "invalidation": "4h close back below 47,300 (back inside range) or fill then stall 2+ 4h candles without making a new high."
+      "reason": "Range breakout (46-47.6k) holding with alt breadth; buy the pullback to the 47,915-48,000 broken level instead of chasing h1 RSI 75. Stop below 47,300 breakout-failure line with ~150 buffer. TP 50,600 above 50k, trail behind 4h lows after 4h close > 48,500.",
+      "invalidation": "4h close < 47,300 (back into range), or 2+ 4h candles of stall after fill."
     }
   ]
 }
