@@ -1,9 +1,22 @@
 {
-  "id": "2026-12-24T04:51:30Z",
-  "decided_at": "2026-12-24T04:51:30Z",
+  "id": "2026-12-24T08:55:30Z",
+  "decided_at": "2026-12-24T08:55:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 47,160 still chopping 46,800-47,450 mid-range on thin Christmas-eve liquidity; h4 EMAs rising beneath but d1 trend bearish and alt breadth weak (ETH 1,531 below 1,585). No A setup; prediction crowd prices near my fair values.",
-  "news": "",
-  "watch_next": "4h close > 47,600 then > 48,500 with ETH > 1,585 for longs; 4h close < 46,000 for a retest short; Deribit 25 Dec expiry wicks. Sell NO bets if NO bid >= 0.95.",
-  "actions": []
+  "market_view": "BTC broke the 47,600 range top: 4h closed 47,758, now 47,983 (h1 RSI 69, overbought short-term). Alts joining (ETH +3% 24h at 1,565, SOL 60.1, XRP 0.79) but d1 ema20 48,370 and the 49.5k wick overhead. Watchlist retest-long condition met; buy the retest of the broken level, not the extended print.",
+  "news": "Christmas-eve holiday trade, extreme fear lingering, ETF outflows paused; Deribit Christmas options expiry 25 Dec can wick.",
+  "watch_next": "Did the 47,650 retest long fill? 4h close back < 47,300 = breakout failing -> cancel/scratch. ETH 4h > 1,585 confirms breadth. Predictions: 50k-Dec crowd ~fair.",
+  "actions": [
+    {
+      "type": "entry_order",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "trigger": 47650,
+      "stop": 46850,
+      "take_profit": 50700,
+      "risk_pct": 0.01,
+      "expires_hours": 24,
+      "reason": "Range-breakout retest: 4h closed 47,758 above the 46,000-47,600 holiday range with alt breadth (ETH/SOL/XRP +2-3% 24h). Limit at the broken 47,600 level (best-trade pattern), stop below the breakout 4h candle low 47,075 and >150 below 47,000, TP before 51k/round-number and the 49.5k wick zone at 50,700. 1% risk (first trade back after 3 losses).",
+      "invalidation": "4h close back below 47,300 (back inside range) or fill then stall 2+ 4h candles without making a new high."
+    }
+  ]
 }
