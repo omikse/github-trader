@@ -1,27 +1,14 @@
 {
-  "id": "2026-12-24T12:52:00Z",
-  "decided_at": "2026-12-24T12:52:00Z",
+  "id": "2026-12-24T16:51:05Z",
+  "decided_at": "2026-12-24T16:51:05Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 48,446 holding the 47.6k range breakout: 4h closed 48,271, current 4h 48,171-48,486, h4 ema20 46,895 rising, sitting on d1 ema20 48,416. h1 RSI 75 is stretched; ETH 1,567 still below its 1,585 confirm. Breadth positive but funding warming (BTC 14.6% APR).",
-  "news": "Holiday-thin market, extreme fear easing, ETF outflows paused; Deribit Christmas expiry 25 Dec can wick price.",
-  "watch_next": "Fill of the 48,050 retest long; 4h close > 48,500 with ETH > 1,585 (trend up toward 49.5-50k); 4h close < 47,300 (breakout failing, cancel).",
+  "market_view": "BTC breakout extended: 4h close 49,338 (> 48,500 confirm), now 49,806 near 50k, h1 RSI 86 = stretched. ETH 1,581 tagged 1,602 (breadth ok). Trend up on 4h; don't chase, buy the retest of the broken 49k/49.5k zone.",
+  "news": "Holiday-thin liquidity and Deribit Christmas expiry 25 Dec; no major new catalyst found.",
+  "watch_next": "Fill of 49,050 retest; 4h close < 48,500 cancels idea; 50k reaction / wick behaviour around expiry.",
   "actions": [
-    {
-      "type": "cancel_order",
-      "symbol": "BTCUSDT",
-      "reason": "47,650 retest is now 1.6% below price and unlikely to fill; replacing with a retest of the newer broken level (47,915 prior 4h high / 48,000)."
-    },
-    {
-      "type": "entry_order",
-      "symbol": "BTCUSDT",
-      "side": "long",
-      "trigger": 48050,
-      "stop": 47150,
-      "take_profit": 50600,
-      "risk_pct": 0.01,
-      "expires_hours": 24,
-      "reason": "Range breakout (46-47.6k) holding with alt breadth; buy the pullback to the 47,915-48,000 broken level instead of chasing h1 RSI 75. Stop below 47,300 breakout-failure line with ~150 buffer. TP 50,600 above 50k, trail behind 4h lows after 4h close > 48,500.",
-      "invalidation": "4h close < 47,300 (back into range), or 2+ 4h candles of stall after fill."
-    }
+    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "48,050 retest left far behind after BTC ran to 49.9k; replacing with a higher retest order."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 49050, "stop": 47850, "take_profit": 52300, "risk_pct": 0.01, "expires_hours": 30,
+      "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k.",
+      "invalidation": "4h close < 48,500 before or after fill (breakout failing); stall 2+ 4h candles after fill."}
   ]
 }
