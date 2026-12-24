@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24T16:08:02Z",
+ "updated": "2026-12-24T16:16:02Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 819.91,
- "return_pct": -17.92,
+ "equity_pln": 836.44,
+ "return_pct": -16.27,
  "max_drawdown_pct": 28.91,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1103.89,
+ "hodl_pln": 1110.8,
  "spx_pln": 1031.08,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 0.008816,
    "entry": 48464.534999999996,
-   "mark": 49404.6,
-   "upnl": 8.28761304000002,
+   "mark": 49690.0,
+   "upnl": 10.803699440000033,
    "stop": 47300.0,
    "tp": 51000.0,
    "liq": null,
    "leverage": null,
    "opened": 1798115820000,
    "reason": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet.",
-   "upnl_pln": 34.43
+   "upnl_pln": 44.88
   }
  ],
  "closed_trades": [
@@ -188,7 +188,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 163.10982,
+ "cash_usd": 163.10991,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -216,20 +216,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 25.973125,
+ "other_value_usd": 27.435979,
  "predictions": [
   {
    "market": "7957367",
    "question": "Will Bitcoin reach $50,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.82,
+   "mark": 0.88,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 24.4804,
-   "pnl": 16.5989,
+   "value": 26.2717,
+   "pnl": 18.3902,
    "reason": "BTC reach 50k Dec 21-27 ask 0.23. Needs +6.6% in 4.3d; realized daily sigma over the last 10 closes ~3.2% -> 4.3d sigma ~6.6%, touch P ~0.30-0.33 (haircut for holiday). Dec 26 record options expiry can release pinned vol. ~8-10 pt edge; strangle leg 1."
   },
   {
@@ -237,13 +237,13 @@
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.05,
+   "mark": 0.039,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 1.4927,
-   "pnl": -6.3888,
+   "value": 1.1643,
+   "pnl": -6.7172,
    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   }
  ],
