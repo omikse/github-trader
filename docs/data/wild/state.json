@@ -149,7 +149,7 @@
    "reason": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
   }
  ],
- "last_closed_check_ms": 1798115583526,
+ "last_closed_check_ms": 1798116063501,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -170,12 +170,24 @@
   "o32:cancelled",
   "o34:filled",
   "o37:cancelled",
-  "o36:cancelled"
+  "o36:cancelled",
+  "o39:filled"
  ],
  "day": "2026-12-24",
  "day_start_equity": 176.20235064850738,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_filled",
+   "id": "o39",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 48450,
+   "time": 1798115820000,
+   "detail": "filled at 48464.5"
+  }
+ ],
  "control": {
   "equity": 238.11740366668062,
   "pos": null,
@@ -183,7 +195,7 @@
   "trades": 4,
   "wins": 2
  },
- "last_btc": 48357.3,
+ "last_btc": 48421.2,
  "spx_start": 7196.60009765625,
  "spx_at": 1798115554.669062,
  "spx_last": 7378.44,

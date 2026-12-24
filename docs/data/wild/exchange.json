@@ -1,6 +1,18 @@
 {
- "cash": 163.3746558096367,
- "positions": {},
+ "cash": 163.13975754389023,
+ "positions": {
+  "BTCUSDT": {
+   "side": "long",
+   "qty": 0.008816,
+   "entry": 48464.534999999996,
+   "stop": 47300.0,
+   "tp": 51000.0,
+   "opened": 1798115820000,
+   "entry_fee": 0.23499483730799997,
+   "mark": 48421.2,
+   "note": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
+  }
+ },
  "closed": [
   {
    "id": "t4",
@@ -143,23 +155,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798115583526,
+ "last_ms": 1798116063501,
  "next_id": 40,
- "orders": [
-  {
-   "id": "o39",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "qty": 0.008816,
-   "trigger": 48450,
-   "direction": "above",
-   "stop": 47300.0,
-   "tp": 51000.0,
-   "placed": 1798096957402,
-   "expires": 1798269757402,
-   "note": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -340,6 +338,15 @@
    "trigger": 1592,
    "time": 1798096957402,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o39",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 48450,
+   "time": 1798115820000,
+   "detail": "filled at 48464.5"
   }
  ],
  "funding_rates": {
@@ -515,6 +522,6 @@
  "income": {
   "funding": -0.023036572620765253,
   "carry": -0.6994884401373791,
-  "interest": 0.12139988887402581
+  "interest": 0.12149646043560237
  }
 }
