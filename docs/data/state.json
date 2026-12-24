@@ -616,11 +616,22 @@
    "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses."
   }
  ],
- "last_closed_check_ms": 1798131121741,
+ "last_closed_check_ms": 1798131601608,
  "day": "2026-12-24",
  "day_start_equity": 250.3789574723028,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o148",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 48050,
+   "time": 1798131121741,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "last_brain": "2026-10-21T22:31:35Z",
  "control": {
   "equity": 320.86819191509755,
@@ -629,7 +640,7 @@
   "trades": 28,
   "wins": 15
  },
- "last_btc": 49734.5,
+ "last_btc": 49772.8,
  "seen_order_events": [
   "o2:filled",
   "o1:cancelled",
@@ -726,7 +737,8 @@
   "o139:cancelled",
   "o140:filled",
   "o143:filled",
-  "o147:cancelled"
+  "o147:cancelled",
+  "o148:cancelled"
  ],
  "last_decision_id": "2026-12-24T16:51:05Z",
  "cash_rate_day": "2026-12-24",
