@@ -1,15 +1,15 @@
 {
- "cash": 163.10675103857628,
+ "cash": 190.99056543319097,
  "positions": {
   "BTCUSDT": {
    "side": "long",
    "qty": 0.008816,
    "entry": 48464.534999999996,
-   "stop": 47300.0,
-   "tp": 51000.0,
+   "stop": 48500.0,
+   "tp": 52800.0,
    "opened": 1798115820000,
    "entry_fee": 0.23499483730799997,
-   "mark": 49827.1,
+   "mark": 49777.2,
    "note": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
   }
  },
@@ -155,9 +155,23 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798132802310,
- "next_id": 40,
- "orders": [],
+ "last_ms": 1798132922391,
+ "next_id": 42,
+ "orders": [
+  {
+   "id": "o41",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "qty": 0.23612999999999998,
+   "trigger": 1606,
+   "direction": "above",
+   "stop": 1556.0,
+   "tp": 1700.0,
+   "placed": 1798132922391,
+   "expires": 1798219322391,
+   "note": "Pyramid-by-proxy into the BTC winner: ETH lagging (24h +4.6% vs BTC +6.2%) with funding -14% APR (shorts crowded). A trade above 1,606 clears the 1,602.6 24h high and the 1,600 round number = ETH catch-up squeeze. Stop 1,556 under h1 EMA20 1,555.6 (~3.1%, >3 h1 ATR). TP 1,700 = +5.9%. BTC leg is risk-free at break-even, so total open risk stays ~6%."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -384,31 +398,18 @@
   }
  ],
  "predictions": {
-  "7957367": {
-   "question": "Will Bitcoin reach $50,000 December 21-27?",
-   "outcome": "Yes",
-   "shares": 29.854166666666668,
-   "entry": 0.24,
-   "cost": 7.8815,
-   "mark": 0.93,
-   "end": "2026-12-28T05:00:00Z",
-   "opened": 1798060931130,
-   "note": "BTC reach 50k Dec 21-27 ask 0.23. Needs +6.6% in 4.3d; realized daily sigma over the last 10 closes ~3.2% -> 4.3d sigma ~6.6%, touch P ~0.30-0.33 (haircut for holiday). Dec 26 record options expiry can release pinned vol. ~8-10 pt edge; strangle leg 1.",
-   "yes_bid": 0.93,
-   "yes_ask": 0.94
-  },
   "7957375": {
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "shares": 29.854166666666668,
    "entry": 0.24,
    "cost": 7.8815,
-   "mark": 0.041,
+   "mark": 0.037,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
-   "yes_bid": 0.041,
-   "yes_ask": 0.043
+   "yes_bid": 0.037,
+   "yes_ask": 0.041
   }
  },
  "pred_closed": [
@@ -516,12 +517,27 @@
    "opened": 1798039330052,
    "why": "resolved loss",
    "reason": "BTC>46k at 12:00 ET (17:00Z) Dec 23 priced Yes 0.86-0.87, so No costs ~0.14. BTC is 46,266, only 266 (0.6%) above the strike with ~1h40m left; h1 ATR 508 (1.1%), close-to-close sigma over 1.7h ~450, falling momentum after PCE (5 straight lower h1 closes, h4 closed at low). Normal model gives P(above) ~0.65-0.72 -> No fair ~0.30 vs 0.14 = 15+ pt edge."
+  },
+  {
+   "id": "p40",
+   "market": "7957367",
+   "question": "Will Bitcoin reach $50,000 December 21-27?",
+   "outcome": "Yes",
+   "shares": 29.854166666666668,
+   "entry": 0.24,
+   "exit": 0.94,
+   "cost": 7.8815,
+   "pnl": 20.0023,
+   "time": 1798132922391,
+   "opened": 1798060931130,
+   "why": "sold",
+   "reason": "BTC reach 50k Dec 21-27 ask 0.23. Needs +6.6% in 4.3d; realized daily sigma over the last 10 closes ~3.2% -> 4.3d sigma ~6.6%, touch P ~0.30-0.33 (haircut for holiday). Dec 26 record options expiry can release pinned vol. ~8-10 pt edge; strangle leg 1."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.05921637174082345,
   "carry": -0.6994884401373791,
-  "interest": 0.1246697542418946
+  "interest": 0.12469248218991809
  }
 }
