@@ -1,18 +1,6 @@
 {
- "cash": 190.99765093265566,
- "positions": {
-  "BTCUSDT": {
-   "side": "long",
-   "qty": 0.008816,
-   "entry": 48464.534999999996,
-   "stop": 48500.0,
-   "tp": 52800.0,
-   "opened": 1798115820000,
-   "entry_fee": 0.23499483730799997,
-   "mark": 48657.6,
-   "note": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
-  }
- },
+ "cash": 190.86158696796824,
+ "positions": {},
  "closed": [
   {
    "id": "t4",
@@ -143,6 +131,19 @@
    "why": "stop",
    "opened": 1797976500000,
    "reason": "Squeeze-to-trend breakout: BTC blew through the 45.9k box top and h4 EMA20/50; a trade above 48,150 clears the 48k level where Dec 12-14 rallies stalled (and the 47.5k fake-out zone that killed my Dec 19 long), opening d1 EMA20 48.5k and the 50.4-51.1k swing highs. Stop 47,000 back inside the old stall zone, target 50,900."
+  },
+  {
+   "id": "t42",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.008816,
+   "entry": 48464.534999999996,
+   "exit": 48475.75,
+   "pnl": -0.3712,
+   "time": 1798137960000,
+   "why": "stop",
+   "opened": 1798115820000,
+   "reason": "Daily trend reclaim: a trade above 48,450 clears the 47.92k 24h high, the 48.3k zone where Dec 12-14 and Dec 22 rallies stalled, and the d1 EMA20 48.34k, after BTC already left the 46-47.5k box upward (4h +1.2%, above h4 EMA20/50 46.56k/46.36k). Funding only +6.6% APR (longs not crowded), short-covering into the Dec 26 record options expiry. Stop 47,300 back inside the old box top (~2.4%, >3 h1 ATR, not the 1% stop that killed the Dec 22 48.16k long). Target 51k = above the 50.43k Dec close and 50k magnet."
   }
  ],
  "fills": [
@@ -155,8 +156,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798137722311,
- "next_id": 42,
+ "last_ms": 1798138202250,
+ "next_id": 43,
  "orders": [
   {
    "id": "o41",
@@ -404,12 +405,12 @@
    "shares": 29.854166666666668,
    "entry": 0.24,
    "cost": 7.8815,
-   "mark": 0.08,
+   "mark": 0.09,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
-   "yes_bid": 0.08,
-   "yes_ask": 0.083
+   "yes_bid": 0.09,
+   "yes_ask": 0.094
   }
  },
  "pred_closed": [
@@ -538,6 +539,6 @@
  "income": {
   "funding": -0.05321450179035193,
   "carry": -0.6994884401373791,
-  "interest": 0.12577611170414238
+  "interest": 0.12588992361669696
  }
 }
