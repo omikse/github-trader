@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25T00:44:22Z",
+ "updated": "2026-12-25T00:51:22Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 1044.89,
- "return_pct": -2.18,
+ "equity_pln": 1045.86,
+ "return_pct": -2.09,
  "max_drawdown_pct": 13.94,
  "control_pln": 1332.95,
  "control_trades": 28,
- "hodl_pln": 622.14,
+ "hodl_pln": 623.24,
  "spx_pln": 1023.29,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 0.0020039999999999997,
    "entry": 49064.715,
-   "mark": 49266.2,
-   "upnl": 0.4037759400000011,
+   "mark": 49353.5,
+   "upnl": 0.578725140000007,
    "stop": 47850.0,
    "tp": 52300.0,
    "liq": null,
    "leverage": null,
    "opened": 1798136220000,
    "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k.",
-   "upnl_pln": 1.68
+   "upnl_pln": 2.4
   }
  ],
  "closed_trades": [
@@ -617,55 +617,43 @@
  ],
  "trade_count": 42,
  "win_rate_pct": 31.0,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-24T16:52:01Z",
+  "time": "2026-12-25T00:51:22Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-24T16:51:05Z",
+  "decided_at": "2026-12-25T00:52:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 251.29,
-  "equity_pln": 1043.93,
+  "equity_usd": 251.76,
+  "equity_pln": 1045.86,
   "events": [
    {
     "type": "order_cancelled",
-    "id": "o147",
+    "id": "o148",
     "symbol": "BTCUSDT",
     "side": "long",
     "status": "cancelled",
-    "trigger": 47650,
-    "time": 1798116727676,
+    "trigger": 48050,
+    "time": 1798131121741,
     "detail": "cancelled by the brain"
-   }
-  ],
-  "market_view": "BTC breakout extended: 4h close 49,338 (> 48,500 confirm), now 49,806 near 50k, h1 RSI 86 = stretched. ETH 1,581 tagged 1,602 (breadth ok). Trend up on 4h; don't chase, buy the retest of the broken 49k/49.5k zone.",
-  "watch_next": "Fill of 49,050 retest; 4h close < 48,500 cancels idea; 50k reaction / wick behaviour around expiry.",
-  "news": "Holiday-thin liquidity and Deribit Christmas expiry 25 Dec; no major new catalyst found.",
-  "actions": [
-   {
-    "type": "cancel_order",
-    "symbol": "BTCUSDT",
-    "reason": "48,050 retest left far behind after BTC ran to 49.9k; replacing with a higher retest order.",
-    "result": "done",
-    "detail": "cancelled 1 order(s)"
    },
    {
-    "type": "entry_order",
+    "type": "order_filled",
+    "id": "o149",
     "symbol": "BTCUSDT",
     "side": "long",
+    "status": "filled",
     "trigger": 49050,
-    "stop": 47850,
-    "take_profit": 52300,
-    "risk_pct": 0.01,
-    "expires_hours": 30,
-    "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k.",
-    "invalidation": "4h close < 48,500 before or after fill (breakout failing); stall 2+ 4h candles after fill.",
-    "result": "done",
-    "detail": "long 0.0020039999999999997 when price goes below 49050 (risk 1.0%, stop 47850.0, target 52300.0, expires in 30h) ok"
+    "time": 1798136220000,
+    "detail": "filled at 49064.7"
    }
-  ]
+  ],
+  "market_view": "BTC broke out of the 46-47.6k holiday range, tagged 49.9k, and the pullback to 48.2k held; retest long filled at 49,065 and is slightly green at 49,252. Trend up on 4h, RSI reset, funding flat. ETH lagging.",
+  "watch_next": "4h close > 50,500 -> move stop to ~48,900; 4h close < 48,500 -> exit early; stall without 50k close by 26 Dec 00Z -> scratch.",
+  "news": "Christmas Day, thin liquidity; Deribit year-end/Christmas expiry may cause wicks.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 237.341414,
+ "cash_usd": 237.341533,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -693,20 +681,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 13.782802,
+ "other_value_usd": 13.840576,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.946,
+   "mark": 0.95,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.2915,
-   "pnl": 0.7021,
+   "value": 8.3265,
+   "pnl": 0.7371,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   },
   {
@@ -714,13 +702,13 @@
    "question": "Will Bitcoin dip to $42,000 December 21-27?",
    "outcome": "No",
    "entry": 0.88,
-   "mark": 0.967,
+   "mark": 0.971,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798044732736,
    "shares": 5.6787,
    "cost": 5.0654,
-   "value": 5.4914,
-   "pnl": 0.4259,
+   "value": 5.5141,
+   "pnl": 0.4486,
    "reason": "BTC 46,750, 4.5 days left, needs -10.2% to touch 42k. Touch model 2*N(-0.107/(0.55*sqrt(4.5/365))) = ~0.08; with fat tails fair Yes ~0.09 -> NO fair ~0.91 vs ask ~0.88. Same 'BTC not crashing' theme as the 40k NO, so sized small (theme total 5%)."
   }
  ],
