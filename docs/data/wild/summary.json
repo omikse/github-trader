@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:14:03Z",
+ "updated": "2026-12-25T17:22:03Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 28.91,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1105.82,
+ "hodl_pln": 1106.37,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -185,37 +185,51 @@
  ],
  "trade_count": 12,
  "win_rate_pct": 16.7,
- "brain_calls_today": 8,
+ "brain_calls_today": 9,
  "last_decision": {
-  "time": "2026-12-25T15:22:03Z",
+  "time": "2026-12-25T17:22:03Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-25T15:20:00Z",
+  "decided_at": "2026-12-25T17:21:08Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 179.46,
-  "equity_pln": 745.53,
-  "events": [
+  "equity_usd": 179.13,
+  "equity_pln": 744.14,
+  "events": [],
+  "market_view": "BTC long was wicked out at 49,125 and BTC is already back at 49.5k: pure holiday chop inside 48.2-51.2k. No market orders inside the box; resting orders on both breaks instead.",
+  "watch_next": "Did either order fill after the Dec 26 expiry? If BTC long fills, cancel ETH short. EUR funding still > 50% APR? BONK funding look 2 of 3.",
+  "news": "Holiday-thin, no new catalyst; large options expiry Dec 26 08Z may pin then release.",
+  "actions": [
    {
-    "type": "position_closed",
-    "id": "t44",
+    "type": "entry_order",
     "symbol": "BTCUSDT",
     "side": "long",
-    "qty": 0.012773999999999999,
-    "entry": 50065.015,
-    "exit": 49125.425,
-    "pnl": -12.6992,
-    "time": 1798211640000,
-    "why": "stop",
-    "opened": 1798185060000,
-    "reason": "Double-top breakout: two 4h highs at 49,858/49,919 plus the 50k round number = a shorts' stop cluster; a trade above 50,050 confirms acceptance and runs the stops toward 50.43k (Dec 13 close), 51.4k (h4 EMA200) and 52.76k (Dec 8 close). Higher lows 46.86k -> 48.17k, price above h1/d1 EMA20 48.48k, funding only +3.8% APR (longs not crowded), dealers squeezed into the record Dec 26 expiry. Stop 48,900 sits below the 49.0-49.3k breakout shelf, 1,150 = 2.4 h1 ATR (lesson: >= 2-3 ATR)."
+    "trigger": 51300,
+    "stop": 50000,
+    "take_profit": 54500,
+    "risk_pct": 0.06,
+    "expires_hours": 48,
+    "reason": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf.",
+    "invalidation": "h1 close back below 50,700 after filling, or stop 50,000.",
+    "result": "done",
+    "detail": "long 0.0079235 when price goes above 51300 (risk 6.0%, stop 50000.0, target 54500.0, expires in 48h) ok"
+   },
+   {
+    "type": "entry_order",
+    "symbol": "ETHUSDT",
+    "side": "short",
+    "trigger": 1512,
+    "stop": 1560,
+    "take_profit": 1450,
+    "risk_pct": 0.05,
+    "expires_hours": 48,
+    "reason": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450.",
+    "invalidation": "Reclaim of 1,560 (stop) or BTC breakout above 51.3k.",
+    "result": "done",
+    "detail": "short 0.180344 when price goes below 1512 (risk 5.0%, stop 1560.0, target 1450.0, expires in 48h) ok"
    }
-  ],
-  "market_view": "BTC's 50k breakout faded from 50,937 to 49,258: back below h1 EMA20, sitting on the 49.2k breakout shelf just above my 49,150 stop. The stop is the plan; no early exit, no new trades into holiday chop.",
-  "watch_next": "Did the 49,150 stop fire? If stopped and h4 closes < 48,170, set a short entry below 48,100. Re-long only on an h1 close > 50,000. EUR funding still > 50% APR?",
-  "news": "Holiday-thin, no fresh catalyst; record options expiry Dec 26 08Z remains the next volatility event.",
-  "actions": []
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 178.144563,
+ "cash_usd": 178.144638,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -241,7 +255,30 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [],
+ "orders": [
+  {
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "trigger": 51300,
+   "direction": "above",
+   "stop": 50000.0,
+   "tp": 54500.0,
+   "qty": 0.0079235,
+   "expires": 1798392123344,
+   "note": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "trigger": 1512,
+   "direction": "below",
+   "stop": 1560.0,
+   "tp": 1450.0,
+   "qty": 0.180344,
+   "expires": 1798392123344,
+   "note": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450."
+  }
+ ],
  "balance_warning": false,
  "other_value_usd": 0.985188,
  "predictions": [

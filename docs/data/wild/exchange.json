@@ -1,5 +1,5 @@
 {
- "cash": 178.14456305906103,
+ "cash": 178.14463832405494,
  "positions": {},
  "closed": [
   {
@@ -169,9 +169,36 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798218843051,
- "next_id": 45,
- "orders": [],
+ "last_ms": 1798219323344,
+ "next_id": 47,
+ "orders": [
+  {
+   "id": "o45",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0079235,
+   "trigger": 51300,
+   "direction": "above",
+   "stop": 50000.0,
+   "tp": 54500.0,
+   "placed": 1798219323344,
+   "expires": 1798392123344,
+   "note": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf."
+  },
+  {
+   "id": "o46",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "qty": 0.180344,
+   "trigger": 1512,
+   "direction": "below",
+   "stop": 1560.0,
+   "tp": 1450.0,
+   "placed": 1798219323344,
+   "expires": 1798392123344,
+   "note": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -436,7 +463,7 @@
    "opened": 1798060931130,
    "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
    "yes_bid": 0.033,
-   "yes_ask": 0.038
+   "yes_ask": 0.034
   }
  },
  "pred_closed": [
@@ -565,6 +592,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.7348875542140673,
-  "interest": 0.14168487210225703
+  "interest": 0.14176013709610163
  }
 }
