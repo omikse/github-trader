@@ -1,9 +1,16 @@
 {
-  "id": "2026-12-25T03:21:00Z",
-  "decided_at": "2026-12-25T03:21:00Z",
+  "id": "2026-12-25T05:22:00Z",
+  "decided_at": "2026-12-25T05:22:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49.2k coiling in a tight 49.1-49.6k shelf under the 49.9k double top after a +4.5% day; higher lows intact above 48.1k. Holiday-thin, record $28B options expiry Dec 26 = pin now, release after.",
-  "news": "Record ~$28B BTC/ETH Boxing Day options expiry is the key volatility driver; analysts expect a lid until it rolls off.",
-  "watch_next": "Did the >50,050 breakout order fill? h1 close <48.1k cancels it. EUR funding look 3 (>50% APR -> carry). Fresh Polymarket 10-pt edges after expiry.",
-  "actions": []
+  "market_view": "BTC 49.5k still coiling tight (49.08-49.62k) under the 49.9k double top with h1 RSI 66 and rising EMAs; breakout order >50,050 stays. EUR perp funding has printed >150% APR on 3 straight looks, so the carry plan triggers.",
+  "news": "Holiday-thin books into the record Dec 26 BTC/ETH options expiry; no fresh macro catalyst found.",
+  "watch_next": "BTC order fill (>50,050) or h1 close <48.1k (cancel). EUR funding: close carry if <50% APR or negative. 44k lottery to resolution Dec 27.",
+  "actions": [
+    {
+      "type": "carry_open",
+      "symbol": "EURUSDT",
+      "size_pct": 0.3,
+      "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
+    }
+  ]
 }
