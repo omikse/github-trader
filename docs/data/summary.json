@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25T19:16:00Z",
+ "updated": "2026-12-25T19:24:00Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 1046.88,
- "return_pct": -2.0,
+ "equity_pln": 1047.05,
+ "return_pct": -1.98,
  "max_drawdown_pct": 13.94,
  "control_pln": 1332.95,
  "control_trades": 28,
- "hodl_pln": 623.54,
+ "hodl_pln": 623.99,
  "spx_pln": 1023.29,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 0.0020039999999999997,
    "entry": 49064.715,
-   "mark": 49377.5,
-   "upnl": 0.6268211400000069,
+   "mark": 49406.5,
+   "upnl": 0.6849371400000069,
    "stop": 48000.0,
    "tp": 52300.0,
    "liq": null,
    "leverage": null,
    "opened": 1798136220000,
    "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k.",
-   "upnl_pln": 2.6
+   "upnl_pln": 2.85
   }
  ],
  "closed_trades": [
@@ -632,7 +632,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 237.361643,
+ "cash_usd": 237.361779,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -660,20 +660,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 14.016491,
+ "other_value_usd": 13.998961,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.961,
+   "mark": 0.959,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.4229,
-   "pnl": 0.8335,
+   "value": 8.4054,
+   "pnl": 0.816,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   },
   {
