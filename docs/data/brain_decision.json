@@ -1,14 +1,9 @@
 {
-  "id": "2026-12-24T16:51:05Z",
-  "decided_at": "2026-12-24T16:51:05Z",
+  "id": "2026-12-25T00:52:00Z",
+  "decided_at": "2026-12-25T00:52:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC breakout extended: 4h close 49,338 (> 48,500 confirm), now 49,806 near 50k, h1 RSI 86 = stretched. ETH 1,581 tagged 1,602 (breadth ok). Trend up on 4h; don't chase, buy the retest of the broken 49k/49.5k zone.",
-  "news": "Holiday-thin liquidity and Deribit Christmas expiry 25 Dec; no major new catalyst found.",
-  "watch_next": "Fill of 49,050 retest; 4h close < 48,500 cancels idea; 50k reaction / wick behaviour around expiry.",
-  "actions": [
-    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "48,050 retest left far behind after BTC ran to 49.9k; replacing with a higher retest order."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 49050, "stop": 47850, "take_profit": 52300, "risk_pct": 0.01, "expires_hours": 30,
-      "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k.",
-      "invalidation": "4h close < 48,500 before or after fill (breakout failing); stall 2+ 4h candles after fill."}
-  ]
+  "market_view": "BTC broke out of the 46-47.6k holiday range, tagged 49.9k, and the pullback to 48.2k held; retest long filled at 49,065 and is slightly green at 49,252. Trend up on 4h, RSI reset, funding flat. ETH lagging.",
+  "news": "Christmas Day, thin liquidity; Deribit year-end/Christmas expiry may cause wicks.",
+  "watch_next": "4h close > 50,500 -> move stop to ~48,900; 4h close < 48,500 -> exit early; stall without 50k close by 26 Dec 00Z -> scratch.",
+  "actions": []
 }
