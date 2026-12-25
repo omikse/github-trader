@@ -1,9 +1,34 @@
 {
-  "id": "2026-12-25T15:20:00Z",
-  "decided_at": "2026-12-25T15:20:00Z",
+  "id": "2026-12-25T17:21:08Z",
+  "decided_at": "2026-12-25T17:21:08Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC's 50k breakout faded from 50,937 to 49,258: back below h1 EMA20, sitting on the 49.2k breakout shelf just above my 49,150 stop. The stop is the plan; no early exit, no new trades into holiday chop.",
-  "news": "Holiday-thin, no fresh catalyst; record options expiry Dec 26 08Z remains the next volatility event.",
-  "watch_next": "Did the 49,150 stop fire? If stopped and h4 closes < 48,170, set a short entry below 48,100. Re-long only on an h1 close > 50,000. EUR funding still > 50% APR?",
-  "actions": []
+  "market_view": "BTC long was wicked out at 49,125 and BTC is already back at 49.5k: pure holiday chop inside 48.2-51.2k. No market orders inside the box; resting orders on both breaks instead.",
+  "news": "Holiday-thin, no new catalyst; large options expiry Dec 26 08Z may pin then release.",
+  "watch_next": "Did either order fill after the Dec 26 expiry? If BTC long fills, cancel ETH short. EUR funding still > 50% APR? BONK funding look 2 of 3.",
+  "actions": [
+    {
+      "type": "entry_order",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "trigger": 51300,
+      "stop": 50000,
+      "take_profit": 54500,
+      "risk_pct": 0.06,
+      "expires_hours": 48,
+      "reason": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf.",
+      "invalidation": "h1 close back below 50,700 after filling, or stop 50,000."
+    },
+    {
+      "type": "entry_order",
+      "symbol": "ETHUSDT",
+      "side": "short",
+      "trigger": 1512,
+      "stop": 1560,
+      "take_profit": 1450,
+      "risk_pct": 0.05,
+      "expires_hours": 48,
+      "reason": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450.",
+      "invalidation": "Reclaim of 1,560 (stop) or BTC breakout above 51.3k."
+    }
+  ]
 }
