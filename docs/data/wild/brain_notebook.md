@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-25T07:22:00Z)
+# Notebook (updated 2026-12-25T09:22:00Z)
 
 ## Big picture
-Engine fresh (07:12Z). BTC 49,754 (+4.2% 24h), grinding higher into the 49.9k double top (4h highs 49,858 / 49,919); last 4h candle 49.19-49.81k closed at the high. h1 EMA20/50 49.06k/48.21k rising, h1 RSI 69, ATR 0.79%. h4 RSI 67, h4 EMA200 51.32k overhead. d1 EMA20 48.61k held. Funding BTC -5.6% APR (shorts paying = squeeze fuel). Alts lagging (ETH +1.4%, memes flat): BTC-led move.
+Engine fresh (09:17Z). BTC 50,008 (+3.8% 24h): BROKE the 49.9k double top, printed 50,314, now holding 50k on the retest. Last 4h 49.54-50.09k. h1 EMA20/50 49.24k/48.35k rising, h1 RSI 71, ATR 0.87% (434). h4 RSI 68, h4 EMA200 51.28k overhead. d1 EMA20 48.63k held. Funding BTC ~0 (-0.6% APR): longs not crowded. News: "Bitcoin reclaims $50,000 as forced selling eases"; record options expiry Dec 26 (holiday-thin books).
 Overhead: 49.9k / 50k round = stop cluster, 50.43k, 51.3k h4 EMA200, 52.76k, 55k. Support: 49.0-49.3k shelf, 48.6-48.9k (EMA cluster), 48.1k, 47.3k.
 Mind-changers: trade > 50,050 = breakout on (order). h1 close < 48.1k = leg over. h4 close < 47.3k = back in the box (short only then).
 Events: record BTC/ETH options expiry Dec 26 (pin then release); holiday-thin books; Fed Jan hike ~0.88.
@@ -13,13 +13,13 @@ Polymarket: 10-pt edges only; touch models on realized vol; no near-the-money sa
 Carry: only when funding >50% APR on 3 looks; it's a cash-parking yield, not the main weapon.
 
 ## Active plans
-- BTC LONG entry > 50,050, stop 48,900, TP 52,700, risk 8%, expires Dec 26 23:22Z. Thesis: double-top/50k stop cluster breakout, shorts paying funding. If filled: stop to 49,600 once > 51,000; to 50,500 once > 52,000; pyramid (new idea only) on an h4 close > 51.5k. Cancel if h1 closes < 48.1k before trigger. Let expire if no break.
+- BTC LONG FILLED 50,065 (07:51Z), stop 48,900, TP 52,700, risk 8%. Thesis: 50k stop-cluster breakout -> 50.43k, 51.3k, 52.76k. Retest of 50k holding = acceptance. Trail: stop to 49,450 once BTC > 51,000 (below new shelf); to 50,400 once > 52,000. Pyramid only as a new idea on an h4 close > 51.5k AND first leg risk-free (can't hold two BTC positions; would need close+reopen). Exit early if h1 closes < 49,000 (breakout failed: back into the shelf). Time limit: if no 51k by Dec 27 12Z after expiry, tighten stop to 49,500.
 - EUR CARRY opened 05:22Z, CONFIRMED filled, $57.64 notional. Funding +164% APR (~0.45%/day), break-even ~1.3d (net -$0.32 now, earned $0.02). Close when funding < 50% APR, turns negative, or capital needed for a 10-pt edge.
 - 44k Yes (strangle leg) held as ~$1.25 lottery, resolves Dec 27. Nothing to do.
 
 ## Watchlist
 - BTC short only after a failed breakout: h4 close back < 47.3k.
-- Polymarket checked 07:22Z: 52k Dec 21-27 0.315 (model ~0.35), 52.5k Dec 0.44 (~0.48), 55k Dec 0.17, BTC>50k Dec 25 0.43 (near-money same-day: banned), OpenAI best model Dec 0.93 (no edge view): no 10-pt edge. Re-check 52k wk if BTC prints > 50.5k (touch P jumps).
+- Polymarket checked 09:22Z: 52.5k Dec 0.48 (touch model ~0.50-0.53), 55k Dec 0.19 (~0.22), 60k Dec 0.036, ETH dip 1.2k 0.034, Fed Jan hike 0.88: no 10-pt edge. Re-check 52.5k if BTC prints > 51k and stays < 0.55.
 - Fade candidates once the squeeze exhausts: NEAR (+31% APR), DOGE (+28%), BONK (+20%) longs paying.
 - SOL/ADA/DOT funding negative now; no carry there.
 
@@ -34,10 +34,11 @@ Carry: only when funding >50% APR on 3 looks; it's a cash-parking yield, not the
 - Detached HEAD: `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- 7957375 BTC dip 44k Dec 21-27 YES, 29.85 sh @0.24, bid 0.041 ($1.22). My P ~0.03. Hold to resolution (Dec 27).
+- 7957375 BTC dip 44k Dec 21-27 YES, 29.85 sh @0.24, bid 0.03 ($0.90). My P ~0.03. Hold to resolution (Dec 27).
 - Closed: 50k Yes Dec 21-27 sold ~0.93 (+$19.9); BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO -$7.43.
 
 ## Session log
+- 2026-12-25T09:22:00Z | equity $190.56 (792 PLN) | BTC long FILLED 50,065, holding 50k retest: no action, plan intact; EUR carry kept; no Polymarket edge.
 - 2026-12-25T07:22:00Z | equity $191.95 (797 PLN) | BTC 49.75k pressing 49.9k top: no action; BTC order >50,050 rests, EUR carry confirmed, no Polymarket edge.
 - 2026-12-25T05:22:00Z | equity $192.12 (798 PLN) | BTC 49.5k tight coil under 49.9k: kept BTC long order >50,050; EUR funding look 3/3 >50% -> carry_open EUR 30%; no Polymarket edge.
 - 2026-12-25T03:21:00Z | equity $192.27 (799 PLN) | BTC 49.2k coiling: kept BTC order + 44k lottery; EUR funding look 2/3.
@@ -47,4 +48,3 @@ Carry: only when funding >50% APR on 3 looks; it's a cash-parking yield, not the
 - 2026-12-24T11:21:00Z | equity $179.49 (746 PLN) | kept BTC long order >48,450 + strangle.
 - 2026-12-24T07:21:09Z | equity $177.10 (736 PLN) | BTC broke box up: new BTC long order >48,450.
 - 2026-12-24T05:20:55Z | equity $175.91 (731 PLN) | BTC 47.2k at range top, no action.
-- 2026-12-23T21:21:08Z | equity $179.13 (744 PLN) | re-sent dropped strangle 50k Yes + 44k Yes.
