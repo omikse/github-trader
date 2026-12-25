@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-25T22:01:23Z",
+ "updated": "2026-12-25T22:09:23Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 744.02,
- "return_pct": -25.52,
- "max_drawdown_pct": 28.91,
+ "equity_pln": 696.45,
+ "return_pct": -30.28,
+ "max_drawdown_pct": 32.13,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1112.72,
+ "hodl_pln": 1119.71,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
+  {
+   "id": "t47",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0079235,
+   "entry": 51315.39,
+   "exit": 49975.0,
+   "pnl": -11.062,
+   "time": 1798236180000,
+   "why": "stop",
+   "opened": 1798236180000,
+   "reason": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf.",
+   "pnl_pln": -45.95
+  },
   {
    "id": "t44",
    "symbol": "BTCUSDT",
@@ -183,8 +197,8 @@
    "pnl_pln": -32.68
   }
  ],
- "trade_count": 12,
- "win_rate_pct": 16.7,
+ "trade_count": 13,
+ "win_rate_pct": 15.4,
  "brain_calls_today": 11,
  "last_decision": {
   "time": "2026-12-25T21:21:23Z",
@@ -200,7 +214,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 178.204689,
+ "cash_usd": 167.142763,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -228,17 +242,6 @@
  },
  "orders": [
   {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "trigger": 51300,
-   "direction": "above",
-   "stop": 50000.0,
-   "tp": 54500.0,
-   "qty": 0.0079235,
-   "expires": 1798392123344,
-   "note": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf."
-  },
-  {
    "symbol": "ETHUSDT",
    "side": "short",
    "trigger": 1512,
@@ -251,20 +254,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 0.895625,
+ "other_value_usd": 0.507521,
  "predictions": [
   {
    "market": "7957375",
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.03,
+   "mark": 0.017,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 0.8956,
-   "pnl": -6.9859,
+   "value": 0.5075,
+   "pnl": -7.374,
    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   }
  ],
@@ -405,8 +408,8 @@
    "earned": 0.1949,
    "fees": 0.1729,
    "net_if_closed_now": -0.1509,
-   "funding_pct_per_hour": 0.02083,
-   "funding_apr_pct": 182.4,
+   "funding_pct_per_hour": 0.01837,
+   "funding_apr_pct": 160.9,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   }
