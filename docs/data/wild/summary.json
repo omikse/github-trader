@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25T05:14:01Z",
+ "updated": "2026-12-25T05:22:01Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 798.12,
- "return_pct": -20.1,
+ "equity_pln": 797.41,
+ "return_pct": -20.17,
  "max_drawdown_pct": 28.91,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1106.42,
+ "hodl_pln": 1109.25,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -171,22 +171,31 @@
  ],
  "trade_count": 11,
  "win_rate_pct": 18.2,
- "brain_calls_today": 2,
+ "brain_calls_today": 3,
  "last_decision": {
-  "time": "2026-12-25T03:22:01Z",
+  "time": "2026-12-25T05:22:01Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-25T03:21:00Z",
+  "decided_at": "2026-12-25T05:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 192.24,
-  "equity_pln": 798.61,
+  "equity_usd": 192.12,
+  "equity_pln": 798.13,
   "events": [],
-  "market_view": "BTC 49.2k coiling in a tight 49.1-49.6k shelf under the 49.9k double top after a +4.5% day; higher lows intact above 48.1k. Holiday-thin, record $28B options expiry Dec 26 = pin now, release after.",
-  "watch_next": "Did the >50,050 breakout order fill? h1 close <48.1k cancels it. EUR funding look 3 (>50% APR -> carry). Fresh Polymarket 10-pt edges after expiry.",
-  "news": "Record ~$28B BTC/ETH Boxing Day options expiry is the key volatility driver; analysts expect a lid until it rolls off.",
-  "actions": []
+  "market_view": "BTC 49.5k still coiling tight (49.08-49.62k) under the 49.9k double top with h1 RSI 66 and rising EMAs; breakout order >50,050 stays. EUR perp funding has printed >150% APR on 3 straight looks, so the carry plan triggers.",
+  "watch_next": "BTC order fill (>50,050) or h1 close <48.1k (cancel). EUR funding: close carry if <50% APR or negative. 44k lottery to resolution Dec 27.",
+  "news": "Holiday-thin books into the record Dec 26 BTC/ETH options expiry; no fresh macro catalyst found.",
+  "actions": [
+   {
+    "type": "carry_open",
+    "symbol": "EURUSDT",
+    "size_pct": 0.3,
+    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative.",
+    "result": "done",
+    "detail": "carry on EURUSDT: 57.64 USD, cost 0.17 USD, funding now 168.0%/yr ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 190.87088,
+ "cash_usd": 190.698079,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -373,7 +382,19 @@
    "pnl_pln": 13.64
   }
  ],
- "carry": [],
+ "carry": [
+  {
+   "symbol": "EURUSDT",
+   "notional": 57.64,
+   "earned": 0.0,
+   "fees": 0.1729,
+   "net_if_closed_now": -0.3458,
+   "funding_pct_per_hour": 0.01918,
+   "funding_apr_pct": 168.0,
+   "opened": 1798176121499,
+   "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
+  }
+ ],
  "carry_closed": [
   {
    "id": "c30",
@@ -391,7 +412,7 @@
  ],
  "income_pln": {
   "funding": -0.22,
-  "carry": -2.91,
+  "carry": -3.62,
   "interest": 0.56
  },
  "cash_rate_pct": 4.101
