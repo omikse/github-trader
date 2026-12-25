@@ -1,5 +1,5 @@
 {
- "cash": 167.15396774358481,
+ "cash": 167.15397625922978,
  "positions": {},
  "closed": [
   {
@@ -182,8 +182,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798240883571,
- "next_id": 48,
+ "last_ms": 1798240943366,
+ "next_id": 49,
  "orders": [
   {
    "id": "o46",
@@ -197,6 +197,19 @@
    "placed": 1798219323344,
    "expires": 1798392123344,
    "note": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450."
+  },
+  {
+   "id": "o48",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.004652,
+   "trigger": 51650,
+   "direction": "above",
+   "stop": 49900.0,
+   "tp": 55000.0,
+   "placed": 1798240943366,
+   "expires": 1798413743366,
+   "note": "Acceptance breakout: a trade above 51,650 clears the 51,340 Christmas spike high (where the last long was wicked out) and the h4 EMA200 51.12k after a +9% week with higher lows 46.9k->48.2k->49.1k; trapped wick shorts fuel the run to 53-55k. Stop 49,900 below the 50k round and the 49,975 stop-run, ~3.6 h1 ATR."
   }
  ],
  "order_events": [
@@ -601,6 +614,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.6668743187774006,
-  "interest": 0.1450724090300548
+  "interest": 0.14508092467502015
  }
 }
