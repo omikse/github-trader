@@ -1,10 +1,10 @@
-# Notebook (updated 2026-12-25T00:52:00Z)
+# Notebook (updated 2026-12-25T04:52:00Z)
 
 ## Big picture
-- Input 00:41Z (fresh). BTC 49,252. Breakout 24 Dec to 49,919 high, then 4h wick down to 48,172 held (bought). Last closed 4h 49,183; h4 ema20/50 47,493/46,824 rising, h4 RSI 64, h1 RSI 65 (reset from 86). d1 ema20 48,559 reclaimed; d1 ema50 ~55,700 overhead. Funding ~0.7% APR (not crowded).
+- Input 04:47Z (fresh). BTC 49,259, tight Christmas coil 49,080-49,620 (last closed 4h 49,340, higher low above 48,172 wick). h4 ema20/50 47,669/46,922 rising, h4 RSI 64, h1 RSI 62. d1 ema20 48,560 reclaimed; d1 ema50 ~55,700 overhead. Funding -5% APR (shorts paying longs, not crowded long).
 - Overhead: 50,000 round number, 52-52.5k, 55k, d1 ema50 56k. Support: 49,000-49,500 (23 Dec wick high, broken), 48,500, 48,115 (breakout 4h candle low).
-- Breadth: ETH 1,560 (rejected 1,602, lagging), funding -2.9%.
-- Crowd 00:41Z: 50k-Dec 0.81 (touch fair ~0.85), 52.5k-Dec 0.37. Small edge, same direction as the long -> skip (stacking).
+- Breadth: ETH 1,564 (rejected 1,602, lagging), funding -10% APR.
+- Crowd 04:47Z: 50k-Dec 0.82, 52.5k-Dec 0.38, >48k-on-Dec25 0.90 (fair ~0.90). No edge / same direction as long -> skip (stacking).
 - Events: Deribit Christmas expiry 25 Dec (wicks), holiday-thin liquidity. Fed Jan hike priced ~0.87.
 - What changes my mind: 4h close < 48,500 -> breakout stalling, cancel long idea. 4h close < 47,300 -> failed breakout, back to range.
 
@@ -38,11 +38,12 @@
 - Touch markets: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%. Crowd overprices BTC dip tails in fear.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.946. At 49.3k, 7.2d: fair Yes ~0.03-0.05. Hold to resolution; re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
-- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at 0.88; mark 0.967. Fair Yes ~0.01. Hold to resolution; reassess on 4h close < 45,000. Resolves 27 Dec.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.95. At 49.3k, 7.0d: fair Yes ~0.03-0.05. Hold to resolution; re-estimate if BTC daily close < 43,000. Resolves 31 Dec.
+- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at 0.88; mark 0.978. Fair Yes ~0.01. Hold to resolution; reassess on 4h close < 45,000. Resolves 27 Dec.
 - Closed: BTC>46k Dec23 YES won +1.37. BTC-level bets 3/3 + Fed.
 
 ## Session log
+- 2026-12-25T04:52:00Z | eq 251.62 (1,045.3 PLN) | BTC 49,259 quiet Christmas coil above retest zone -> hold long, no changes. Held 2 NO bets (marks 0.95/0.978).
 - 2026-12-25T00:52:00Z | eq 251.50 (1,044.8 PLN) | Retest long filled 49,065; 4h wick to 48,172 held, BTC 49,252 -> hold, no changes. Held 2 NO bets.
 - 2026-12-24T16:51:00Z | eq 251.27 (1,043.8 PLN) | BTC broke out to 49.8k, 48,050 order left behind -> moved retest long to 49,050, stop 47,850, TP 52,300, 1%. Held 2 NO bets.
 - 2026-12-24T12:52:00Z | eq 251.06 (1,043.0 PLN) | BTC 48,446 breakout holding, 47,650 order left behind -> moved retest long to 48,050, stop 47,150, TP 50,600, 1%. Held 2 NO bets.
@@ -52,4 +53,3 @@
 - 2026-12-23T20:52:00Z | eq 250.38 (1,040.2 PLN) | BTC reclaimed 47.26k mid-range -> stand aside. 46k-Dec23 YES won +1.37.
 - 2026-12-23T16:51:22Z | eq 249.87 (1,038.0 PLN) | Post-PCE wick to 46,075 -> bought 42k-dip Dec21-27 NO 2%.
 - 2026-12-23T12:51:04Z | eq 249.20 (1,035.2 PLN) | BTC coil pre-PCE -> stand aside.
-- 2026-12-23T00:51:18Z | eq 248.61 (1,028.0 PLN) | BTC spiked to 49.5k -> bought BTC>46k Dec23 YES 3% at 0.835.
