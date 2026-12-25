@@ -1,14 +1,9 @@
 {
-  "id": "2026-12-24T23:21:07Z",
-  "decided_at": "2026-12-24T23:21:07Z",
+  "id": "2026-12-25T01:21:06Z",
+  "decided_at": "2026-12-25T01:21:06Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49,140: the first leg stalled twice at 49.86k/49.92k, the pullback to 48.17k wicked my break-even stop (closed -$0.37) and held higher-low structure above h1 EMA20 48.48k = d1 EMA20 48.48k. A clean double top at 49.9k with a 50k round number on top is a stop cluster: the break of it is the trade. ETH lagging further (funding back to -5%), the laggard-squeeze thesis is weaker than BTC's breakout.",
-  "news": "Holiday-thin books into the record ~$28B BTC/ETH Deribit expiry on Dec 26; headlines still call it Bitcoin's worst year since 2022, fear high, ETF outflows paused.",
-  "watch_next": "Did the BTC >50,050 order fill? If filled and > 51,000, stop to 49,600. If BTC loses 48.1k (h1 close), the leg is over: cancel the order and reassess. Confirm ETH order cancelled.",
-  "actions": [
-    {"type": "cancel_order", "symbol": "ETHUSDT", "reason": "Concentrate: the ETH >1,606 long is the same breakout bet as the BTC order, and ETH's laggard squeeze faded (funding -14% -> -5%, ETH 24h +2.4% vs BTC +4.5%). One huge bet beats two correlated ones."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 50050, "stop": 48900, "take_profit": 52700, "risk_pct": 0.08, "expires_hours": 48,
-      "reason": "Double-top breakout: two 4h highs at 49,858/49,919 plus the 50k round number = a shorts' stop cluster; a trade above 50,050 confirms acceptance and runs the stops toward 50.43k (Dec 13 close), 51.4k (h4 EMA200) and 52.76k (Dec 8 close). Higher lows 46.86k -> 48.17k, price above h1/d1 EMA20 48.48k, funding only +3.8% APR (longs not crowded), dealers squeezed into the record Dec 26 expiry. Stop 48,900 sits below the 49.0-49.3k breakout shelf, 1,150 = 2.4 h1 ATR (lesson: >= 2-3 ATR).",
-      "invalidation": "A trade back below 48,900 after the fill (failed breakout = trapped longs), or BTC losing 48.1k before triggering."}
-  ]
+  "market_view": "BTC 49,417 coiling in a tight 49.08-49.55k band just under the 49.86k/49.92k double top, above h1 EMA20 48.65k; funding flipped negative (-5.3% APR) so shorts are leaning into the top = squeeze fuel for the 50k stop cluster. The resting breakout order already expresses the thesis; nothing else clean.",
+  "news": "Holiday-thin books into the record ~$28B BTC/ETH options expiry on Dec 26; no fresh catalyst found.",
+  "watch_next": "Did BTC >50,050 fill? If filled and >51,000, stop to 49,600; >52,000 stop to 50,500. If an h1 close < 48.1k, cancel the order. Recheck EUR funding (+155% APR) for a carry.",
+  "actions": []
 }

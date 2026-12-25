@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-24T23:21:07Z)
+# Notebook (updated 2026-12-25T01:21:06Z)
 
 ## Big picture
-Engine fresh (23:16Z). BTC 49,140. Breakout leg from the 46-47.5k box ran to 49.92k, double-topped (4h highs 49,858 / 49,919), pulled back to 48.17k (wicked my BE stop at 48,500) and is rebuilding higher lows. h1 EMA20/50 48.48k/47.71k, h1 RSI 64, ATR 0.98%. d1 EMA20 48.48k reclaimed (d1 RSI 47), h4 EMA200 51.43k overhead. Funding BTC +3.8% APR (neutral), ETH -5%.
+Engine fresh (01:11Z). BTC 49,417 (+5% 24h), coiling 49.08-49.55k under the double top. Breakout leg from the 46-47.5k box ran to 49.92k, double-topped (4h highs 49,858 / 49,919), pulled back to 48.17k (wicked my BE stop at 48,500) and is rebuilding higher lows. h1 EMA20/50 48.65k/47.84k, h1 RSI 67, ATR 0.94%. d1 EMA20 48.58k reclaimed (d1 RSI 48), h4 EMA200 51.38k overhead. Funding BTC -5.3% APR (shorts paying = squeeze fuel), ETH -5.5%.
 Overhead: 49.9k double top / 50k round = stop cluster, 50.43k (Dec 13 close), 51.4k h4 EMA200, 52.76k (Dec 8 close), 55k. Support: 49.0-49.3k shelf, 48.5k (EMA20 cluster), 48.1k (pullback low), 47.3k.
 Mind-changers: trade > 50,050 = breakout on (order). h1 close < 48.1k = leg over. h4 close < 47.3k = back in the box (short only then).
 Events: record ~$28B BTC/ETH options expiry Dec 26 (pin then release); holiday-thin books; Fed Jan hike ~0.88.
@@ -13,13 +13,15 @@ Polymarket: 10-pt edges only; touch models on realized vol; no near-the-money sa
 
 ## Active plans
 - BTC LONG entry > 50,050, stop 48,900, TP 52,700, risk 8%, expires Dec 26 23:21Z. Thesis: double-top/50k stop cluster breakout into the expiry. If filled: stop to 49,600 once > 51,000; to 50,500 once > 52,000; consider pyramid (new idea only) on an h4 close > 51.5k. Cancel if h1 closes < 48.1k before trigger. Time limit: let it expire Dec 26 if no break.
-- ETH long order >1,606: CANCELLED this session (same bet as BTC; ETH squeeze faded). Confirm next session.
-- 44k Yes (strangle leg) held as ~$1.5 lottery, resolves Dec 27. Nothing to do.
+- 44k Yes (strangle leg) held as ~$1.3 lottery, resolves Dec 27. Nothing to do.
 
 ## Watchlist
 - BTC short only after a failed breakout: h4 close back < 47.3k.
 - 50k Dec 21-27 Yes ask 0.68: touch model ~0.72-0.75 (+1.75% in 3.2d) -> edge < 10, skip. Monthly 50k Dec 0.795 vs model ~0.83: skip. Note: the "in December" strike prices look inconsistent with the feed's early-Dec closes (~59-60k); don't trade monthly-touch markets without checking the resolution source.
 - 52k Dec 21-27 0.229 (model ~0.28), 52.5k Dec 0.36 (~0.40), 55k Dec 31 0.153 (~0.14), 42.5k dip NO 0.88 (~0.91): no 10-pt edge.
+- EUR perp funding +155% APR (shorts paid): carry break-even ~1.4d IF it persists; likely a thin-book spike. Check it again next sessions; only carry if it stays >50% APR across 3 looks.
+- SOL funding +37% APR: carry break-even ~6d, too slow vs better uses of capital.
+- 50k Dec 21-27 Yes 0.78 vs model ~0.82 (+1.3% in 3.2d); BTC>48k Dec 25 0.90 vs ~0.93: no 10-pt edge.
 - Fade candidates once the squeeze exhausts: DOGE (+34% APR), ADA (+32%), LTC (+28%) longs paying.
 
 ## Lessons
@@ -37,6 +39,7 @@ Polymarket: 10-pt edges only; touch models on realized vol; no near-the-money sa
 - Closed: 50k Yes Dec 21-27 sold ~0.93 (+$19.9); BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO -$7.43.
 
 ## Session log
+- 2026-12-25T01:21:06Z | equity $192.15 (798 PLN) | ETH cancel confirmed; BTC coiling 49.4k under 49.9k top: kept BTC long order >50,050; no new bets (no 10-pt Polymarket edge).
 - 2026-12-24T23:21:07Z | equity $192.42 (799 PLN) | BTC long stopped at BE (-$0.37) on 48.17k wick; cancelled ETH order; new BTC long order >50,050 (double-top breakout), risk 8%.
 - 2026-12-24T17:21:30Z | equity $203.80 (847 PLN) | BTC long filled 48,464, now 49.8k: stop to BE 48,500, TP 52,800; sold 50k Yes ~0.93 (+$19.9); ETH long order >1,606.
 - 2026-12-24T11:21:00Z | equity $179.49 (746 PLN) | BTC 48.2k coiling under d1 EMA20: kept BTC long order >48,450 + strangle.
