@@ -1,9 +1,17 @@
 {
-  "id": "2026-12-25T09:22:00Z",
-  "decided_at": "2026-12-25T09:22:00Z",
+  "id": "2026-12-25T11:21:00Z",
+  "decided_at": "2026-12-25T11:21:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC broke the 49.9k double top (high 50,314) and is holding 50k on the retest with h1 trend up and funding flat; my long from 50,065 is on plan with stop 48,900 under the breakout shelf. Alts lagging, no fresh clean setup that isn't the same BTC bet stacked.",
-  "news": "Headlines: Bitcoin reclaims $50,000 as forced selling eases, into the record Dec 26 options expiry in holiday-thin books.",
-  "watch_next": "BTC > 51,000 -> trail stop to 49,450; h1 close < 49,000 -> cut (failed breakout). Re-check Polymarket 52.5k Dec if BTC > 51k. EUR carry funding stays > 50% APR.",
-  "actions": []
+  "market_view": "BTC extended the 50k breakout to 50,937, just under the h4 EMA200 (51.28k), and pulled back to 50.2k with a new h4 higher low at 49,544. Long from 50,065 is on plan; tightening the stop under the breakout candle low before tomorrow's record options expiry.",
+  "news": "No fresh market-moving news; record BTC/ETH options expiry Dec 26 in holiday-thin books.",
+  "watch_next": "BTC > 51,000 -> trail stop to 49,450 and re-check Polymarket 52.5k Dec; h1 close < 49,000 -> cut. EUR carry funding > 50% APR. BONK funding look 2/3.",
+  "actions": [
+    {
+      "type": "move_stop",
+      "symbol": "BTCUSDT",
+      "stop": 49150,
+      "take_profit": 52700,
+      "reason": "Reduce risk ~8% -> ~6% by structure: new stop sits under the 49,189 low of the breakout h4 candle (2.2 h1 ATR below price), so a pin/wick around tomorrow's expiry to the 49.5k higher low doesn't take me out, but a real failure back into the shelf does."
+    }
+  ]
 }
