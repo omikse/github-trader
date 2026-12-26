@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-25T23:22:00Z",
-  "decided_at": "2026-12-25T23:22:00Z",
+  "id": "2026-12-26T01:22:00Z",
+  "decided_at": "2026-12-26T01:22:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "A thin-book Christmas spike to 51,340 filled my 51,300 long and stopped it at 49,975 in the same minute. BTC 49,989 keeps higher lows (46.9k/48.2k/49.1k) and h1/h4 momentum up, but only a trade through the spike high proves acceptance above the h4 EMA200 51.1k.",
-  "news": "No fresh crypto catalyst found (holiday-thin); Dec 26 08Z options expiry is the next release; US Cuba strike planning reported but Polymarket 0.20 is not clearly mispriced.",
-  "watch_next": "Post-expiry: BTC > 51,650 fills the long (then cancel ETH short); ETH < 1,512 fills the short. EUR carry funding (close < 50% APR). SOL funding look 2 of 3 for carry.",
+  "market_view": "BTC 49.8k coiling inside the 48.2-51.35k holiday box after the 51,340 wick; h1 RSI 58, h4 still under EMA200 51.06k. No acceptance either way, so the breakout/breakdown orders do the work. Options expiry 08Z may release the coil.",
+  "news": "No fresh crypto catalyst (BTC sat out the Santa rally); Avengers: Doomsday did $24.2M on Christmas Eve (2nd-best ever) after $47M Mon / $43.5M Tue, BoxOfficePro sees $140-150M for the Christmas-Friday weekend.",
+  "watch_next": "Christmas Day box office estimate (sell the Avengers Yes near 0.90+ or cut if Fri < $40M); BTC through 51,650 or below 48,170; EUR funding staying > 50% APR.",
   "actions": [
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 51650, "stop": 49900, "take_profit": 55000, "risk_pct": 0.05, "expires_hours": 48,
-      "reason": "Acceptance breakout: a trade above 51,650 clears the 51,340 Christmas spike high (where the last long was wicked out) and the h4 EMA200 51.12k after a +9% week with higher lows 46.9k->48.2k->49.1k; trapped wick shorts fuel the run to 53-55k. Stop 49,900 below the 50k round and the 49,975 stop-run, ~3.6 h1 ATR.",
-      "invalidation": "Filled then h1 close back below 50,900, or BTC loses 48.17k before triggering."}
+    {"type": "predict", "market": "7967460", "outcome": "Yes", "stake_pct": 0.07,
+      "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number.",
+      "invalidation": "Christmas Day estimate under ~$40M or Saturday trending under $40M -> sell."}
   ]
 }
