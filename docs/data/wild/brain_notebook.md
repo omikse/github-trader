@@ -1,14 +1,14 @@
-# Notebook (updated 2026-12-26T15:21:00Z)
+# Notebook (updated 2026-12-26T17:22:00Z)
 
 ## Big picture
-Engine fresh (15:15Z). BTC 49,314: dead holiday drift, 4h +0.15%, 24h -0.24%. h1 RSI 50, on h1 EMA20 49.31k (EMA50 49.08k); h4 RSI 58 above EMA20/50 (48.65k/47.63k), under h4 EMA200 50.88k; d1 on EMA20 48.68k, 7d +4.8%, 30d -18.5%. Box 48.2k-51.35k, mid-box = no trade. 24h low 48,628. ETH 1,577.
-Funding: BTC flat (-1.4%), PEPE -69%, DOT -44%, XRP -17% (crowded shorts); BONK +63% (carry), EUR +150% (carry).
+Engine fresh (17:10Z). BTC 49,352: dead holiday drift, 4h +0.04%, 24h -0.03%, last 4h range 49.23-49.39k. h1 RSI 51 on h1 EMA20 49.31k (EMA50 49.10k); h4 RSI 59 above EMA20/50 (48.72k/47.70k), under h4 EMA200 50.82k; d1 on EMA20 48.69k, 7d +4.9%, 30d -18.4%. Box 48.2k-51.35k, mid-box = no trade. 24h low 48,628. ETH 1,577.
+Funding: BTC -4%, PEPE -39%, WIF -32%, ADA -31%, AVAX -28%, DOT -20% (crowded shorts in weak alts); BONK +78% (carry), EUR +145% (carry).
 Overhead: 50.0k, 50.94k (h4 EMA200), 51.34k. Support: 48.7k/48.63k, 48.6k (h4 EMA20), 48.17k, 47.57k.
 Mind-changers: trade > 51,650 -> long order fires. h4 close < 48,170 = box breakdown -> ETH short (order) + BTC short.
 News: holiday-thin books; spot BTC ETFs bled ~$782M Christmas week (holiday positioning); no scheduled macro until next week. Fed Jan hike ~0.88.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $158.68 (659 PLN, -34.0%), peak $248. Futures 2W/11L (every loss = chop/wick whipsaw); predictions 6W/2L -> Polymarket is the edge, lean on it.
+1,000 PLN -> 3,000 PLN. Equity $154.71 (643 PLN, -35.7%), peak $248. Futures 2W/11L (every loss = chop/wick whipsaw); predictions 6W/2L -> Polymarket is the edge, lean on it.
 Futures: ONLY breaks of the 48.2-51.35k box, triggers beyond the LATEST wick extreme, stops beyond opposite noise (>= 3.5 h1 ATR); risk 5%, one bet per idea. Pyramid only when first leg is risk-free. Trail winners.
 Polymarket: 10-pt edges only; touch-model on BTC strikes (hourly sigma ~0.6%) + hard-data event bets.
 Carry: only when funding >50% APR on 3 looks.
@@ -16,15 +16,14 @@ Carry: only when funding >50% APR on 3 looks.
 ## Active plans
 - BTC LONG ENTRY ORDER trigger 51,650, stop 49,900, TP 55,000, risk 5%, expires Dec 27 23Z. Thesis: trading through the spike high = trapped wick shorts squeeze. Trail: stop 50,950 once > 52,700; 51,900 once > 53,700. If filled and h1 closes < 50,900, exit.
 - ETH SHORT ENTRY ORDER trigger 1,512, stop 1,560, TP 1,450, risk 5%, expires Dec 27 17Z. Thesis: BTC box breakdown drags ETH through h4 EMA50/200 to 1,450s. Cancel if BTC long fills.
-- EUR CARRY $57.64, funding +162% APR, net if closed -$0.01.
-- EUR carry at 150% APR now (net if closed +$0.02): hold.
-- BONK CARRY $31, opened 13:21Z (112/71/79% APR looks); now 63%. Close if funding < 30% APR on two looks or negative; review Dec 30.
-- BTC dip-48k YES, Avengers wk2 YES, 44k lottery: see Predictions.
+- EUR CARRY $57.64, funding +145% APR, net if closed +$0.04: hold while >50% APR.
+- BONK CARRY $31, opened 13:21Z (112/71/79% APR looks); now 78%. Close if funding < 30% APR on two looks or negative; review Dec 30.
+- Avengers wk2 YES, 44k lottery: see Predictions. Dip-48k SOLD this session.
 
 ## Watchlist
-- BTC SHORT if h4 closes < 48,170 and dip-48k bet already paid (no stacking before).
-- PEPE funding -63% APR: crowded short = squeeze long if PEPE breaks 24h high with BTC holding.
-- Polymarket 15:15Z (BTC 49.31k): 52.5k Dec 0.37 ask (touch fair ~0.35), 40k by Dec31 0.035 (~0.02). No 10-pt edge. Cuba strike Dec31 0.21, Houthis Taiz 0.78 (+60 pts on news): geopolitics, no informational edge, skip.
+- BTC SHORT if h4 closes < 48,170 (box breakdown; dip bet gone, so no stacking issue). Trigger below the latest wick low, stop above 49.0k.
+- PEPE/WIF/ADA funding -30..-39% APR: crowded shorts = squeeze long if PEPE breaks 24h high with BTC holding.
+- Polymarket 17:10Z (BTC 49.35k): 52.5k Dec 0.38 ask (touch fair ~0.35), 40k by Dec31 0.032 (~0.005; NO 0.969 = thin 3%), dip-46k 0.06 (fair ~0.05). Fed Jan hike 0.89, no edge. Cuba/Iran/Taiz geopolitics: no informational edge, skip. Look for Jan BTC monthly strikes once listed.
 
 ## Lessons
 - Thin holiday books: breakout orders can fill AND stop in one candle (Dec 25, -$11). Triggers beyond the latest wick, stops beyond the round below.
@@ -34,15 +33,16 @@ Carry: only when funding >50% APR on 3 looks.
 - Exit touch bets by plan (50k Yes 0.24 -> 0.93). Avoid thin same-day strikes.
 - Touch bets bought right after a sharp move lose fast when the move stalls (dip-48k 0.54 -> 0.35): my touch model ignores mean reversion after expiry; haircut model P ~20% after a catalyst passes.
 - Box-office bets: anchor on same-calendar comps, not narrative. The crowd can move on unpublished estimates: when a market drops 10+ pts with no public number, don't add.
+- Hold-to-catalyst touch bets bleed once the catalyst passes and vol dies; sell the leftover when P < bid instead of hoping (dip-48k: 0.54 -> sold 0.33).
 - Engine stalls: decisions older than 45 min dropped. Detached HEAD: `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
-- 8024785 BTC dip to $48,000 Dec 21-27 YES, 30.8 sh @0.54 (cost 18.04), bid 0.33. Needs -2.7% touch in ~38h; raw touch 2*N(-0.72)=0.47, haircut for holiday calm -> P ~0.38. ~5 pts over bid: hold. Sell at >= 0.80 if BTC tags ~48.3k; cut if BTC reclaims 50.4k. Resolves Dec 28 ~05Z.
-- 7967460 Avengers: Doomsday 2nd weekend >= $120M YES, 15.2 sh @0.77, bid 0.72 (up from 0.59). Evidence: Xmas Eve $24.7M, domestic $519.7M; Deadline $110-140M+; comps 5.5-6.5x -> $136-160M. Crowd +13 pts with no public Xmas Day number in my searches: likely trade estimates are strong (lesson: crowd moves on unpublished numbers). My P raised to ~0.72. Hold to resolution (market end Dec 27 12Z; Sunday estimates).
+- 7967460 Avengers: Doomsday 2nd weekend >= $120M YES, 15.2 sh @0.77, bid 0.46 / ask 0.50 (crowd dumped from 0.72). Evidence Dec 26: Fri (Xmas Day) $38.6M (2nd best Xmas Day ever); Deadline projects $120-125M weekend (-66/67%), TheWrap $122M. Central estimate just above the line, studio Sunday estimates tend to round up for "4th best 2nd weekend" headline -> my P ~0.60 vs bid 0.46: hold to resolution (Sunday estimates Dec 27). Don't add (would be averaging down).
 - 7957375 BTC dip 44k Dec 21-27 YES, 29.85 sh @0.24, bid 0.017. P ~0.01. Hold to resolution.
-- Closed: 50k Yes +$19.9; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO -$7.43.
+- Closed: dip-48k YES sold ~0.33 (~-$7.9); 50k Yes +$19.9; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47; Anthropic NO ~+$1.5; Avengers x2 +$6.1; BTC-48k wk NO -$7.43.
 
 ## Session log
+- 2026-12-26T17:22:00Z | equity $154.71 (643 PLN) | Sold dip-48k YES at bid 0.33 (P ~0.27: -2.7% touch in 36h of dead holiday tape, catalyst passed). Held Avengers (P 0.60 vs 0.46 on Deadline $120-125M), BTC/ETH box orders, EUR+BONK carries.
 - 2026-12-26T15:21:00Z | equity $158.68 (659 PLN) | No change: BTC 49.31k mid-box, no 10-pt Polymarket edge. Avengers bid 0.59->0.72 (hold), dip-48k P 0.38 vs 0.33 (hold), carries hold.
 - 2026-12-26T13:21:00Z | equity $157.41 (654 PLN) | BONK carry 20% opened (look 3, 79% APR). Held BTC/ETH orders, EUR carry, dip-48k, Avengers. BTC 49.32k mid-box.
 - 2026-12-26T11:22:00Z | equity $157.57 (655 PLN) | No change: BTC 49.37k mid-box, no 10-pt Polymarket edge. Held orders, EUR carry 176%, dip-48k (P 0.42 vs 0.35), Avengers (P 0.63 vs 0.60). BONK carry look 2 (71%).
@@ -52,4 +52,3 @@ Carry: only when funding >50% APR on 3 looks.
 - 2026-12-26T03:24:00Z | equity $166.82 | Held orders, carry, Avengers.
 - 2026-12-26T01:22:00Z | equity $167.74 | Avengers wk2 >=$120M YES 7% @0.77.
 - 2026-12-25T23:22:00Z | equity $168.11 | BTC long filled 51,315, stopped 49,975 in one spike minute (-$11.06). New BTC long >51,650.
-- 2026-12-25T21:22:00Z | equity $179.09 | Coil pre-expiry: held.
