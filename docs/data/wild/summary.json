@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T13:55:34Z",
+ "updated": "2026-12-26T14:03:34Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 654.82,
- "return_pct": -34.45,
+ "equity_pln": 653.96,
+ "return_pct": -34.53,
  "max_drawdown_pct": 36.69,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1103.59,
+ "hodl_pln": 1105.65,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -223,7 +223,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 137.074509,
+ "cash_usd": 137.086996,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -274,20 +274,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 20.553211,
+ "other_value_usd": 20.33532,
  "predictions": [
   {
    "market": "7957375",
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.016,
+   "mark": 0.014,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 0.4777,
-   "pnl": -7.4038,
+   "value": 0.418,
+   "pnl": -7.4635,
    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   },
   {
@@ -295,13 +295,13 @@
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
    "entry": 0.77,
-   "mark": 0.59,
+   "mark": 0.62,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "shares": 15.2462,
    "cost": 12.0903,
-   "value": 8.9953,
-   "pnl": -3.095,
+   "value": 9.4527,
+   "pnl": -2.6376,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
   },
   {
@@ -309,13 +309,13 @@
    "question": "Will Bitcoin dip to $48,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.54,
-   "mark": 0.36,
+   "mark": 0.34,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798262509623,
    "shares": 30.7785,
    "cost": 18.0362,
-   "value": 11.0803,
-   "pnl": -6.9559,
+   "value": 10.4647,
+   "pnl": -7.5715,
    "reason": "BTC dip to $48,000 Dec 21-27, ask ~0.52, my P ~0.65. Needs a -1.9% touch in ~48h; hourly sigma ~0.6% -> 48h sigma ~4.2%, reflection touch ~2*N(-0.45)=0.65. Momentum agrees: BTC lost 49.1k and h1 EMA20/50, 24h low 48.7k is only 1.5% above the strike, alts leading lower, options-expiry vol at 08Z. 13-pt edge after spread."
   }
  ],
@@ -453,9 +453,9 @@
   {
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 0.3407,
+   "earned": 0.3514,
    "fees": 0.1729,
-   "net_if_closed_now": -0.0051,
+   "net_if_closed_now": 0.0055,
    "funding_pct_per_hour": 0.01852,
    "funding_apr_pct": 162.2,
    "opened": 1798176121499,
@@ -464,11 +464,11 @@
   {
    "symbol": "BONKUSDT",
    "notional": 31.37,
-   "earned": 0.0,
+   "earned": 0.0018,
    "fees": 0.0941,
-   "net_if_closed_now": -0.1882,
-   "funding_pct_per_hour": 0.00903,
-   "funding_apr_pct": 79.1,
+   "net_if_closed_now": -0.1864,
+   "funding_pct_per_hour": 0.00568,
+   "funding_apr_pct": 49.8,
    "opened": 1798291332812,
    "reason": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative."
   }
@@ -490,7 +490,7 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": -2.6,
+  "carry": -2.55,
   "interest": 0.63
  },
  "cash_rate_pct": 4.101
