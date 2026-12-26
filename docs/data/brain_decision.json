@@ -1,9 +1,23 @@
 {
-  "id": "2026-12-26T00:53:00Z",
-  "decided_at": "2026-12-26T00:53:00Z",
+  "id": "2026-12-26T04:51:16Z",
+  "decided_at": "2026-12-26T04:51:16Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49,883: 20-24Z 4h spiked to 51,340 and closed 49,865, a second upper-wick rejection above 50.9k, but every 4h close holds 49.4-49.9k above the broken 49k zone and h4 EMAs rise. Trend intact, no exit signal.",
-  "news": "",
-  "watch_next": "4h close > 50,500 -> stop to 48,900; 4h close < 49,000 -> scratch; not > 50,500 by 27 Dec -> scratch. NO bets hold to resolution.",
-  "actions": []
+  "market_view": "BTC 48,900: the 00-04Z 4h candle closed 48,981, below my 49,000 stall line after two big upper-wick rejections (50.9k, 51.3k). h1 below ema20/50, RSI 39; ETH 1,556 gave back 1,609. Breakout is stalling into distribution; not yet failed (>48,500 / >47,300).",
+  "news": "Holiday-thin post-Christmas trade; no major new catalyst found.",
+  "watch_next": "4h close < 47,300 -> failed-breakout short on retest; 4h close > 50,500 with ETH > 1,610 -> fresh long on pullback. 48k dip bet resolves 27 Dec.",
+  "actions": [
+    {
+      "type": "close",
+      "symbol": "BTCUSDT",
+      "reason": "Plan's scratch rule hit: 4h closed 48,981 < 49,000 after two rejected wicks above 50.9k (22 Dec lesson: stalled retest trades get scratched). Loss ~0.3 USD vs 2.1 at stop."
+    },
+    {
+      "type": "predict",
+      "market": "8024785",
+      "outcome": "Yes",
+      "stake_pct": 0.02,
+      "reason": "BTC 48,900 needs -1.9% to touch 48,000 within ~2 days. Touch model 2*N(-0.019/(0.55*sqrt(2/365))) ~0.64 vs ask 0.56; momentum is down (4h closed below 49k, h1 RSI 39, 24h low 48,709). Small stake, different horizon/level from the 'no crash' NOs.",
+      "invalidation": "4h close > 50,000 (rejection reversed) -> sell."
+    }
+  ]
 }
