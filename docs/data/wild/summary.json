@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T14:59:34Z",
+ "updated": "2026-12-26T15:07:34Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 660.3,
- "return_pct": -33.9,
+ "equity_pln": 660.47,
+ "return_pct": -33.88,
  "max_drawdown_pct": 36.69,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1100.85,
+ "hodl_pln": 1101.44,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -223,7 +223,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 137.087206,
+ "cash_usd": 137.099338,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -274,20 +274,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 21.859943,
+ "other_value_usd": 21.889797,
  "predictions": [
   {
    "market": "7957375",
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.014,
+   "mark": 0.015,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 0.418,
-   "pnl": -7.4635,
+   "value": 0.4478,
+   "pnl": -7.4337,
    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   },
   {
@@ -453,22 +453,22 @@
   {
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 0.3514,
+   "earned": 0.3612,
    "fees": 0.1729,
-   "net_if_closed_now": 0.0055,
-   "funding_pct_per_hour": 0.01852,
-   "funding_apr_pct": 162.2,
+   "net_if_closed_now": 0.0154,
+   "funding_pct_per_hour": 0.01706,
+   "funding_apr_pct": 149.5,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   },
   {
    "symbol": "BONKUSDT",
    "notional": 31.37,
-   "earned": 0.0018,
+   "earned": 0.004,
    "fees": 0.0941,
-   "net_if_closed_now": -0.1864,
-   "funding_pct_per_hour": 0.00568,
-   "funding_apr_pct": 49.8,
+   "net_if_closed_now": -0.1842,
+   "funding_pct_per_hour": 0.00723,
+   "funding_apr_pct": 63.3,
    "opened": 1798291332812,
    "reason": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative."
   }
@@ -490,7 +490,7 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": -2.55,
+  "carry": -2.5,
   "interest": 0.63
  },
  "cash_rate_pct": 4.101
