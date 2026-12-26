@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T16:43:35Z",
+ "updated": "2026-12-26T16:51:35Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 1033.95,
- "return_pct": -3.21,
+ "equity_pln": 1032.66,
+ "return_pct": -3.33,
  "max_drawdown_pct": 13.94,
  "control_pln": 1332.95,
  "control_trades": 28,
- "hodl_pln": 622.52,
+ "hodl_pln": 622.46,
  "spx_pln": 1023.29,
  "positions": [],
  "closed_trades": [
@@ -615,22 +615,30 @@
  ],
  "trade_count": 43,
  "win_rate_pct": 30.2,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-26T12:52:09Z",
+  "time": "2026-12-26T16:51:35Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-26T12:51:30Z",
+  "decided_at": "2026-12-26T16:52:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 249.43,
-  "equity_pln": 1036.16,
+  "equity_usd": 248.9,
+  "equity_pln": 1033.98,
   "events": [],
-  "market_view": "BTC 49.2k still consolidating 48.6-49.4k after the 50.9k/51.3k rejections; the 08-12Z 4h swept 48,628 and closed back above the h4/d1 ema20 (~48.65k). Alts weak (-2 to -7%), no breadth. No clean trigger either way.",
-  "watch_next": "4h close > 50,500 with ETH > 1,610 (long limit ~49.7k) or 4h close < 47,300 (short retest). Dip-48k YES: sell on 4h close > 50,000.",
-  "news": "Holiday-thin, quiet tape; no scheduled catalysts before year end.",
-  "actions": []
+  "market_view": "BTC 49.3k compressing in a tight 49.1-49.5k box inside the 48.6-49.4k post-breakout range; h4 ema20 48.7k rising, d1 ema50 55.5k overhead. Alts still weak (AVAX/SUI h1 RSI ~30). No clean trigger either way.",
+  "watch_next": "4h close > 50,500 with ETH > 1,610 (long limit ~49.7k) or 4h close < 47,300 (short retest 47.8-48.3k).",
+  "news": "Holiday-thin, quiet tape; no new catalyst.",
+  "actions": [
+   {
+    "type": "predict_sell",
+    "market": "8024785",
+    "reason": "Dip-48k Dec21-27 YES: bid 0.35 with ~36h left, BTC 49.3k (-2.6% to touch). Holiday realized vol ~35-45% -> touch fair 0.23-0.30, below the bid. Selling at/above fair beats holding a decaying touch YES (theta lesson).",
+    "result": "done",
+    "detail": "sold at 0.35, P/L -2.56 USD"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 231.617458,
+ "cash_usd": 234.49235,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -658,20 +666,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 17.274107,
+ "other_value_usd": 14.088708,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.965,
+   "mark": 0.966,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.458,
-   "pnl": 0.8686,
+   "value": 8.4667,
+   "pnl": 0.8774,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   },
   {
@@ -687,23 +695,25 @@
    "value": 5.622,
    "pnl": 0.5565,
    "reason": "BTC 46,750, 4.5 days left, needs -10.2% to touch 42k. Touch model 2*N(-0.107/(0.55*sqrt(4.5/365))) = ~0.08; with fat tails fair Yes ~0.09 -> NO fair ~0.91 vs ask ~0.88. Same 'BTC not crashing' theme as the 40k NO, so sized small (theme total 5%)."
-  },
-  {
-   "market": "8024785",
-   "question": "Will Bitcoin dip to $48,000 December 21-27?",
-   "outcome": "Yes",
-   "entry": 0.55,
-   "mark": 0.35,
-   "end": "2026-12-28T05:00:00Z",
-   "opened": 1798260705722,
-   "shares": 9.1262,
-   "cost": 5.4301,
-   "value": 3.1942,
-   "pnl": -2.2359,
-   "reason": "BTC 48,900 needs -1.9% to touch 48,000 within ~2 days. Touch model 2*N(-0.019/(0.55*sqrt(2/365))) ~0.64 vs ask 0.56; momentum is down (4h closed below 49k, h1 RSI 39, 24h low 48,709). Small stake, different horizon/level from the 'no crash' NOs."
   }
  ],
  "pred_closed": [
+  {
+   "id": "p151",
+   "market": "8024785",
+   "question": "Will Bitcoin dip to $48,000 December 21-27?",
+   "outcome": "Yes",
+   "shares": 9.126181818181818,
+   "entry": 0.55,
+   "exit": 0.35,
+   "cost": 5.4301,
+   "pnl": -2.5553,
+   "time": 1798303895987,
+   "opened": 1798260705722,
+   "why": "sold",
+   "reason": "BTC 48,900 needs -1.9% to touch 48,000 within ~2 days. Touch model 2*N(-0.019/(0.55*sqrt(2/365))) ~0.64 vs ask 0.56; momentum is down (4h closed below 49k, h1 RSI 39, 24h low 48,709). Small stake, different horizon/level from the 'no crash' NOs.",
+   "pnl_pln": -10.62
+  },
   {
    "id": "p146",
    "market": "7866395",
