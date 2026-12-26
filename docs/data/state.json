@@ -616,13 +616,41 @@
    "why": "stop",
    "opened": 1797906120000,
    "reason": "Confirmed 4h-close breakdown of the 45,700 range floor with full alt breadth (ETH < 1,510) in a d1 downtrend. Sell the retest of 45.1-45.7k at the falling h1 ema20 (45,270) instead of chasing h1 RSI 30. Stop above the 46,047 4h high, TP front-runs 43,000 support (~2.2R). 1% risk after two losses."
+  },
+  {
+   "id": "t150",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0020039999999999997,
+   "entry": 49064.715,
+   "exit": 48925.11806,
+   "pnl": -0.3878,
+   "time": 1798260705722,
+   "why": "manual close",
+   "opened": 1798136220000,
+   "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k."
   }
  ],
- "last_closed_check_ms": 1798260705722,
+ "last_closed_check_ms": 1798261185648,
  "day": "2026-12-26",
  "day_start_equity": 252.9972768531279,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "position_closed",
+   "id": "t150",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0020039999999999997,
+   "entry": 49064.715,
+   "exit": 48925.11806,
+   "pnl": -0.3878,
+   "time": 1798260705722,
+   "why": "manual close",
+   "opened": 1798136220000,
+   "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k."
+  }
+ ],
  "last_brain": "2026-10-21T22:31:35Z",
  "control": {
   "equity": 320.86819191509755,
@@ -631,7 +659,7 @@
   "trades": 28,
   "wins": 15
  },
- "last_btc": 48921.3,
+ "last_btc": 49060.3,
  "seen_order_events": [
   "o2:filled",
   "o1:cancelled",
@@ -735,6 +763,6 @@
  "last_decision_id": "2026-12-26T04:51:16Z",
  "cash_rate_day": "2026-12-26",
  "spx_start": 7757.169921875,
- "spx_at": 1798260017.126776,
+ "spx_at": 1798261216.0789998,
  "spx_last": 7430.93
 }
