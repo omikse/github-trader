@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T19:14:34Z",
+ "updated": "2026-12-26T19:22:34Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 633.51,
- "return_pct": -36.58,
+ "equity_pln": 634.77,
+ "return_pct": -36.45,
  "max_drawdown_pct": 39.29,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1104.28,
+ "hodl_pln": 1104.33,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -199,30 +199,22 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 9,
+ "brain_calls_today": 10,
  "last_decision": {
-  "time": "2026-12-26T17:22:34Z",
+  "time": "2026-12-26T19:22:34Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-26T17:22:00Z",
+  "decided_at": "2026-12-26T19:21:39Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 153.34,
-  "equity_pln": 636.99,
+  "equity_usd": 152.8,
+  "equity_pln": 634.77,
   "events": [],
-  "market_view": "BTC 49.35k pinned mid-box (48.2k-51.35k) in dead holiday tape: last 4h range 0.3%, 24h flat. No futures edge inside the box; breakout orders on both edges stay armed.",
-  "watch_next": "Avengers Sunday estimate vs $120M; BTC trade > 51,650 (long fills) or h4 close < 48,170 (ETH short fills, BTC short setup); EUR/BONK funding levels; new Jan BTC strike markets on Polymarket.",
-  "news": "Deadline: Avengers: Doomsday did $38.6M on Christmas Day, projecting a $120-125M second weekend (TheWrap $122M); crypto quiet, ETF outflows ~$782M Christmas week, no macro until next week.",
-  "actions": [
-   {
-    "type": "predict_sell",
-    "market": "8024785",
-    "reason": "BTC dip-$48k Dec 21-27 YES: needs a -2.7% touch in ~36h while the tape is dead (4h ranges 0.3-1.7%, catalyst/expiry passed). Haircut touch P ~0.27 < 0.33 bid: thesis gone, cut it and free ~$10 for the next mispricing.",
-    "result": "done",
-    "detail": "sold at 0.31, P/L -9.45 USD"
-   }
-  ]
+  "market_view": "BTC 49.36k dead mid-box (48.2k-51.35k) on holiday-thin books; a poke to 49.69k faded. No break, no futures trade: the box orders (BTC long >51,650, ETH short <1,512) stand guard.",
+  "watch_next": "Avengers Sunday studio estimate (resolves Dec 27); BTC break of 51,650 or h4 close <48,170; EUR/BONK funding; Jan BTC strike markets for 10-pt edges.",
+  "news": "Avengers: Doomsday 2nd weekend estimates ~$122-123M (Deadline $120-125M, Variety $122.8M, Fri ~$40M); BTC holiday chop, no macro until next week.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 145.736246,
+ "cash_usd": 145.736281,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -273,7 +265,7 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 6.761668,
+ "other_value_usd": 7.066593,
  "predictions": [
   {
    "market": "7957375",
@@ -294,13 +286,13 @@
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
    "entry": 0.77,
-   "mark": 0.42,
+   "mark": 0.44,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "shares": 15.2462,
    "cost": 12.0903,
-   "value": 6.4034,
-   "pnl": -5.6868,
+   "value": 6.7083,
+   "pnl": -5.3819,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
   }
  ],
