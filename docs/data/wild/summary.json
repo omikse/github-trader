@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T17:21:34Z",
+ "updated": "2026-12-26T17:22:34Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 638.27,
- "return_pct": -36.1,
+ "equity_pln": 633.02,
+ "return_pct": -36.63,
  "max_drawdown_pct": 39.29,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1103.08,
+ "hodl_pln": 1103.34,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -199,22 +199,30 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 8,
+ "brain_calls_today": 9,
  "last_decision": {
-  "time": "2026-12-26T15:21:34Z",
+  "time": "2026-12-26T17:22:34Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-26T15:21:00Z",
+  "decided_at": "2026-12-26T17:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 159.57,
-  "equity_pln": 662.88,
+  "equity_usd": 153.34,
+  "equity_pln": 636.99,
   "events": [],
-  "market_view": "BTC 49.3k pinned mid-box (48.2k-51.35k) in holiday-thin drift; h1 RSI 50, under h4 EMA200 50.88k. No futures edge inside the box; resting breakout/breakdown orders stay armed.",
-  "watch_next": "BTC trade > 51,650 (long order) or h4 close < 48,170 (breakdown); dip-48k touch before Dec 28 05Z; Avengers Sunday estimates; BONK/EUR funding.",
-  "news": "Holiday-quiet crypto, BTC sitting out the Santa rally while stocks/metals set records; Avengers: Doomsday chasing Christmas records, 2nd-weekend market rallied to 0.72.",
-  "actions": []
+  "market_view": "BTC 49.35k pinned mid-box (48.2k-51.35k) in dead holiday tape: last 4h range 0.3%, 24h flat. No futures edge inside the box; breakout orders on both edges stay armed.",
+  "watch_next": "Avengers Sunday estimate vs $120M; BTC trade > 51,650 (long fills) or h4 close < 48,170 (ETH short fills, BTC short setup); EUR/BONK funding levels; new Jan BTC strike markets on Polymarket.",
+  "news": "Deadline: Avengers: Doomsday did $38.6M on Christmas Day, projecting a $120-125M second weekend (TheWrap $122M); crypto quiet, ETF outflows ~$782M Christmas week, no macro until next week.",
+  "actions": [
+   {
+    "type": "predict_sell",
+    "market": "8024785",
+    "reason": "BTC dip-$48k Dec 21-27 YES: needs a -2.7% touch in ~36h while the tape is dead (4h ranges 0.3-1.7%, catalyst/expiry passed). Haircut touch P ~0.27 < 0.33 bid: thesis gone, cut it and free ~$10 for the next mispricing.",
+    "result": "done",
+    "detail": "sold at 0.31, P/L -9.45 USD"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 137.125389,
+ "cash_usd": 145.7126,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -265,7 +273,7 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 16.51804,
+ "other_value_usd": 6.668914,
  "predictions": [
   {
    "market": "7957375",
@@ -294,23 +302,25 @@
    "value": 6.251,
    "pnl": -5.8393,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
-  },
-  {
-   "market": "8024785",
-   "question": "Will Bitcoin dip to $48,000 December 21-27?",
-   "outcome": "Yes",
-   "entry": 0.54,
-   "mark": 0.32,
-   "end": "2026-12-28T05:00:00Z",
-   "opened": 1798262509623,
-   "shares": 30.7785,
-   "cost": 18.0362,
-   "value": 9.8491,
-   "pnl": -8.1871,
-   "reason": "BTC dip to $48,000 Dec 21-27, ask ~0.52, my P ~0.65. Needs a -1.9% touch in ~48h; hourly sigma ~0.6% -> 48h sigma ~4.2%, reflection touch ~2*N(-0.45)=0.65. Momentum agrees: BTC lost 49.1k and h1 EMA20/50, 24h low 48.7k is only 1.5% above the strike, alts leading lower, options-expiry vol at 08Z. 13-pt edge after spread."
   }
  ],
  "pred_closed": [
+  {
+   "id": "p49",
+   "market": "8024785",
+   "question": "Will Bitcoin dip to $48,000 December 21-27?",
+   "outcome": "Yes",
+   "shares": 30.778518518518517,
+   "entry": 0.54,
+   "exit": 0.31,
+   "cost": 18.0362,
+   "pnl": -9.449,
+   "time": 1798305754578,
+   "opened": 1798262509623,
+   "why": "sold",
+   "reason": "BTC dip to $48,000 Dec 21-27, ask ~0.52, my P ~0.65. Needs a -1.9% touch in ~48h; hourly sigma ~0.6% -> 48h sigma ~4.2%, reflection touch ~2*N(-0.45)=0.65. Momentum agrees: BTC lost 49.1k and h1 EMA20/50, 24h low 48.7k is only 1.5% above the strike, alts leading lower, options-expiry vol at 08Z. 13-pt edge after spread.",
+   "pnl_pln": -39.25
+  },
   {
    "id": "p40",
    "market": "7957367",
