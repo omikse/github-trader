@@ -1,5 +1,5 @@
 {
- "cash": 137.09951068883822,
+ "cash": 137.11275030277503,
  "positions": {},
  "closed": [
   {
@@ -182,7 +182,7 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798300414533,
+ "last_ms": 1798300894532,
  "next_id": 49,
  "orders": [
   {
@@ -431,29 +431,29 @@
   }
  ],
  "funding_rates": {
-  "BTCUSDT": -1.577816666667e-06,
-  "ETHUSDT": 8.644620833333e-06,
-  "SOLUSDT": 1.52379125e-05,
-  "XRPUSDT": -1.961555e-05,
-  "DOGEUSDT": 4.735145833333e-06,
-  "ADAUSDT": -1.8015704166667e-05,
-  "AVAXUSDT": -9.1119125e-06,
-  "LINKUSDT": -1.4649616666667e-05,
-  "SUIUSDT": 1.067004166667e-06,
-  "PEPEUSDT": -7.8767320833333e-05,
-  "WIFUSDT": -1.77053125e-05,
-  "BONKUSDT": 7.2289708333333e-05,
-  "LTCUSDT": 1.5545433333333e-05,
-  "DOTUSDT": -4.983955e-05,
-  "NEARUSDT": 1.33229125e-05,
-  "PAXGUSDT": 7.034720833333e-06,
-  "EURUSDT": 0.000170608625
+  "BTCUSDT": -5.083641666667e-06,
+  "ETHUSDT": -1.215116666667e-06,
+  "SOLUSDT": 1.1445920833333e-05,
+  "XRPUSDT": -2.3990304166667e-05,
+  "DOGEUSDT": 8.8354166667e-08,
+  "ADAUSDT": -1.1093725e-05,
+  "AVAXUSDT": -6.542404166667e-06,
+  "LINKUSDT": -1.061295833333e-06,
+  "SUIUSDT": 5.260475e-06,
+  "PEPEUSDT": -5.8120741666667e-05,
+  "WIFUSDT": -3.0185225e-05,
+  "BONKUSDT": 9.04076375e-05,
+  "LTCUSDT": 6.498883333333e-06,
+  "DOTUSDT": -4.7761216666667e-05,
+  "NEARUSDT": 5.725525e-06,
+  "PAXGUSDT": 9.2014375e-06,
+  "EURUSDT": 0.000179970625
  },
  "carry": {
   "EURUSDT": {
    "notional": 57.64,
    "opened": 1798176121499,
-   "earned": 0.3612109916741451,
+   "earned": 0.3715844984991451,
    "fees": 0.17292000000000002,
    "rate_at_open": 0.000191775342741935,
    "note": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
@@ -461,7 +461,7 @@
   "BONKUSDT": {
    "notional": 31.37,
    "opened": 1798291332812,
-   "earned": 0.004049482848208313,
+   "earned": 0.0068855704365833135,
    "fees": 0.09411,
    "rate_at_open": 9.0275241666667e-05,
    "note": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative."
@@ -501,12 +501,12 @@
    "shares": 15.246233766233765,
    "entry": 0.77,
    "cost": 12.090263376623376,
-   "mark": 0.13,
+   "mark": 0.35,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "note": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number.",
-   "yes_bid": 0.13,
-   "yes_ask": 0.4
+   "yes_bid": 0.35,
+   "yes_ask": 0.45
   },
   "8024785": {
    "question": "Will Bitcoin dip to $48,000 December 21-27?",
@@ -514,11 +514,11 @@
    "shares": 30.778518518518517,
    "entry": 0.54,
    "cost": 18.036211851851853,
-   "mark": 0.34,
+   "mark": 0.35,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798262509623,
    "note": "BTC dip to $48,000 Dec 21-27, ask ~0.52, my P ~0.65. Needs a -1.9% touch in ~48h; hourly sigma ~0.6% -> 48h sigma ~4.2%, reflection touch ~2*N(-0.45)=0.65. Momentum agrees: BTC lost 49.1k and h1 EMA20/50, 24h low 48.7k is only 1.5% above the strike, alts leading lower, options-expiry vol at 08Z. 13-pt edge after spread.",
-   "yes_bid": 0.34,
+   "yes_bid": 0.35,
    "yes_ask": 0.36
   }
  },
@@ -647,7 +647,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.05142931079855416,
-  "carry": -0.6012579656150256,
-  "interest": 0.1514742295961607
+  "carry": -0.5880483712016507,
+  "interest": 0.15150424911960253
  }
 }
