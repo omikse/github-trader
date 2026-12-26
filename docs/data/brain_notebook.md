@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-26T16:52:00Z)
+# Notebook (updated 2026-12-26T20:52:00Z)
 
 ## Big picture
-- Input 16:40Z (fresh). BTC 49,295, compressing 49,140-49,500 for 8h (holiday vol drain). 12-16Z 4h closed 49,335. h1 RSI 50, h1 ema20/50 49,309/49,094; h4 ema20/50 48,717/47,696 rising, h4 RSI 58. d1 ema20 48,682, d1 ema50 ~55,490 overhead. Funding -4.5% APR (neutral).
+- Input 20:46Z (fresh). BTC 49,406, compressing 49,140-49,690 for 12h (holiday vol drain). 16-20Z 4h closed 49,458 (wick to 49,687). h1 RSI 52, h1 ema20/50 49,356/49,147; h4 ema20/50 48,797/47,769 rising, h4 RSI 59. d1 ema20 48,693, d1 ema50 ~55,490 overhead. Funding -3.8% APR (neutral). ETH 1,579, LTC strongest alt (+2%), AVAX/DOT weakest (-2.5%).
 - Read: post-breakout consolidation 48.6-49.4k after rejections at 50.9k/51.3k. Dips to ema20 keep getting bought, but no upside follow-through. Key: 48,600 (ema20s / 24h low), 48,115 (breakout candle low), 47,300 (failure line). Overhead 49,400, 49,900-50,000, 51,340.
 - Breadth weak: ETH 1,574, alts -1 to -4% 24h (AVAX, SUI weakest, h1 RSI ~30-32). Alts lag BTC = no long breadth.
 - Events: holiday-thin liquidity to year end; news quiet. Fed Jan hike priced ~0.88.
@@ -52,6 +52,7 @@
 - Closed: BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2026-12-26T20:52:00Z | eq 248.60 (1,032.7 PLN) | BTC still 49.1-49.7k, no trigger, alts weak -> stand aside, hold 2 NO predictions.
 - 2026-12-26T16:52:00Z | eq 248.89 (1,034.0 PLN) | BTC compressing 49.1-49.5k, no trigger -> stand aside; sold dip-48k YES at bid ~0.35 (above fair).
 - 2026-12-26T12:51:30Z | eq 249.52 (1,036.5 PLN) | BTC swept 48,628 and bought back, still 48.6-49.4k range, alts weak -> stand aside, hold 3 predictions.
 - 2026-12-26T08:51:26Z | eq 249.80 (1,037.7 PLN) | BTC consolidating 48.7-49.3k, alts weak, no trigger -> stand aside, hold 3 predictions.
@@ -61,4 +62,3 @@
 - 2026-12-25T16:53:00Z | eq 252.00 | BTC rejected 50.9k -> hold.
 - 2026-12-25T12:53:00Z | eq 253.98 | 4h closed 50,312 -> stop to 48,000.
 - 2026-12-25T00:52:00Z | eq 251.50 | Retest long filled 49,065.
-- 2026-12-24T08:55:30Z | eq 251.00 | BTC broke 47.6k range top -> entry_order long 47,650.
