@@ -1,5 +1,5 @@
 {
- "cash": 130.9595388702468,
+ "cash": 130.97046160866887,
  "positions": {},
  "closed": [
   {
@@ -182,7 +182,7 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798408435226,
+ "last_ms": 1798408915188,
  "next_id": 53,
  "orders": [
   {
@@ -471,7 +471,7 @@
   "EURUSDT": {
    "notional": 57.64,
    "opened": 1798176121499,
-   "earned": 0.7239548409624194,
+   "earned": 0.7348318151749194,
    "fees": 0.17292000000000002,
    "rate_at_open": 0.000191775342741935,
    "note": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
@@ -510,11 +510,11 @@
    "shares": 29.854166666666668,
    "entry": 0.24,
    "cost": 7.8815,
-   "mark": 0.001,
+   "mark": 0.002,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
-   "yes_bid": 0.001,
+   "yes_bid": 0.002,
    "yes_ask": 0.005
   },
   "7967460": {
@@ -536,12 +536,12 @@
    "shares": 18.73628205128205,
    "entry": 0.78,
    "cost": 15.026498205128204,
-   "mark": 0.5,
+   "mark": 0.53,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798399315236,
    "note": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20).",
-   "yes_bid": 0.48,
-   "yes_ask": 0.5
+   "yes_bid": 0.45,
+   "yes_ask": 0.47
   }
  },
  "pred_closed": [
@@ -684,7 +684,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.05142931079855416,
-  "carry": -0.31269498132145984,
-  "interest": 0.16223096517312116
+  "carry": -0.30181800710895984,
+  "interest": 0.16227672938267285
  }
 }
