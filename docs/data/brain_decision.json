@@ -1,9 +1,13 @@
 {
-  "id": "2026-12-27T04:52:00Z",
-  "decided_at": "2026-12-27T04:52:00Z",
+  "id": "2026-12-27T08:55:00Z",
+  "decided_at": "2026-12-27T08:55:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49,256 still compressing 48.9-49.7k for 20h+; last 4h an inside bar. Alts bleeding 1-3.5%, no breadth. No trigger either way.",
-  "news": "Holiday-thin, quiet tape; no new catalyst.",
-  "watch_next": "4h close > 50,500 with ETH > 1,610 (long retest) or 4h close < 47,300 (failed-breakout short). 42k-dip NO resolves 28 Dec 05Z.",
-  "actions": []
+  "market_view": "BTC broke the top of its 20h 48.9-49.7k box: 04-08Z 4h closed 49,566 and the current candle trades 49,757 (high 49,850), h4 RSI 61, ema20 rising at 48,983. ETH 1,596 close to its 1,610 trigger, alts green on the day. Not chasing at h1 RSI 62; resting a retest long at the old box top instead.",
+  "news": "Holiday-thin liquidity, no scheduled macro this week; Fed Jan hike priced ~0.89.",
+  "watch_next": "Does the 08-12Z 4h close > 49,400 (second close above the box)? Fill of the 49,450 limit; 4h close > 50,500 with ETH > 1,610 = full breakout; 4h close back < 49,000 = cancel.",
+  "actions": [
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 49450, "stop": 48450, "take_profit": 51200, "risk_pct": 0.01, "expires_hours": 16,
+      "reason": "BTC rebuilding above the 48.9-49.7k consolidation after the Dec 24-25 breakout: 4h closed 49,566 and pushing 49,850, h4 ema20 rising, d1 above ema20. Limit buy on a retest of the old box top 49,450 (h1 ema20 ~49,340), stop below the 24h sweep low 48,628 so range wicks don't take it, TP 51,200 just under the 51,340 spike high. 1% risk (first trade back after losing streak).",
+      "invalidation": "4h close below 49,000 (back inside/below the box) or a fill that then stalls 2+ 4h candles under 49,900 with upper wicks -> scratch."}
+  ]
 }
