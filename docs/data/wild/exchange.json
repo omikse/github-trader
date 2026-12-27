@@ -1,5 +1,5 @@
 {
- "cash": 130.95931002884183,
+ "cash": 130.95935581619207,
  "positions": {},
  "closed": [
   {
@@ -182,22 +182,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798406035109,
- "next_id": 52,
+ "last_ms": 1798406515333,
+ "next_id": 53,
  "orders": [
-  {
-   "id": "o48",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "qty": 0.004652,
-   "trigger": 51650,
-   "direction": "above",
-   "stop": 49900.0,
-   "tp": 55000.0,
-   "placed": 1798240943366,
-   "expires": 1798413743366,
-   "note": "Acceptance breakout: a trade above 51,650 clears the 51,340 Christmas spike high (where the last long was wicked out) and the h4 EMA200 51.12k after a +9% week with higher lows 46.9k->48.2k->49.1k; trapped wick shorts fuel the run to 53-55k. Stop 49,900 below the 50k round and the 49,975 stop-run, ~3.6 h1 ATR."
-  },
   {
    "id": "o51",
    "symbol": "ETHUSDT",
@@ -210,6 +197,19 @@
    "placed": 1798392090219,
    "expires": 1798564890219,
    "note": "Box-breakdown leg: if BTC loses the 48.2k box floor, ETH gets dragged through its h4 EMA50/EMA200 (1,543/1,532) and the 1,512 shelf toward the 1,450s. Trigger beyond the latest wick lows so chop doesn't fill it."
+  },
+  {
+   "id": "o52",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0039634,
+   "trigger": 51650,
+   "direction": "above",
+   "stop": 49900.0,
+   "tp": 55000.0,
+   "placed": 1798406515333,
+   "expires": 1798579315333,
+   "note": "Same box-breakout plan, refreshed. A trade through 51,650 (above the 51.35k box top and far above the latest 50,355 wick) clears the h4 EMA200 and squeezes trapped wick shorts toward 55k. Stop 49,900 is below the 50k round and about 3.4% under the trigger."
   }
  ],
  "order_events": [
@@ -437,6 +437,15 @@
    "trigger": 1512,
    "time": 1798392090219,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o48",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 51650,
+   "time": 1798406515333,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -506,7 +515,7 @@
    "opened": 1798060931130,
    "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
    "yes_bid": 0.002,
-   "yes_ask": 0.006
+   "yes_ask": 0.005
   },
   "7967460": {
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
@@ -527,12 +536,12 @@
    "shares": 18.73628205128205,
    "entry": 0.78,
    "cost": 15.026498205128204,
-   "mark": 0.63,
+   "mark": 0.64,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798399315236,
    "note": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20).",
-   "yes_bid": 0.36,
-   "yes_ask": 0.37
+   "yes_bid": 0.34,
+   "yes_ask": 0.36
   }
  },
  "pred_closed": [
@@ -676,6 +685,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.31269498132145984,
-  "interest": 0.16200212376807555
+  "interest": 0.1620479111183211
  }
 }

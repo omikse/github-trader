@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T21:13:55Z",
+ "updated": "2026-12-27T21:21:55Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1542,
- "equity_pln": 594.2,
- "return_pct": -40.52,
+ "equity_pln": 594.98,
+ "return_pct": -40.44,
  "max_drawdown_pct": 42.25,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1112.53,
+ "hodl_pln": 1110.5,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -199,44 +199,44 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 10,
+ "brain_calls_today": 11,
  "last_decision": {
-  "time": "2026-12-27T19:21:55Z",
+  "time": "2026-12-27T21:21:55Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-27T19:21:09Z",
+  "decided_at": "2026-12-27T21:21:02Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 146.14,
-  "equity_pln": 607.11,
-  "events": [
-   {
-    "type": "order_cancelled",
-    "id": "o46",
-    "symbol": "ETHUSDT",
-    "side": "short",
-    "status": "cancelled",
-    "trigger": 1512,
-    "time": 1798392090219,
-    "detail": "cancelled by the brain"
-   }
-  ],
-  "market_view": "BTC 50.1k finally holding above 50k but capped under h4 EMA200 50.48k, upper edge of the 48.2k-51.35k box; no futures trade inside the box. Holiday tape, realized vol low.",
-  "watch_next": "BTC > 51,650 (long fires) or h4 close < 48,170 (ETH short fires). Re-place BTC long order before 23Z expiry. Dip-49k NO resolves 05Z; EUR funding >50%.",
-  "news": "Holiday-thin books, no scheduled macro this week; BTC down ~half in 2026, ETF outflows over Christmas.",
+  "equity_usd": 143.22,
+  "equity_pln": 594.98,
+  "events": [],
+  "market_view": "BTC 49,786: third rejection under the h4 EMA200 (50.43k) after a 50,355 wick, back to h1 EMA20 49.74k. Still inside the 48.2k-51.35k box, so no futures position; box-break orders stay armed.",
+  "watch_next": "Dip-49k NO into 05Z resolution (BTC low today 49,135 by my notes); whether BTC holds 49.5k; box-break orders.",
+  "news": "Holiday-thin tape, no scheduled macro until next week; nothing new since last session.",
   "actions": [
    {
-    "type": "predict",
-    "market": "8065844",
-    "outcome": "No",
-    "stake_pct": 0.1,
-    "reason": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20).",
-    "invalidation": "BTC h1 close below 49,600 with momentum, or a fresh flush through 49,250.",
+    "type": "cancel_order",
+    "symbol": "BTCUSDT",
+    "reason": "Refresh: old order expires 23:22Z, before the next session. Re-placing the same idea with a 48h expiry.",
     "result": "done",
-    "detail": "bought 18.7 No shares at 0.780 for 14.61 USD on 'Will Bitcoin dip to $49,000 on December 27?' ok"
+    "detail": "cancelled 1 order(s)"
+   },
+   {
+    "type": "entry_order",
+    "symbol": "BTCUSDT",
+    "side": "long",
+    "trigger": 51650,
+    "stop": 49900,
+    "take_profit": 55000,
+    "risk_pct": 0.05,
+    "expires_hours": 48,
+    "reason": "Same box-breakout plan, refreshed. A trade through 51,650 (above the 51.35k box top and far above the latest 50,355 wick) clears the h4 EMA200 and squeezes trapped wick shorts toward 55k. Stop 49,900 is below the 50k round and about 3.4% under the trigger.",
+    "invalidation": "Fill followed by an h1 close under 50,900, or an h4 close under 48,170 (box breaks down instead).",
+    "result": "done",
+    "detail": "long 0.0039634 when price goes above 51650 (risk 5.0%, stop 49900.0, target 55000.0, expires in 48h) ok"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 130.95931,
+ "cash_usd": 130.959356,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -264,17 +264,6 @@
  },
  "orders": [
   {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "trigger": 51650,
-   "direction": "above",
-   "stop": 49900.0,
-   "tp": 55000.0,
-   "qty": 0.004652,
-   "expires": 1798413743366,
-   "note": "Acceptance breakout: a trade above 51,650 clears the 51,340 Christmas spike high (where the last long was wicked out) and the h4 EMA200 51.12k after a +9% week with higher lows 46.9k->48.2k->49.1k; trapped wick shorts fuel the run to 53-55k. Stop 49,900 below the 50k round and the 49,975 stop-run, ~3.6 h1 ATR."
-  },
-  {
    "symbol": "ETHUSDT",
    "side": "short",
    "trigger": 1512,
@@ -284,10 +273,21 @@
    "qty": 0.14851899999999998,
    "expires": 1798564890219,
    "note": "Box-breakdown leg: if BTC loses the 48.2k box floor, ETH gets dragged through its h4 EMA50/EMA200 (1,543/1,532) and the 1,512 shelf toward the 1,450s. Trigger beyond the latest wick lows so chop doesn't fill it."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "trigger": 51650,
+   "direction": "above",
+   "stop": 49900.0,
+   "tp": 55000.0,
+   "qty": 0.0039634,
+   "expires": 1798579315333,
+   "note": "Same box-breakout plan, refreshed. A trade through 51,650 (above the 51.35k box top and far above the latest 50,355 wick) clears the h4 EMA200 and squeezes trapped wick shorts toward 55k. Stop 49,900 is below the 50k round and about 3.4% under the trigger."
   }
  ],
  "balance_warning": false,
- "other_value_usd": 12.077013,
+ "other_value_usd": 12.264376,
  "predictions": [
   {
    "market": "7957375",
@@ -322,13 +322,13 @@
    "question": "Will Bitcoin dip to $49,000 on December 27?",
    "outcome": "No",
    "entry": 0.78,
-   "mark": 0.63,
+   "mark": 0.64,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798399315236,
    "shares": 18.7363,
    "cost": 15.0265,
-   "value": 11.8039,
-   "pnl": -3.2226,
+   "value": 11.9912,
+   "pnl": -3.0353,
    "reason": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20)."
   }
  ],
