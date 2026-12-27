@@ -1,18 +1,6 @@
 {
- "cash": 234.46258095888473,
- "positions": {
-  "BTCUSDT": {
-   "side": "long",
-   "qty": 0.0023584,
-   "entry": 49464.835,
-   "stop": 49080.0,
-   "tp": 51200.0,
-   "opened": 1798378380000,
-   "entry_fee": 0.0641618267752,
-   "mark": 49367.2,
-   "note": "BTC rebuilding above the 48.9-49.7k consolidation after the Dec 24-25 breakout: 4h closed 49,566 and pushing 49,850, h4 ema20 rising, d1 above ema20. Limit buy on a retest of the old box top 49,450 (h1 ema20 ~49,340), stop below the 24h sweep low 48,628 so range wicks don't take it, TP 51,200 just under the 51,340 spike high. 1% risk (first trade back after losing streak)."
-  }
- },
+ "cash": 233.43361891805546,
+ "positions": {},
  "closed": [
   {
    "id": "t5",
@@ -568,6 +556,19 @@
    "why": "manual close",
    "opened": 1798136220000,
    "reason": "Holiday range breakout confirmed (4h close 49,338 > 48,500, ETH ~1,585-1,600). Buy retest of broken 49k / 23-Dec 49.5k wick zone; stop below the breakout 4h candle low 48,115 with 250 buffer; TP before 52.5k."
+  },
+  {
+   "id": "t153",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0023584,
+   "entry": 49464.835,
+   "exit": 49055.46,
+   "pnl": -1.0933,
+   "time": 1798413060000,
+   "why": "stop",
+   "opened": 1798378380000,
+   "reason": "BTC rebuilding above the 48.9-49.7k consolidation after the Dec 24-25 breakout: 4h closed 49,566 and pushing 49,850, h4 ema20 rising, d1 above ema20. Limit buy on a retest of the old box top 49,450 (h1 ema20 ~49,340), stop below the 24h sweep low 48,628 so range wicks don't take it, TP 51,200 just under the 51,340 spike high. 1% risk (first trade back after losing streak)."
   }
  ],
  "fills": [
@@ -580,8 +581,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798412857153,
- "next_id": 153,
+ "last_ms": 1798413337150,
+ "next_id": 154,
  "orders": [],
  "order_events": [
   {
@@ -1577,12 +1578,12 @@
    "shares": 8.764747356051704,
    "entry": 0.851,
    "cost": 7.58939473560517,
-   "mark": 0.978,
+   "mark": 0.979,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "note": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k).",
    "yes_bid": 0.02,
-   "yes_ask": 0.022
+   "yes_ask": 0.021
   },
   "7957378": {
    "question": "Will Bitcoin dip to $42,000 December 21-27?",
@@ -1664,6 +1665,6 @@
  "income": {
   "funding": 0.8238195726438327,
   "carry": -0.15473615131657956,
-  "interest": 1.6835577180502481
+  "interest": 1.68369649549619
  }
 }
