@@ -1,27 +1,18 @@
 {
-  "id": "2026-12-27T17:21:00Z",
-  "decided_at": "2026-12-27T17:21:00Z",
+  "id": "2026-12-27T19:21:09Z",
+  "decided_at": "2026-12-27T19:21:09Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49.86k pinned under the 50.0-50.2k lid / h4 EMA200 50.48k after three rejections; upper half of the 48.2k-51.35k box, no trade inside it. ETH 1,594 strong but just riding BTC.",
-  "news": "No fresh catalyst: holiday-thin tape, ETF outflows over Christmas week, no macro until next week; no public Avengers 2nd-weekend number yet.",
-  "watch_next": "BTC trade > 51,650 (long fires) or h4 close < 48,170 (box breakdown -> ETH short fires, add BTC short). EUR funding still >50%. Dip-44k resolves 05Z Dec 28; Avengers payout.",
+  "market_view": "BTC 50.1k finally holding above 50k but capped under h4 EMA200 50.48k, upper edge of the 48.2k-51.35k box; no futures trade inside the box. Holiday tape, realized vol low.",
+  "news": "Holiday-thin books, no scheduled macro this week; BTC down ~half in 2026, ETF outflows over Christmas.",
+  "watch_next": "BTC > 51,650 (long fires) or h4 close < 48,170 (ETH short fires). Re-place BTC long order before 23Z expiry. Dip-49k NO resolves 05Z; EUR funding >50%.",
   "actions": [
     {
-      "type": "cancel_order",
-      "symbol": "ETHUSDT",
-      "reason": "Old ETH 1,512 short order expires 17:22Z; cancel-then-replace so the refreshed order is not rejected as a duplicate."
-    },
-    {
-      "type": "entry_order",
-      "symbol": "ETHUSDT",
-      "side": "short",
-      "trigger": 1512,
-      "stop": 1560,
-      "take_profit": 1450,
-      "risk_pct": 0.05,
-      "expires_hours": 48,
-      "reason": "Box-breakdown leg: if BTC loses the 48.2k box floor, ETH gets dragged through its h4 EMA50/EMA200 (1,543/1,532) and the 1,512 shelf toward the 1,450s. Trigger beyond the latest wick lows so chop doesn't fill it.",
-      "invalidation": "ETH back above 1,560 after fill, or BTC long order fills (then cancel)."
+      "type": "predict",
+      "market": "8065844",
+      "outcome": "No",
+      "stake_pct": 0.1,
+      "reason": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20).",
+      "invalidation": "BTC h1 close below 49,600 with momentum, or a fresh flush through 49,250."
     }
   ]
 }
