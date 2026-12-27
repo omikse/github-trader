@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:16:32Z",
+ "updated": "2026-12-27T01:22:33Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 39.29,
  "control_pln": 989.19,
  "control_trades": 4,
- "hodl_pln": 1098.33,
+ "hodl_pln": 1101.83,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -199,22 +199,30 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-26T23:22:00Z",
+  "time": "2026-12-27T01:22:33Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-26T23:21:00Z",
+  "decided_at": "2026-12-27T01:21:13Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 154.99,
-  "equity_pln": 643.85,
+  "equity_usd": 153.4,
+  "equity_pln": 637.26,
   "events": [],
-  "market_view": "BTC 49.3k dead mid-box (48.2k-51.35k) in holiday-thin tape; no break, so the breakout/breakdown orders keep standing guard. No Polymarket edge of 10+ points.",
-  "watch_next": "Avengers resolution (Sunday estimate); BONK funding second look (<30% APR -> close carry); BTC trade >51,650 or h4 close <48,170.",
-  "news": "Avengers: Doomsday still tracking ~$120-125M 2nd weekend (Fri $38.6-40M), no Saturday figure yet; holiday-quiet crypto, no macro until next week.",
-  "actions": []
+  "market_view": "BTC 49.16k still dead mid-box (48.2k-51.35k), 24h -1.6%, h1 RSI 46 on h1 EMA50; alts bleeding harder (BONK -5%, DOT -4.4%, SUI -4.3%) with shorts crowding (PEPE -61%, ADA -52%, DOT -44% APR). No edge mid-box: breakout orders stay as the only futures exposure.",
+  "watch_next": "Avengers resolution 12Z (Sunday studio estimate vs $120M); BTC trade >51,650 (long fires) or h4 close <48,170 (breakdown); EUR funding >50% APR; Jan BTC strike markets.",
+  "news": "No public Saturday Avengers number; trades still cite ~$122M 2nd weekend estimate (TheWrap/GSM). Holiday-thin crypto tape, no scheduled macro until next week.",
+  "actions": [
+   {
+    "type": "carry_close",
+    "symbol": "BONKUSDT",
+    "reason": "BONK funding flipped NEGATIVE (-33% APR) after 23% last look: the carry now pays longs, so the short leg bleeds. Plan exit rule (turns negative) hit; net if closed -$0.16, cut it.",
+    "result": "done",
+    "detail": "closed carry: earned 0.02, fees 0.19, net -0.16 USD"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 145.814044,
+ "cash_usd": 145.719961,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -265,20 +273,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 7.494126,
+ "other_value_usd": 7.58688,
  "predictions": [
   {
    "market": "7957375",
    "question": "Will Bitcoin dip to $44,000 December 21-27?",
    "outcome": "Yes",
    "entry": 0.24,
-   "mark": 0.011,
+   "mark": 0.009,
    "end": "2026-12-28T05:00:00Z",
    "opened": 1798060931130,
    "shares": 29.8542,
    "cost": 7.8815,
-   "value": 0.3284,
-   "pnl": -7.5531,
+   "value": 0.2687,
+   "pnl": -7.6128,
    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   },
   {
@@ -286,13 +294,13 @@
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
    "entry": 0.77,
-   "mark": 0.47,
+   "mark": 0.48,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "shares": 15.2462,
    "cost": 12.0903,
-   "value": 7.1657,
-   "pnl": -4.9245,
+   "value": 7.3182,
+   "pnl": -4.7721,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
   }
  ],
@@ -453,20 +461,22 @@
    "funding_apr_pct": 206.8,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
-  },
-  {
-   "symbol": "BONKUSDT",
-   "notional": 31.37,
-   "earned": 0.024,
-   "fees": 0.0941,
-   "net_if_closed_now": -0.1642,
-   "funding_pct_per_hour": -0.00379,
-   "funding_apr_pct": -33.2,
-   "opened": 1798291332812,
-   "reason": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative."
   }
  ],
  "carry_closed": [
+  {
+   "id": "c50",
+   "symbol": "BONKUSDT",
+   "notional": 31.37,
+   "opened": 1798291332812,
+   "time": 1798334553333,
+   "earned": 0.024,
+   "fees": 0.1882,
+   "pnl": -0.1642,
+   "why": "manual close",
+   "reason": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative.",
+   "pnl_pln": -0.68
+  },
   {
    "id": "c30",
    "symbol": "EURUSDT",
@@ -483,7 +493,7 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": -1.98,
+  "carry": -2.37,
   "interest": 0.64
  },
  "cash_rate_pct": 4.101
