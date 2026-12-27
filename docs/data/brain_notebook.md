@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-26T20:52:00Z)
+# Notebook (updated 2026-12-27T00:52:00Z)
 
 ## Big picture
-- Input 20:46Z (fresh). BTC 49,406, compressing 49,140-49,690 for 12h (holiday vol drain). 16-20Z 4h closed 49,458 (wick to 49,687). h1 RSI 52, h1 ema20/50 49,356/49,147; h4 ema20/50 48,797/47,769 rising, h4 RSI 59. d1 ema20 48,693, d1 ema50 ~55,490 overhead. Funding -3.8% APR (neutral). ETH 1,579, LTC strongest alt (+2%), AVAX/DOT weakest (-2.5%).
+- Input 00:41Z (fresh). BTC 49,335, still compressing 48,900-49,690 (16 hours+). 20-00Z 4h closed 49,298 (dip to 48,908 bought). h1 RSI 50, h1 ema20/50 49,327/49,165; h4 ema20/50 48,839/47,826 rising, h4 RSI 58. d1 ema20 48,745, ema50 55,250 overhead. Funding +3% APR. ETH 1,580 flat; alts -2 to -4% 24h (DOT, SUI, WIF, BONK weakest), LTC strongest.
 - Read: post-breakout consolidation 48.6-49.4k after rejections at 50.9k/51.3k. Dips to ema20 keep getting bought, but no upside follow-through. Key: 48,600 (ema20s / 24h low), 48,115 (breakout candle low), 47,300 (failure line). Overhead 49,400, 49,900-50,000, 51,340.
 - Breadth weak: ETH 1,574, alts -1 to -4% 24h (AVAX, SUI weakest, h1 RSI ~30-32). Alts lag BTC = no long breadth.
 - Events: holiday-thin liquidity to year end; news quiet. Fed Jan hike priced ~0.88.
@@ -22,7 +22,7 @@
 - BTC breakout resumes: 4h close > 50,500 + ETH > 1,610 -> long limit ~49,600-49,800, stop < 48,600, TP 52,300, 1%.
 - BTC holds 48.5-48.7k and rebuilds (two 4h closes > 49,400): consider retest long again, 1%.
 - Weak-alt short (DOT/AVAX) only if BTC breaks down too; not alone (oversold h1, holiday chop).
-- Dip-46k Dec21-27 NO ~0.94 vs fair ~0.97: edge too thin + same theme -> skip.
+- Dip-46k Dec21-27 NO ask ~0.965 vs fair ~0.985 (28h left): edge too thin + same theme -> skip.
 - Reach 52.5k in December (Yes 0.35): BTC was ~59k on Dec 1-2, rules ambiguous -> skip.
 - BTC reach 55k by Dec 31 NO (yes bid 0.122): fair Yes 0.07 at 50% vol but 0.14 at 60% -> edge unclear, skip. Reach 52k Dec21-27 Yes 0.12-0.13 vs fair ~0.08-0.10: thin, skip unless Yes >0.18.
 - Alt funding: carry only if persistent 2+ days.
@@ -46,12 +46,13 @@
 - Touch: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.965. Fair Yes ~0.02-0.03. Hold; re-estimate on daily close < 43,000. Resolves 31 Dec.
-- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at 0.88; mark 0.99. Fair Yes <0.01. Hold. Resolves 28 Dec 05:00Z.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.968. Fair Yes ~0.02-0.03. Hold; re-estimate on daily close < 43,000. Resolves 31 Dec.
+- BTC dip to 42k Dec 21-27 (7957378) NO, 2% at 0.88; mark 0.992. Fair Yes <0.01. Hold. Resolves 28 Dec 05:00Z.
 - Closed: BTC dip-48k Dec21-27 YES sold ~0.35 (paid 0.55, ~-1.8).
 - Closed: BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2026-12-27T00:52:00Z | eq 248.62 (1,032.8 PLN) | BTC range 48.9-49.7k unchanged, alts bleeding -> stand aside, hold 2 NO predictions.
 - 2026-12-26T20:52:00Z | eq 248.60 (1,032.7 PLN) | BTC still 49.1-49.7k, no trigger, alts weak -> stand aside, hold 2 NO predictions.
 - 2026-12-26T16:52:00Z | eq 248.89 (1,034.0 PLN) | BTC compressing 49.1-49.5k, no trigger -> stand aside; sold dip-48k YES at bid ~0.35 (above fair).
 - 2026-12-26T12:51:30Z | eq 249.52 (1,036.5 PLN) | BTC swept 48,628 and bought back, still 48.6-49.4k range, alts weak -> stand aside, hold 3 predictions.
@@ -61,4 +62,3 @@
 - 2026-12-25T20:53:00Z | eq 251.96 | BTC coiling 49.3-49.6k -> hold.
 - 2026-12-25T16:53:00Z | eq 252.00 | BTC rejected 50.9k -> hold.
 - 2026-12-25T12:53:00Z | eq 253.98 | 4h closed 50,312 -> stop to 48,000.
-- 2026-12-25T00:52:00Z | eq 251.50 | Retest long filled 49,065.
