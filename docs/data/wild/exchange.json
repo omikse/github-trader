@@ -1,5 +1,5 @@
 {
- "cash": 145.93459122762104,
+ "cash": 145.9346394561348,
  "positions": {},
  "closed": [
   {
@@ -182,22 +182,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798391670183,
- "next_id": 51,
+ "last_ms": 1798392090219,
+ "next_id": 52,
  "orders": [
-  {
-   "id": "o46",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "qty": 0.180344,
-   "trigger": 1512,
-   "direction": "below",
-   "stop": 1560.0,
-   "tp": 1450.0,
-   "placed": 1798219323344,
-   "expires": 1798392123344,
-   "note": "Breakdown short: ETH below 1,512 loses its h4 MA cluster (EMA50 1,519, EMA200 1,540) as BTC's failed 51k breakout turns into a breakdown; target 1,450."
-  },
   {
    "id": "o48",
    "symbol": "BTCUSDT",
@@ -210,6 +197,19 @@
    "placed": 1798240943366,
    "expires": 1798413743366,
    "note": "Acceptance breakout: a trade above 51,650 clears the 51,340 Christmas spike high (where the last long was wicked out) and the h4 EMA200 51.12k after a +9% week with higher lows 46.9k->48.2k->49.1k; trapped wick shorts fuel the run to 53-55k. Stop 49,900 below the 50k round and the 49,975 stop-run, ~3.6 h1 ATR."
+  },
+  {
+   "id": "o51",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "qty": 0.14851899999999998,
+   "trigger": 1512,
+   "direction": "below",
+   "stop": 1560.0,
+   "tp": 1450.0,
+   "placed": 1798392090219,
+   "expires": 1798564890219,
+   "note": "Box-breakdown leg: if BTC loses the 48.2k box floor, ETH gets dragged through its h4 EMA50/EMA200 (1,543/1,532) and the 1,512 shelf toward the 1,450s. Trigger beyond the latest wick lows so chop doesn't fill it."
   }
  ],
  "order_events": [
@@ -428,6 +428,15 @@
    "trigger": 51300,
    "time": 1798236180000,
    "detail": "filled at 51315.4"
+  },
+  {
+   "id": "o46",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 1512,
+   "time": 1798392090219,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -510,7 +519,7 @@
    "opened": 1798248143575,
    "note": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number.",
    "yes_bid": 0.1,
-   "yes_ask": 0.17
+   "yes_ask": 0.14
   }
  },
  "pred_closed": [
@@ -654,6 +663,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.3623934891576911,
-  "interest": 0.16048362525552026
+  "interest": 0.16053185376924647
  }
 }
