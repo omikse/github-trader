@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:02:18Z",
+ "updated": "2026-12-28T04:10:18Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,9 +8,9 @@
  "equity_pln": 545.53,
  "return_pct": -45.39,
  "max_drawdown_pct": 46.94,
- "control_pln": 989.19,
+ "control_pln": 992.94,
  "control_trades": 4,
- "hodl_pln": 1083.74,
+ "hodl_pln": 1081.46,
  "spx_pln": 1031.44,
  "positions": [],
  "closed_trades": [
@@ -236,12 +236,17 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 131.045322,
+ "cash_usd": 131.045367,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
-  "equity": 238.11740366668062,
-  "pos": null
+  "equity": 237.88632606906336,
+  "pos": {
+   "side": "short",
+   "entry": 48532.021850000005,
+   "qty": 0.008656987089376952,
+   "stop": 49303.810792941214
+  }
  },
  "pairs": {
   "BTCUSDT": "XBTUSD",
@@ -476,8 +481,8 @@
    "earned": 0.8076,
    "fees": 0.1729,
    "net_if_closed_now": 0.4618,
-   "funding_pct_per_hour": 0.02493,
-   "funding_apr_pct": 218.3,
+   "funding_pct_per_hour": 0.02603,
+   "funding_apr_pct": 228.0,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   }
