@@ -1,5 +1,5 @@
 {
- "cash": 131.0306798144716,
+ "cash": 131.0307256343664,
  "positions": {},
  "closed": [
   {
@@ -182,22 +182,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798427658833,
+ "last_ms": 1798428138931,
  "next_id": 54,
  "orders": [
-  {
-   "id": "o51",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "qty": 0.14851899999999998,
-   "trigger": 1512,
-   "direction": "below",
-   "stop": 1560.0,
-   "tp": 1450.0,
-   "placed": 1798392090219,
-   "expires": 1798564890219,
-   "note": "Box-breakdown leg: if BTC loses the 48.2k box floor, ETH gets dragged through its h4 EMA50/EMA200 (1,543/1,532) and the 1,512 shelf toward the 1,450s. Trigger beyond the latest wick lows so chop doesn't fill it."
-  },
   {
    "id": "o52",
    "symbol": "BTCUSDT",
@@ -446,6 +433,15 @@
    "trigger": 51650,
    "time": 1798406515333,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o51",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 1512,
+   "time": 1798428138931,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -528,7 +524,7 @@
    "opened": 1798248143575,
    "note": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number.",
    "yes_bid": 0.016,
-   "yes_ask": 0.056
+   "yes_ask": 0.053
   }
  },
  "pred_closed": [
@@ -687,6 +683,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.2433878446057932,
-  "interest": 0.16406477268230069
+  "interest": 0.16411059257716284
  }
 }
