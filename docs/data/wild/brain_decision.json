@@ -1,9 +1,14 @@
 {
-  "id": "2026-12-28T01:22:00Z",
-  "decided_at": "2026-12-28T01:22:00Z",
+  "id": "2026-12-28T03:21:07Z",
+  "decided_at": "2026-12-28T03:21:07Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49,134 basing after a 48,900 flush that followed the 4th rejection under the h4 EMA200 (50.38k). Lower-middle of the 48.2-51.35k box: no edge inside it; the breakout/breakdown orders do the work.",
-  "news": "Holiday-thin tape, back-to-back Christmas declines and ETF outflows; no scheduled macro until next week.",
-  "watch_next": "Box break: >51,650 fires the BTC long, h4 close <48,170 -> BTC short and the ETH 1,512 order. 52.5k-December Yes >=0.33 with BTC <50k -> buy NO. EUR funding vs 50%.",
-  "actions": []
+  "market_view": "BTC 48.53k after the 4th h4-EMA200 rejection extended to 48,404 (h1 RSI 30, below h1 EMA20/50 49.35k). It now sits right on the box floor 48.2k / h4 EMA50 48.19k; d1 EMA20 48.72k already lost intraday. A break below 48k is the cleanest setup on the board.",
+  "news": "No fresh catalyst: Christmas-week spot ETF outflows (~$782M), back-to-back Christmas declines, holiday-thin books; no scheduled macro until next week.",
+  "watch_next": "Did 47,900 fill? If filled: stop to 48,600 once < 46,900. If BTC reclaims 49.4k without filling, the breakdown thesis is weakened; cancel the short order on an h4 close > 49,600. 52.5k-Dec NO only at Yes >= 0.25 with BTC < 49k.",
+  "actions": [
+    {"type": "cancel_order", "symbol": "ETHUSDT", "reason": "Same idea as the new BTC breakdown order (one bet per idea). BTC is leading the move down and is 1% from its floor, ETH's 1,512 trigger is 3% away; the BTC-native trigger is the cleaner expression."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 47900, "stop": 49450, "take_profit": 45700, "risk_pct": 0.05, "expires_hours": 48,
+      "reason": "Box breakdown: a trade below 47,900 takes out the 48.2k box floor, the h4 EMA50 48.19k, the 48,404 sweep low and the 48k round number after four h4-EMA200 rejections (50.38k) and a d1 EMA20 loss. Trapped longs from the 49-50k chop capitulate toward the 47.0k/46.4k daily closes; target 45.7k. Stop 49,450 above the current 4h high 49,425 (~3.2%, 4 h1 ATR).",
+      "invalidation": "An h4 close back above 48,700 after filling, or BTC reclaiming 49.45k."}
+  ]
 }
