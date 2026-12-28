@@ -1,9 +1,15 @@
 {
-  "id": "2026-12-28T00:51:30Z",
-  "decided_at": "2026-12-28T00:51:30Z",
+  "id": "2026-12-28T20:53:00Z",
+  "decided_at": "2026-12-28T20:53:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC long stopped at 49,055 after a third rejection at 50.0-50.35k; price back inside the 48.9-50.35k range with h1 momentum down and alts weak with deeply negative funding. No clean trend setup; four perp losses in a row, so standing aside.",
+  "market_view": "BTC broke the range down (04-08Z 4h close 47,972 with ETH 1,530), swept 47,647, retested the broken 48.9k level and is back at 48,590 below h4 ema20; daily trend down and alt breadth bearish (h4 RSI 30-38). Prefer a short on another retest of 48.9-49.1k rather than chasing.",
   "news": "",
-  "watch_next": "4h close < 48,600 with ETH < 1,540 -> breakdown short on retest; 4h close > 50,500 with ETH > 1,610 and alt breadth -> breakout long on retest. 42k NO resolves 05:00Z.",
-  "actions": []
+  "watch_next": "Fill of the 48,950 short; 4h close > 49,450 cancels it, < 47,600 confirms the leg down. EUR funding must stay > 30% APR to keep the carry.",
+  "actions": [
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 48950, "stop": 49750, "take_profit": 47450, "risk_pct": 0.0075, "expires_hours": 24,
+      "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
+      "invalidation": "4h close > 49,450 or ETH reclaiming 1,580 = breakdown failed, back inside the range."},
+    {"type": "carry_open", "symbol": "EURUSDT", "size_pct": 0.25,
+      "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."}
+  ]
 }
