@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T21:14:36Z",
+ "updated": "2026-12-28T21:21:36Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 544.15,
- "return_pct": -45.38,
+ "equity_pln": 543.96,
+ "return_pct": -45.4,
  "max_drawdown_pct": 47.03,
  "control_pln": 974.83,
  "control_trades": 5,
- "hodl_pln": 1083.5,
+ "hodl_pln": 1087.71,
  "spx_pln": 1027.08,
  "positions": [],
  "closed_trades": [
@@ -199,64 +199,22 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 3,
+ "brain_calls_today": 4,
  "last_decision": {
-  "time": "2026-12-28T19:22:36Z",
+  "time": "2026-12-28T21:21:36Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-28T19:21:30Z",
+  "decided_at": "2026-12-28T21:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.3,
-  "equity_pln": 544.0,
-  "events": [
-   {
-    "type": "order_cancelled",
-    "id": "o51",
-    "symbol": "ETHUSDT",
-    "side": "short",
-    "status": "cancelled",
-    "trigger": 1512,
-    "time": 1798428138931,
-    "detail": "cancelled by the brain"
-   },
-   {
-    "type": "prediction_settled",
-    "id": "p54",
-    "market": "7957375",
-    "question": "Will Bitcoin dip to $44,000 December 21-27?",
-    "outcome": "Yes",
-    "shares": 29.854166666666668,
-    "entry": 0.24,
-    "exit": 0.0,
-    "cost": 7.8815,
-    "pnl": -7.8815,
-    "time": 1798435398569,
-    "opened": 1798060931130,
-    "why": "resolved loss",
-    "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
-   }
-  ],
-  "market_view": "BTC 48,449 swept the 48.2k box floor to 47,647 overnight and crawled back under its h1/h4 EMA20s; daily trend still bearish (d1 EMA50 55k, 30d -18%). The 03Z BTC breakdown order was rejected (one order per coin), so the breakdown side now goes on ETH, which sits just above its 1,520 sweep low and h4 EMA200.",
-  "watch_next": "ETH < 1,512 fills the short (then stop to 1,530 under 1,480); BTC > 51,650 fills the long; BTC long order expires Dec 29 21Z (switch BTC slot to breakdown < 47,400 if BTC < 49.6k); EUR funding > 50%; Jan BTC Polymarket strikes.",
-  "news": "Christmas-week ETF outflows, back-to-back Christmas declines, BTC heading for its worst year since 2022; Fed January hike priced ~88%; thin holiday books.",
-  "actions": [
-   {
-    "type": "entry_order",
-    "symbol": "ETHUSDT",
-    "side": "short",
-    "trigger": 1512,
-    "stop": 1568,
-    "take_profit": 1440,
-    "risk_pct": 0.05,
-    "expires_hours": 48,
-    "reason": "Breakdown short: a trade below 1,512 takes out the 1,520.5 24h sweep low, the h4 EMA200 1,528 and the d1 EMA20 1,535, flipping ETH's daily trend back down while BTC bleeds under its h4 EMA200 after four rejections. Longs pay +10% APR funding; target the 1,435-1,460 Dec 19-23 closes. Stop 1,568 above the 1,563 4h high and h1 EMA50 1,561 (3.7%, ~4.7 h1 ATR). Placed on ETH because the BTC slot holds the box-top long order.",
-    "invalidation": "After filling, an h4 close back above 1,545; unfilled, an ETH h4 close above 1,580.",
-    "result": "done",
-    "detail": "short 0.11384599999999999 when price goes below 1512 (risk 5.0%, stop 1568.0, target 1440.0, expires in 48h) ok"
-   }
-  ]
+  "equity_usd": 131.29,
+  "equity_pln": 543.96,
+  "events": [],
+  "market_view": "BTC 48.66k grinding mid-box after the 47.65k sweep; h1/h4 RSI ~49, neutral chop under the h4 EMA200 50.1k in a daily bear regime. No break either side yet: the brackets wait.",
+  "watch_next": "BTC < 47,600 (ETH 1,512 short trigger) or > 51,650 (long trigger); BTC long order expires Dec 29 21Z - re-place only if BTC > 49.6k. Polymarket 52.5k-Dec NO if ask < 0.78.",
+  "news": "CoinShares: ~$454M weekly crypto ETP outflows as Fed-cut hopes faded; holiday-thin books, Fed Jan hike priced ~0.89.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 131.241342,
+ "cash_usd": 131.241382,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -307,20 +265,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 0.091477,
+ "other_value_usd": 0.045739,
  "predictions": [
   {
    "market": "7967460",
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
    "entry": 0.77,
-   "mark": 0.006,
+   "mark": 0.003,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "shares": 15.2462,
    "cost": 12.0903,
-   "value": 0.0915,
-   "pnl": -11.9988,
+   "value": 0.0457,
+   "pnl": -12.0445,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
   }
  ],
