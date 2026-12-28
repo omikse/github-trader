@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T21:00:15Z",
+ "updated": "2026-12-28T21:08:15Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 1025.54,
- "return_pct": -3.74,
+ "equity_pln": 1025.5,
+ "return_pct": -3.75,
  "max_drawdown_pct": 13.94,
  "control_pln": 1313.6,
  "control_trades": 29,
- "hodl_pln": 612.46,
+ "hodl_pln": 613.45,
  "spx_pln": 1017.56,
  "positions": [],
  "closed_trades": [
@@ -684,7 +684,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 238.962402,
+ "cash_usd": 238.962512,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -724,20 +724,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 8.554393,
+ "other_value_usd": 8.545629,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.976,
+   "mark": 0.975,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.5544,
-   "pnl": 0.965,
+   "value": 8.5456,
+   "pnl": 0.9562,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   }
  ],
@@ -830,8 +830,8 @@
    "earned": 0.0117,
    "fees": 0.1858,
    "net_if_closed_now": -0.3599,
-   "funding_pct_per_hour": 0.01882,
-   "funding_apr_pct": 164.9,
+   "funding_pct_per_hour": 0.01836,
+   "funding_apr_pct": 160.9,
    "opened": 1798491135552,
    "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
   }
