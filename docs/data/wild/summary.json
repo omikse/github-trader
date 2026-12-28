@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28T11:38:14Z",
+ "updated": "2026-12-28T16:20:36Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 543.55,
- "return_pct": -45.44,
+ "equity_pln": 543.66,
+ "return_pct": -45.43,
  "max_drawdown_pct": 47.03,
- "control_pln": 995.26,
- "control_trades": 4,
- "hodl_pln": 1075.56,
- "spx_pln": 1028.74,
+ "control_pln": 974.83,
+ "control_trades": 5,
+ "hodl_pln": 1076.33,
+ "spx_pln": 1023.66,
  "positions": [],
  "closed_trades": [
   {
@@ -236,17 +236,12 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 131.127493,
+ "cash_usd": 131.184856,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
-  "equity": 237.88632606906336,
-  "pos": {
-   "side": "short",
-   "entry": 48532.021850000005,
-   "qty": 0.008656987089376952,
-   "stop": 48782.07321613701
-  }
+  "equity": 235.27809741971888,
+  "pos": null
  },
  "pairs": {
   "BTCUSDT": "XBTUSD",
@@ -281,20 +276,20 @@
   }
  ],
  "balance_warning": false,
- "other_value_usd": 0.060985,
+ "other_value_usd": 0.030492,
  "predictions": [
   {
    "market": "7967460",
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
    "entry": 0.77,
-   "mark": 0.004,
+   "mark": 0.002,
    "end": "2026-12-27T12:00:00Z",
    "opened": 1798248143575,
    "shares": 15.2462,
    "cost": 12.0903,
-   "value": 0.061,
-   "pnl": -12.0293,
+   "value": 0.0305,
+   "pnl": -12.0598,
    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
   }
  ],
@@ -480,11 +475,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 0.8872,
+   "earned": 0.9429,
    "fees": 0.1729,
-   "net_if_closed_now": 0.5413,
-   "funding_pct_per_hour": 0.01778,
-   "funding_apr_pct": 155.8,
+   "net_if_closed_now": 0.5971,
+   "funding_pct_per_hour": 0.01934,
+   "funding_apr_pct": 169.4,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   }
@@ -519,8 +514,8 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": -0.62,
-  "interest": 0.69
+  "carry": -0.39,
+  "interest": 0.7
  },
  "cash_rate_pct": 4.101
 }
