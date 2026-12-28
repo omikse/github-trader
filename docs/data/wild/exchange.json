@@ -1,5 +1,5 @@
 {
- "cash": 131.21923300323746,
+ "cash": 131.21926745486647,
  "positions": {},
  "closed": [
   {
@@ -182,8 +182,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798485396338,
- "next_id": 55,
+ "last_ms": 1798485756395,
+ "next_id": 56,
  "orders": [
   {
    "id": "o52",
@@ -197,6 +197,19 @@
    "placed": 1798406515333,
    "expires": 1798579315333,
    "note": "Same box-breakout plan, refreshed. A trade through 51,650 (above the 51.35k box top and far above the latest 50,355 wick) clears the h4 EMA200 and squeezes trapped wick shorts toward 55k. Stop 49,900 is below the 50k round and about 3.4% under the trigger."
+  },
+  {
+   "id": "o55",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "qty": 0.11384599999999999,
+   "trigger": 1512,
+   "direction": "below",
+   "stop": 1568.0,
+   "tp": 1440.0,
+   "placed": 1798485756395,
+   "expires": 1798658556395,
+   "note": "Breakdown short: a trade below 1,512 takes out the 1,520.5 24h sweep low, the h4 EMA200 1,528 and the d1 EMA20 1,535, flipping ETH's daily trend back down while BTC bleeds under its h4 EMA200 after four rejections. Longs pay +10% APR funding; target the 1,435-1,460 Dec 19-23 closes. Stop 1,568 above the 1,563 4h high and h1 EMA50 1,561 (3.7%, ~4.7 h1 ATR). Placed on ETH because the BTC slot holds the box-top long order."
   }
  ],
  "order_events": [
@@ -685,6 +698,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.060352727682088894,
-  "interest": 0.16958284452440225
+  "interest": 0.16961729615342738
  }
 }
