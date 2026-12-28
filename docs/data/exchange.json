@@ -1,5 +1,5 @@
 {
- "cash": 239.13637980892352,
+ "cash": 238.95063844953017,
  "positions": {},
  "closed": [
   {
@@ -581,9 +581,23 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798491075610,
- "next_id": 155,
- "orders": [],
+ "last_ms": 1798491135552,
+ "next_id": 156,
+ "orders": [
+  {
+   "id": "o155",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "qty": 0.0021755999999999998,
+   "trigger": 48950,
+   "direction": "above",
+   "stop": 49750.0,
+   "tp": 47450.0,
+   "placed": 1798491135552,
+   "expires": 1798577535552,
+   "note": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -1496,7 +1510,16 @@
   "PAXGUSDT": 7.709854166667e-06,
   "EURUSDT": 0.0001881913375
  },
- "carry": {},
+ "carry": {
+  "EURUSDT": {
+   "notional": 61.92,
+   "opened": 1798491135552,
+   "earned": 0.0,
+   "fees": 0.18576,
+   "rate_at_open": 0.0001881913375,
+   "note": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
+  }
+ },
  "carry_closed": [
   {
    "id": "c20",
@@ -1666,7 +1689,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.8238195726438327,
-  "carry": -0.15473615131657956,
-  "interest": 1.707707386364427
+  "carry": -0.34049615131657957,
+  "interest": 1.7077260269710717
  }
 }
