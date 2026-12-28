@@ -1,5 +1,5 @@
 {
- "cash": 131.06078066295257,
+ "cash": 131.06082650078096,
  "positions": {},
  "closed": [
   {
@@ -182,8 +182,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798435338764,
- "next_id": 54,
+ "last_ms": 1798435818853,
+ "next_id": 55,
  "orders": [
   {
    "id": "o52",
@@ -500,19 +500,6 @@
   }
  ],
  "predictions": {
-  "7957375": {
-   "question": "Will Bitcoin dip to $44,000 December 21-27?",
-   "outcome": "Yes",
-   "shares": 29.854166666666668,
-   "entry": 0.24,
-   "cost": 7.8815,
-   "mark": 0.001,
-   "end": "2026-12-28T05:00:00Z",
-   "opened": 1798060931130,
-   "note": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of.",
-   "yes_bid": null,
-   "yes_ask": 0.001
-  },
   "7967460": {
    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
    "outcome": "Yes",
@@ -677,12 +664,27 @@
    "opened": 1798399315236,
    "why": "resolved loss",
    "reason": "BTC dip to 49,000 on Dec 27 Yes bid 0.23 -> NO ~0.77. Needs -2.2% from 50,115 in ~9.6h; realized holiday sigma ~1.2-1.45% over that horizon gives touch P ~0.08-0.13 (fat-tail ~0.12) -> NO fair ~0.88, ~11-pt edge. Lows since the ET day opened only 49,135 and BTC is trending up (h1 above EMA20)."
+  },
+  {
+   "id": "p54",
+   "market": "7957375",
+   "question": "Will Bitcoin dip to $44,000 December 21-27?",
+   "outcome": "Yes",
+   "shares": 29.854166666666668,
+   "entry": 0.24,
+   "exit": 0.0,
+   "cost": 7.8815,
+   "pnl": -7.8815,
+   "time": 1798435398569,
+   "opened": 1798060931130,
+   "why": "resolved loss",
+   "reason": "BTC dip 44k Dec 21-27 ask 0.25. Needs -6.4% in 4.3d with d1 bearish (below EMA20, -23% 30d, ETF outflows); same 6.6% horizon sigma -> touch P ~0.32-0.35. Strangle leg 2: pays on the break the futures chop kept stopping me out of."
   }
  ],
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.05142931079855416,
   "carry": -0.2140200815987932,
-  "interest": 0.16479785815639234
+  "interest": 0.16484369598477258
  }
 }
