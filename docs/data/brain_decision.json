@@ -1,11 +1,12 @@
 {
-  "id": "2026-12-29T16:52:00Z",
-  "decided_at": "2026-12-29T16:52:00Z",
+  "id": "2026-12-29T20:51:30Z",
+  "decided_at": "2026-12-29T20:51:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 48,150 grinding lower under h4 ema20 with two lower 4h highs (48,801, 48,585) since the 49.25k rejection; 16Z 4h close 48,239, 47.86k wick bought. d1 trend down, breadth flat/weak. Short thesis intact but not yet breaking 48k.",
+  "market_view": "20Z 4h candle closed 47,791 below 48,000 (low 47,684): third lower 4h high (49,248 > 48,801 > 48,585 > 48,288) and the grind finally broke lower. ETH 1,531 below h4 ema20, alts h1 RSI 30-38: breadth confirms down. Short is working; lock in profit and give it room toward 47k.",
   "news": "",
-  "watch_next": "20Z/00Z 4h closes: < 48,000 -> stop to 48,650; < 47,600 -> trail and consider pyramid. Close if 4h close > 49,250 or no close < 48,100 by 30 Dec 08Z. EUR funding persistence.",
+  "watch_next": "4h close < 47,600 -> trail stop behind 4h highs (~48,300) and consider a pyramid short on a retest of 47,650-47,800; 4h close back > 48,600 -> stopped/close. EUR carry funding 34.5% APR: close if < 30%.",
   "actions": [
-    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 49000, "take_profit": 47450, "reason": "Two lower 4h highs (48,801, 48,585) since the 49,248 rejection; stop 49,000 sits ~200 above the 48,801 lower-high, cutting risk to ~breakeven while keeping room for holiday wicks."}
+    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 48650, "take_profit": 47080,
+      "reason": "Plan rule fired: 4h close < 48,000 -> stop to 48,650, above the 48,585 lower-high (locks ~+0.6 USD). TP extended 47,450 -> 47,080 (just above 47k round number / 47,300 failure line) to let the winner run with d1 trend down and breadth weak."}
   ]
 }
