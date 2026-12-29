@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T07:53:12Z",
+ "updated": "2026-12-29T08:01:12Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 1029.1,
- "return_pct": -3.41,
+ "equity_pln": 1030.99,
+ "return_pct": -3.23,
  "max_drawdown_pct": 13.94,
  "control_pln": 1313.6,
  "control_trades": 29,
- "hodl_pln": 612.4,
+ "hodl_pln": 610.35,
  "spx_pln": 1018.96,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0021755999999999998,
    "entry": 48935.315,
-   "mark": 48622.6,
-   "upnl": 0.6803427540000082,
+   "mark": 48459.5,
+   "upnl": 1.035183114000005,
    "stop": 49480.0,
    "tp": 47450.0,
    "liq": null,
    "leverage": null,
    "opened": 1798500600000,
    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-   "upnl_pln": 2.82
+   "upnl_pln": 4.29
   }
  ],
  "closed_trades": [
@@ -670,7 +670,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 239.037415,
+ "cash_usd": 239.048349,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -801,11 +801,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 61.92,
-   "earned": 0.1324,
+   "earned": 0.1438,
    "fees": 0.1858,
-   "net_if_closed_now": -0.2392,
-   "funding_pct_per_hour": 0.01891,
-   "funding_apr_pct": 165.6,
+   "net_if_closed_now": -0.2277,
+   "funding_pct_per_hour": 0.01855,
+   "funding_apr_pct": 162.5,
    "opened": 1798491135552,
    "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
   }
@@ -892,7 +892,7 @@
  ],
  "income_pln": {
   "funding": 3.43,
-  "carry": -0.86,
+  "carry": -0.81,
   "interest": 7.11
  },
  "cash_rate_pct": 4.101
