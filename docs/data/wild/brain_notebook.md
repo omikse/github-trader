@@ -1,17 +1,17 @@
-# Notebook (updated 2026-12-29T21:25:00Z)
+# Notebook (updated 2026-12-29T23:25:00Z)
 
 ## Big picture
-Engine fresh (21:10Z input). BTC 48,029 (h1 RSI 40, -1.2% 24h), bounced off new 24h low 47,684 (21Z), under h1 EMA200 48.12k and h4 EMA50 48.26k (both lost), below h4/d1 EMA20 48.66k; h4 EMA200 49.81k caps; d1 EMA50 54.7k, 30d -20%. Daily bear, lower lows each h4 candle today. Holiday-thin. Funding ~flat.
+Engine fresh (23:10Z input). BTC 48,109 (h1 RSI 43, -1.75% 24h), 20Z h4 printed new low 47,684 then bounced; sits ON h1 EMA200 48.18k, under h1 EMA20 48.25k / h4 EMA20 48.6k; h4 EMA50 48.25k just overhead; h4 EMA200 49.75k caps; d1 EMA50 54.7k, 30d -20%. Daily bear, holiday-thin. Funding ~flat.
 ETH 1,537 (low 1,523), h4 EMA200 1,524.6 next support. Leadership gone.
-Alts: NEAR 2.273 (+5.7%) and WIF 0.115 (+6.8%, h1 RSI 76) strong; XRP 0.749 weak (h4 RSI 33); PAXG 3,522 oversold (h1 RSI 19).
-Funding: XRP +31%, NEAR +28%, PEPE +24%, BONK +21%, WIF +18%, EUR +120% (carry).
+Alts: NEAR 2.297 (+4.2%, near 2.30 trigger) and WIF 0.1201 (+9.8%, h1 RSI 85 blow-off, at 24h high) strong; 
+Funding: NEAR +23%, WIF +16%, EUR +111% (carry).
 BTC levels: overhead 48.3k, 48.7k, 49.25k, 49.8k. Support 47.68k (today), 47.65k sweep low (short trigger 47.4k), 46.4k / 45.0k.
 Realized BTC vol: 14d 2.6%/day, 30d 4.7%/day -> demand bigger edge on touch markets.
 Mind-changers: BTC h4 close > 48.8k = breakdown thesis weakens. BTC < 47,600 = bears in control.
-News (21:20Z): nothing new; "worst year since 2022" year-end narrative, BTC/ETH ETF outflows vs XRP/SOL inflows. Fed Jan hike ~0.87. Thin books until Jan 2.
+News (23:20Z): nothing new; "worst year since 2022" year-end narrative, BTC/ETH ETF outflows vs XRP/SOL inflows. Fed Jan hike ~0.87. Thin books until Jan 2.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $131.49 (546 PLN, -45.3%), peak $248. Futures 2W/11L (chop/wick whipsaws); predictions 6/11, net -$18 -> only genuine 10-pt mispricings.
+1,000 PLN -> 3,000 PLN. Equity $131.51 (546 PLN, -45.3%), peak $248. Futures 2W/11L (chop/wick whipsaws); predictions 6/11, net -$18 -> only genuine 10-pt mispricings.
 Futures: ONLY breaks of the range, triggers beyond the LATEST wick extreme AND the round number, stops beyond opposite noise (>= 3.5 h1 ATR); risk 5%, one bet per idea. Pyramid only once the first leg is risk-free. Trail winners.
 ENGINE: one resting order per coin. To bracket both sides, use two different coins (BTC long box-top / ETH short breakdown).
 Polymarket: 10-pt edges only (after fees); touch model, realized daily sigma ~2.5%.
@@ -19,14 +19,15 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 
 ## Active plans
 - BTC SHORT ENTRY ORDER trigger 47,400, stop 49,300, TP 45,100, risk 5%, expires Dec 31 ~05Z. Breakdown below the 47.65k sweep low and today's 47.86k low. Now the ONLY directional bet (ETH long cancelled 17:22Z). Cancel unfilled if BTC h4 closes > 49,300 (thesis dead). If filled: stop to 48,300 once < 46,400; to 47,300 once < 45,700. Exit if h4 closes > 48,500 after fill.
-- EUR CARRY $57.64, funding +120% APR, net if closed +$0.90: hold while >50%.
+- EUR CARRY $57.64, funding +111% APR, net if closed +$0.92: hold while >50%.
 
 ## Watchlist
 - BTC long only on h4 close > 50.1k (above h4 EMA200), stop >= 3.5 h1 ATR.
 - ETH re-long only on h4 close back > 1,585 (24h high).
-- NEAR relative-strength long: only if h4 closes > 2.30 with BTC holding 48k (watch, not yet).
+- NEAR relative-strength long: only if h4 closes > 2.32 (above 2.312 24h wick) with BTC holding 48k (watch, not yet).
+- WIF blow-off fade (h1 RSI 85, +10%): short only after an h1 close back < 0.1134 (4h open) with BTC weak; no top-picking.
 - Crowded-long alts (LTC/WIF/NEAR +24-28% funding, h4 RSI weak): short only on a break of their 24h low WITH BTC < 47.6k.
-- Polymarket 21:20Z (2.3 days left, BTC 48.03k): dip-47.5k YES ask 0.79 vs fair ~0.77 (pass); dip-45k NO ask 0.82 vs fair ~0.88 (pass, > 0.78 rule). Rule: dip-45k NO only if ask <= 0.78 with BTC >= 48k; reach-52.5k NO ask 0.91 vs fair ~0.94 (pass); Fed Jan hike 0.87 (fair ~0.88); OpenAI best model 0.87 (no edge). Frank Ocean song-2026 YES 0.13: he posted a song on Instagram Dec 27 but rules need streaming/download availability by Dec 31 and it is not on Spotify; fair ~0.12-0.15, pass unless it hits streaming platforms. Look for Jan 2027 BTC strikes once listed.
+- Polymarket 23:20Z (2.2 days left, BTC 48.11k): dip-47.5k YES ask 0.72 vs fair ~0.73 (pass); dip-45k NO ask 0.85 vs fair ~0.91 (pass, > 0.78 rule); reach-52.5k NO ask 0.95 (no edge). Rule: dip-45k NO only if ask <= 0.78 with BTC >= 48k; Fed Jan hike 0.87 (fair ~0.88); OpenAI best model 0.87 (no edge). Frank Ocean song-2026 YES 0.16: he posted a song on Instagram Dec 27 but rules need streaming/download availability by Dec 31 and it is not on Spotify; fair ~0.12-0.15, pass unless it hits streaming platforms. Look for Jan 2027 BTC strikes once listed.
 
 ## Lessons
 - Engine allows ONE resting order per coin: the Dec 28 03Z BTC short order was rejected because the BTC long order existed, and BTC then swept to 47,647. Bracket with two coins, or check the result field.
@@ -44,13 +45,9 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8.
 
 ## Session log
+- 2026-12-29T23:25:00Z | equity $131.51 (546 PLN) | No change: BTC bounced 47.68k -> 48.11k, mid-range under h4 EMA50; BTC 47,400 breakdown short + EUR carry 111% held. WIF blow-off/NEAR 2.30 on watch only. No 10-pt Polymarket edge.
 - 2026-12-29T21:25:00Z | equity $131.50 (546 PLN) | No change: BTC swept 47.68k then bounced to 48.03k, still above 47.65k sweep low; BTC 47,400 breakdown short + EUR carry 120% held. Frank Ocean market checked (Instagram-only song, rules need streaming): no edge.
 - 2026-12-29T19:22:00Z | equity $131.49 (546 PLN) | No change: BTC 47.86k printed new 47.73k low, above 47.65k sweep low; BTC 47,400 breakdown short order + EUR carry 144% held. No 10-pt Polymarket edge, no catalyst.
 - 2026-12-29T17:22:00Z | equity $131.47 (546 PLN) | Cancelled ETH 1,602 long: 16Z h4 closed 1,542.99 < 1,545 cancel line (plan). BTC 47,400 breakdown short + EUR carry 163% held. BTC 48.08k near new 47.86k low. No 10-pt Polymarket edge.
 - 2026-12-29T15:23:00Z | equity $131.42 (546 PLN) | No change: input 2h stale (engine stall since 13:22Z handover). Last seen BTC 48.22k on 24h low, ETH 1,548 above 1,545 cancel line. ETH 1,602 long + BTC 47,400 short + EUR carry 176% held. Dip-45k NO ask 0.81 > 0.78 rule, passed.
 - 2026-12-29T13:21:16Z | equity $131.42 (546 PLN) | No change: BTC 48.31k coiling on h4 EMA50/24h low, ETH 12Z h4 close 1,547 held the 1,545 cancel line. ETH 1,602 long + BTC 47,400 short + EUR carry 176% held. No 10-pt Polymarket edge (dip-45k NO 0.82 vs fair ~0.90 < rule), no catalyst.
-- 2026-12-29T11:22:00Z | equity $131.40 (546 PLN) | No change: BTC 48.21k rolling over toward 48.07k/47.65k, ETH 1,546 at the 1,545 cancel line (no h4 close below yet). ETH 1,602 long + BTC 47,400 short + EUR carry 160% held. Dip-45k NO 0.81 re-priced: <10-pt edge, passed.
-- 2026-12-29T09:22:00Z | equity $131.38 (544 PLN) | No change: BTC 48.72k faded to h4/d1 EMA20, ETH 1,560 rejected at 1,585 but above 1,545 cancel line. ETH 1,602 long + BTC 47,400 short brackets and EUR carry 167% held. No 10-pt Polymarket edge, no news catalyst.
-- 2026-12-29T07:23:00Z | equity $131.35 (544 PLN) | No change: input 60 min old (engine stall?); BTC 49.0k stalled under 49.25k, ETH 1,575 paused below 1,585. ETH 1,602 long + BTC 47,400 short brackets and EUR carry 177% held. No 10-pt Polymarket edge, no news catalyst.
-- 2026-12-29T05:21:01Z | equity $131.33 (544 PLN) | ETH h4 closed 1,581 > 1,580: cancelled ETH 1,512 short + BTC 51.65k long; placed ETH long 1,602 (stop 1,556, TP 1,680, 5%) and BTC breakdown short 47,400 (stop 49,300, TP 45,100, 5%). EUR carry 176% held. No 10-pt Polymarket edge.
-- 2026-12-29T03:22:00Z | equity $131.31 (544 PLN) | No change: BTC 48.85k stalled under 49.23k, mid-box; ETH 1,575 below the 1,580 cancel line. BTC 51.65k long + ETH 1,512 short orders + EUR carry 173% held. No 10-pt Polymarket edge.
