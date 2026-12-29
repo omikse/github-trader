@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T02:27:24Z",
+ "updated": "2026-12-29T02:35:24Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 1027.03,
- "return_pct": -3.6,
+ "equity_pln": 1025.03,
+ "return_pct": -3.79,
  "max_drawdown_pct": 13.94,
  "control_pln": 1313.6,
  "control_trades": 29,
- "hodl_pln": 614.63,
+ "hodl_pln": 617.48,
  "spx_pln": 1018.96,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0021755999999999998,
    "entry": 48935.315,
-   "mark": 48800.1,
-   "upnl": 0.2941737540000082,
+   "mark": 49025.9,
+   "upnl": -0.19707672599999806,
    "stop": 49600.0,
    "tp": 47450.0,
    "liq": null,
    "leverage": null,
    "opened": 1798500600000,
    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-   "upnl_pln": 1.22
+   "upnl_pln": -0.82
   }
  ],
  "closed_trades": [
@@ -681,7 +681,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 238.967412,
+ "cash_usd": 238.967509,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -709,20 +709,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 8.615747,
+ "other_value_usd": 8.624511,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.983,
+   "mark": 0.984,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.6157,
-   "pnl": 1.0264,
+   "value": 8.6245,
+   "pnl": 1.0351,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   }
  ],
