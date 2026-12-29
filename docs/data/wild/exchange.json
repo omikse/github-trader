@@ -1,5 +1,5 @@
 {
- "cash": 131.33451703854084,
+ "cash": 131.3345630147798,
  "positions": {},
  "closed": [
   {
@@ -182,34 +182,34 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798521215267,
- "next_id": 57,
+ "last_ms": 1798521695017,
+ "next_id": 59,
  "orders": [
   {
-   "id": "o52",
-   "symbol": "BTCUSDT",
+   "id": "o57",
+   "symbol": "ETHUSDT",
    "side": "long",
-   "qty": 0.0039634,
-   "trigger": 51650,
+   "qty": 0.137487,
+   "trigger": 1602,
    "direction": "above",
-   "stop": 49900.0,
-   "tp": 55000.0,
-   "placed": 1798406515333,
-   "expires": 1798579315333,
-   "note": "Same box-breakout plan, refreshed. A trade through 51,650 (above the 51.35k box top and far above the latest 50,355 wick) clears the h4 EMA200 and squeezes trapped wick shorts toward 55k. Stop 49,900 is below the 50k round and about 3.4% under the trigger."
+   "stop": 1556.0,
+   "tp": 1680.0,
+   "placed": 1798521695017,
+   "expires": 1798694495017,
+   "note": "ETH relative-strength breakout: a trade above 1,602 clears the 1,585.6 24h high, the 1,587.9 Dec 25 top daily close and the 1,600 round number after an h4 close above 1,580, with ETH above h4 EMA20/50/200 (1,566/1,548/1,527) and funding only +10% APR. Room to d1 EMA50 1,672. Stop 1,556 = 3.8 h1 ATR, below h4 EMA20 and h1 EMA50."
   },
   {
-   "id": "o55",
-   "symbol": "ETHUSDT",
+   "id": "o58",
+   "symbol": "BTCUSDT",
    "side": "short",
-   "qty": 0.11384599999999999,
-   "trigger": 1512,
+   "qty": 0.0033637999999999997,
+   "trigger": 47400,
    "direction": "below",
-   "stop": 1568.0,
-   "tp": 1440.0,
-   "placed": 1798485756395,
-   "expires": 1798658556395,
-   "note": "Breakdown short: a trade below 1,512 takes out the 1,520.5 24h sweep low, the h4 EMA200 1,528 and the d1 EMA20 1,535, flipping ETH's daily trend back down while BTC bleeds under its h4 EMA200 after four rejections. Longs pay +10% APR funding; target the 1,435-1,460 Dec 19-23 closes. Stop 1,568 above the 1,563 4h high and h1 EMA50 1,561 (3.7%, ~4.7 h1 ATR). Placed on ETH because the BTC slot holds the box-top long order."
+   "stop": 49300.0,
+   "tp": 45100.0,
+   "placed": 1798521695017,
+   "expires": 1798694495017,
+   "note": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high."
   }
  ],
  "order_events": [
@@ -455,6 +455,24 @@
    "trigger": 1512,
    "time": 1798428138931,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o55",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 1512,
+   "time": 1798521695017,
+   "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o52",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 51650,
+   "time": 1798521695017,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -699,6 +717,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": 0.05150133948891099,
-  "interest": 0.1730128126571447
+  "interest": 0.17305878889610046
  }
 }
