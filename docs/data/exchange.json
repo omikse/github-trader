@@ -1,6 +1,18 @@
 {
- "cash": 238.9751255824037,
- "positions": {},
+ "cash": 238.9421469276903,
+ "positions": {
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.0021755999999999998,
+   "entry": 48935.315,
+   "stop": 49750.0,
+   "tp": 47450.0,
+   "opened": 1798500600000,
+   "entry_fee": 0.058555019222700004,
+   "mark": 48980.6,
+   "note": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses."
+  }
+ },
  "closed": [
   {
    "id": "t5",
@@ -581,23 +593,9 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798497495269,
+ "last_ms": 1798505123809,
  "next_id": 156,
- "orders": [
-  {
-   "id": "o155",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0021755999999999998,
-   "trigger": 48950,
-   "direction": "above",
-   "stop": 49750.0,
-   "tp": 47450.0,
-   "placed": 1798491135552,
-   "expires": 1798577535552,
-   "note": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -1489,32 +1487,41 @@
    "trigger": 49450,
    "time": 1798378380000,
    "detail": "filled at 49464.8"
+  },
+  {
+   "id": "o155",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "filled",
+   "trigger": 48950,
+   "time": 1798500600000,
+   "detail": "filled at 48935.3"
   }
  ],
  "funding_rates": {
-  "BTCUSDT": 4.7376875e-06,
-  "ETHUSDT": 1.8345170833333e-05,
-  "SOLUSDT": 1.9663025e-05,
-  "XRPUSDT": -1.035116666667e-06,
-  "DOGEUSDT": 3.532875e-07,
-  "ADAUSDT": -1.0420025e-05,
-  "AVAXUSDT": 3.8803875e-06,
-  "LINKUSDT": 1.3969679166667e-05,
-  "SUIUSDT": -1.8214425e-05,
-  "PEPEUSDT": -2.06046875e-05,
-  "WIFUSDT": -7.745275e-06,
-  "BONKUSDT": 2.9258875e-05,
-  "LTCUSDT": 7.039704166667e-06,
-  "DOTUSDT": -2.2080858333333e-05,
-  "NEARUSDT": 1.5355175e-05,
-  "PAXGUSDT": 1.0209370833333e-05,
-  "EURUSDT": 0.0001767763
+  "BTCUSDT": -6.23266666667e-07,
+  "ETHUSDT": 7.365966666667e-06,
+  "SOLUSDT": 1.399708333333e-06,
+  "XRPUSDT": -2.644008333333e-06,
+  "DOGEUSDT": 3.537233333333e-06,
+  "ADAUSDT": 4.028929166667e-06,
+  "AVAXUSDT": 4.545125e-06,
+  "LINKUSDT": -7.179458333333e-06,
+  "SUIUSDT": -5.36365e-06,
+  "PEPEUSDT": -1.4585508333333e-05,
+  "WIFUSDT": 2.0657229166667e-05,
+  "BONKUSDT": 8.129304166667e-06,
+  "LTCUSDT": 1.62888875e-05,
+  "DOTUSDT": -1.14593625e-05,
+  "NEARUSDT": 2.5325675e-05,
+  "PAXGUSDT": 7.197408333333e-06,
+  "EURUSDT": 0.000194590208333333
  },
  "carry": {
   "EURUSDT": {
    "notional": 61.92,
    "opened": 1798491135552,
-   "earned": 0.02302290683399998,
+   "earned": 0.047120958233999935,
    "fees": 0.18576,
    "rate_at_open": 0.0001881913375,
    "note": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
@@ -1601,12 +1608,12 @@
    "shares": 8.764747356051704,
    "entry": 0.851,
    "cost": 7.58939473560517,
-   "mark": 0.975,
+   "mark": 0.985,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "note": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k).",
-   "yes_bid": 0.02,
-   "yes_ask": 0.025
+   "yes_bid": 0.014,
+   "yes_ask": 0.015
   }
  },
  "pred_closed": [
@@ -1688,8 +1695,8 @@
  ],
  "cash_rate": 0.04101,
  "income": {
-  "funding": 0.8238195726438327,
-  "carry": -0.31747324448257963,
-  "interest": 1.7091902530107401
+  "funding": 0.8237531725237277,
+  "carry": -0.29337519308257964,
+  "interest": 1.7107349662401312
  }
 }
