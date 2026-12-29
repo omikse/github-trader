@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T20:43:35Z",
+ "updated": "2026-12-29T20:51:35Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1538,
- "equity_pln": 1038.79,
- "return_pct": -2.74,
+ "equity_pln": 1038.92,
+ "return_pct": -2.73,
  "max_drawdown_pct": 13.94,
  "control_pln": 1316.93,
  "control_trades": 29,
- "hodl_pln": 604.92,
+ "hodl_pln": 604.76,
  "spx_pln": 1018.12,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0021755999999999998,
    "entry": 48935.315,
-   "mark": 47909.3,
-   "upnl": 2.2321982339999984,
-   "stop": 49000.0,
-   "tp": 47450.0,
+   "mark": 47894.8,
+   "upnl": 2.2637444339999986,
+   "stop": 48650.0,
+   "tp": 47080.0,
    "liq": null,
    "leverage": null,
    "opened": 1798500600000,
    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-   "upnl_pln": 9.27
+   "upnl_pln": 9.4
   }
  ],
  "closed_trades": [
@@ -645,32 +645,32 @@
  ],
  "trade_count": 44,
  "win_rate_pct": 29.5,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-29T16:51:35Z",
+  "time": "2026-12-29T20:51:35Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-29T16:52:00Z",
+  "decided_at": "2026-12-29T20:51:30Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 249.47,
-  "equity_pln": 1036.26,
+  "equity_usd": 250.11,
+  "equity_pln": 1038.92,
   "events": [],
-  "market_view": "BTC 48,150 grinding lower under h4 ema20 with two lower 4h highs (48,801, 48,585) since the 49.25k rejection; 16Z 4h close 48,239, 47.86k wick bought. d1 trend down, breadth flat/weak. Short thesis intact but not yet breaking 48k.",
-  "watch_next": "20Z/00Z 4h closes: < 48,000 -> stop to 48,650; < 47,600 -> trail and consider pyramid. Close if 4h close > 49,250 or no close < 48,100 by 30 Dec 08Z. EUR funding persistence.",
+  "market_view": "20Z 4h candle closed 47,791 below 48,000 (low 47,684): third lower 4h high (49,248 > 48,801 > 48,585 > 48,288) and the grind finally broke lower. ETH 1,531 below h4 ema20, alts h1 RSI 30-38: breadth confirms down. Short is working; lock in profit and give it room toward 47k.",
+  "watch_next": "4h close < 47,600 -> trail stop behind 4h highs (~48,300) and consider a pyramid short on a retest of 47,650-47,800; 4h close back > 48,600 -> stopped/close. EUR carry funding 34.5% APR: close if < 30%.",
   "news": "",
   "actions": [
    {
     "type": "move_stop",
     "symbol": "BTCUSDT",
-    "stop": 49000,
-    "take_profit": 47450,
-    "reason": "Two lower 4h highs (48,801, 48,585) since the 49,248 rejection; stop 49,000 sits ~200 above the 48,801 lower-high, cutting risk to ~breakeven while keeping room for holiday wicks.",
+    "stop": 48650,
+    "take_profit": 47080,
+    "reason": "Plan rule fired: 4h close < 48,000 -> stop to 48,650, above the 48,585 lower-high (locks ~+0.6 USD). TP extended 47,450 -> 47,080 (just above 47k round number / 47,300 failure line) to let the winner run with d1 trend down and breadth weak.",
     "result": "done",
-    "detail": "stop 49000.0, target 47450.0"
+    "detail": "stop 48650.0, target 47080.0"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 239.18045,
+ "cash_usd": 239.180548,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
