@@ -1,8 +1,8 @@
-# Notebook (updated 2026-12-29T12:55:00Z)
+# Notebook (updated 2026-12-29T16:52:00Z)
 
 ## Big picture
-- Input 12:40Z (fresh). BTC 48,326. 12Z 4h candle closed 48,235 (h 48,801 l 48,127): follow-through after the 08Z rejection at 49.25k (3 failed pushes 49.1-49.25k). h4 ema20 48,748 above price, ema50 48,279 = price at it; ema200 49,874; d1 ema50 54,745 = daily trend down. h1 RSI 41, below h1 ema20/50.
-- Breadth mixed/flat: ETH 1,549 (fell back from 1,586), NEAR +5% (funding 35%), XRP/DOGE weak. PAXG 3,567.
+- Input 16:45Z (fresh). BTC 48,147. 16Z 4h candle closed 48,239 (h 48,585 l 47,856): lower high, wick into 47.86k bought back. 12Z close 48,235. Two lower 4h highs since 49.25k rejection (48,801, 48,585). h4 ema20 48,683 above price, ema50 48,271 = price at it; ema200 49,812; d1 ema50 54,738 = daily trend down. h1 RSI 38.
+- Breadth flat/weak: ETH 1,542 (below h4 ema20 1,558), LTC funding 43%, DOT -39%. PAXG 3,536.
 - Range 47,650-49,900. Resistance 48,800, 49,250, 49,900. Support 48,130, 47,650, 47,300.
 - Change my mind: 4h close > 49,250 with ETH > 1,580 -> short thesis dead. 4h close < 47,600 -> leg toward 46k.
 - Events: holiday-thin liquidity to year end. Fed Jan hike priced ~0.87.
@@ -13,9 +13,9 @@
 - 4 perp losses in a row: only A setups; current short is at 0.75% risk.
 
 ## Active plans
-- BTC short (filled 28 Dec 23:30Z @ 48,935): stop 49,400 (moved 12:55Z from 49,480; ~150 above the 49,248 rejection high), TP 47,450. Thesis: d1 downtrend + 4h breakdown + weak breadth; 08Z 4h rejection candle confirmed the retest failed for bulls. Manage: 4h close < 48,000 -> stop to ~49,000; 4h close < 47,600 -> trail behind 4h highs, consider pyramid. Close if a 4h close > 49,250 or ETH 4h close > 1,590 (rejection negated). Time limit 30 Dec 08:00Z: if no 4h close below 48,100 by then, close (12Z close 48,235 = close but not yet).
-- EUR carry (opened 28 Dec ~21Z): 25% of equity (62 notional), funding now 120% APR (was 170%), earned 0.19 vs fees 0.19 so far; break-even ~1.5 days total. Close if funding < 30% APR or negative, or capital needed.
-- Theme "BTC not crashing": 40k-Dec NO 3% (mark 0.985) - hold to resolution 1 Jan.
+- BTC short (filled 28 Dec 23:30Z @ 48,935): stop 49,000 (moved 16:52Z from 49,400; ~200 above the 48,801 lower-high, now near breakeven), TP 47,450. Thesis: d1 downtrend + 4h breakdown + weak breadth; 08Z 4h rejection candle confirmed the retest failed for bulls. Manage: 4h close < 48,000 -> stop to ~48,650 (above 48,585 high); 4h close < 47,600 -> trail behind 4h highs, consider pyramid. Close if a 4h close > 49,250 or ETH 4h close > 1,590 (rejection negated). Time limit 30 Dec 08:00Z: if no 4h close below 48,100 by then, close (12Z 48,235, 16Z 48,239 = grinding, not breaking; 47.86k wick bought).
+- EUR carry (opened 28 Dec ~21Z): 25% of equity (62 notional), funding 175% APR, earned 0.24 vs fees 0.19 so far; break-even ~1.5 days total. Close if funding < 30% APR or negative, or capital needed.
+- Theme "BTC not crashing": 40k-Dec NO 3% (mark 0.99) - hold to resolution 1 Jan.
 
 ## Watchlist
 - Breakdown failure long: only if 4h close > 50,500 + ETH > 1,610 + alt breadth.
@@ -40,10 +40,11 @@
 - Touch: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.983 (Yes ask 0.017). Needs -17% in 2.7 days; fair Yes ~0.01. Hold; re-estimate on daily close < 43,000. Resolves 1 Jan 05:00Z.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.99 (Yes ask 0.01). Needs -17% in 2.5 days; fair Yes ~0.01. Hold; re-estimate on daily close < 43,000. Resolves 1 Jan 05:00Z.
 - Closed: 42k Dec21-27 NO won +0.61. BTC dip-48k YES sold (-1.8). BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2026-12-29T16:52:00Z | eq 249.51 (1,036 PLN) | 16Z 4h close 48,239, lower high 48,585; BTC short +1.70, stop 49,400->49,000 (~breakeven). EUR carry (175% APR) + 40k NO (0.99) held. Pred markets: no edge.
 - 2026-12-29T12:55:00Z | eq 249.04 (1,034 PLN) | 12Z 4h close 48,235 follow-through; BTC short +1.33, stop 49,480->49,400. EUR carry (120% APR) + 40k NO (0.983) held. No new trades.
 - 2026-12-29T08:53:00Z | eq 248.00 (1,028 PLN) | 08Z 4h candle rejected 49.25k (c 48,461); BTC short +0.35, hold, stop 49,480, time limit -> 30 Dec 08Z. EUR carry (162% APR) + 40k NO (mark 0.981) held.
 - 2026-12-29T04:52:00Z | eq 247.26 (1,024 PLN) | BTC short stalling at 49.1k (-0.37); stop 49,600->49,480, scratch rule set for 08Z close. EUR carry (179% APR) + 40k NO held.
@@ -53,4 +54,3 @@
 - 2026-12-27T20:51:30Z | eq 249.75 | hold long, stop 48,750->49,080.
 - 2026-12-27T16:52:00Z | eq 249.59 | BTC limit filled 49,465; stop to 48,750.
 - 2026-12-27T08:55:00Z | eq 248.68 | resting retest long limit 49,450, 1%.
-- 2026-12-27T04:52:00Z | eq 248.61 | stand aside.
