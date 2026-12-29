@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T12:51:13Z",
+ "updated": "2026-12-29T12:52:12Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1538,
- "equity_pln": 1034.36,
- "return_pct": -3.16,
+ "equity_pln": 1034.22,
+ "return_pct": -3.17,
  "max_drawdown_pct": 13.94,
  "control_pln": 1316.93,
  "control_trades": 29,
- "hodl_pln": 610.32,
+ "hodl_pln": 610.51,
  "spx_pln": 1021.54,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0021755999999999998,
    "entry": 48935.315,
-   "mark": 48335.0,
-   "upnl": 1.306045314000005,
-   "stop": 49480.0,
+   "mark": 48349.9,
+   "upnl": 1.2736288740000017,
+   "stop": 49400.0,
    "tp": 47450.0,
    "liq": null,
    "leverage": null,
    "opened": 1798500600000,
    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-   "upnl_pln": 5.43
+   "upnl_pln": 5.29
   }
  ],
  "closed_trades": [
@@ -645,22 +645,32 @@
  ],
  "trade_count": 44,
  "win_rate_pct": 29.5,
- "brain_calls_today": 3,
+ "brain_calls_today": 4,
  "last_decision": {
-  "time": "2026-12-29T08:51:12Z",
+  "time": "2026-12-29T12:52:12Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-29T08:53:00Z",
+  "decided_at": "2026-12-29T12:55:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 248.15,
-  "equity_pln": 1028.17,
+  "equity_usd": 248.98,
+  "equity_pln": 1034.22,
   "events": [],
-  "market_view": "BTC's 08Z 4h candle rejected 49.25k for the third time and closed 48,461 with a big upper wick; now bouncing to 48.8k under h4 ema20 with the daily trend still down. Short thesis intact, slightly in profit.",
-  "watch_next": "4h close < 48,000 -> stop to ~49,000; 4h close > 49,250 or ETH > 1,590 -> scratch. EUR funding stays > 30% APR.",
+  "market_view": "BTC 48,326: the 12Z 4h candle closed 48,235, following through on the 08Z rejection at 49.25k. Daily trend down (d1 ema50 54.7k), price under h4 ema20 and testing h4 ema50 48.28k; breadth flat. Short thesis on track, range support 48.13k/47.65k next.",
+  "watch_next": "4h close below 48,100 (then stop to ~49,000, trail toward 47,450 TP); any 4h close > 49,250 or ETH > 1,590 kills the short. Time limit 30 Dec 08Z. EUR funding staying > 30% APR.",
   "news": "",
-  "actions": []
+  "actions": [
+   {
+    "type": "move_stop",
+    "symbol": "BTCUSDT",
+    "stop": 49400,
+    "take_profit": 47450,
+    "reason": "Reduce risk: 08Z rejection high 49,248 + ~150 buffer; a move back above it negates the short anyway.",
+    "result": "done",
+    "detail": "stop 49400.0, target 47450.0"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 239.093423,
+ "cash_usd": 239.093435,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
