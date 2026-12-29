@@ -193,7 +193,7 @@
    "reason": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf."
   }
  ],
- "last_closed_check_ms": 1798521695017,
+ "last_closed_check_ms": 1798522174886,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -221,12 +221,35 @@
   "o45:filled",
   "o46:cancelled",
   "o48:cancelled",
-  "o51:cancelled"
+  "o51:cancelled",
+  "o55:cancelled",
+  "o52:cancelled"
  ],
  "day": "2026-12-29",
  "day_start_equity": 131.2762025887509,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o55",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 1512,
+   "time": 1798521695017,
+   "detail": "cancelled by the brain"
+  },
+  {
+   "type": "order_cancelled",
+   "id": "o52",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 51650,
+   "time": 1798521695017,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "control": {
   "equity": 235.27809741971888,
   "pos": null,
@@ -234,7 +257,7 @@
   "trades": 5,
   "wins": 2
  },
- "last_btc": 49085.4,
+ "last_btc": 49102.7,
  "spx_start": 7196.60009765625,
  "spx_at": 1798521666.7022796,
  "spx_last": 7418.97,
