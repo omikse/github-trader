@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T00:45:23Z",
+ "updated": "2026-12-29T00:51:24Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 1025.37,
+ "equity_pln": 1025.35,
  "return_pct": -3.76,
  "max_drawdown_pct": 13.94,
  "control_pln": 1313.6,
  "control_trades": 29,
- "hodl_pln": 616.88,
+ "hodl_pln": 616.87,
  "spx_pln": 1018.96,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "short",
    "size": 0.0021755999999999998,
    "entry": 48935.315,
-   "mark": 48980.6,
-   "upnl": -0.09852204599999176,
-   "stop": 49750.0,
+   "mark": 48977.7,
+   "upnl": -0.09221280599998859,
+   "stop": 49600.0,
    "tp": 47450.0,
    "liq": null,
    "leverage": null,
    "opened": 1798500600000,
    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-   "upnl_pln": -0.41
+   "upnl_pln": -0.38
   }
  ],
  "closed_trades": [
@@ -645,62 +645,43 @@
  ],
  "trade_count": 44,
  "win_rate_pct": 29.5,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2026-12-28T20:52:15Z",
+  "time": "2026-12-29T00:51:24Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-28T20:53:00Z",
+  "decided_at": "2026-12-29T00:51:01Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 247.69,
-  "equity_pln": 1026.26,
+  "equity_usd": 247.47,
+  "equity_pln": 1025.35,
   "events": [
    {
-    "type": "prediction_settled",
-    "id": "p154",
-    "market": "7957378",
-    "question": "Will Bitcoin dip to $42,000 December 21-27?",
-    "outcome": "No",
-    "shares": 5.67875,
-    "entry": 0.88,
-    "exit": 1.0,
-    "cost": 5.0654,
-    "pnl": 0.6133,
-    "time": 1798435381482,
-    "opened": 1798044732736,
-    "why": "resolved win",
-    "reason": "BTC 46,750, 4.5 days left, needs -10.2% to touch 42k. Touch model 2*N(-0.107/(0.55*sqrt(4.5/365))) = ~0.08; with fat tails fair Yes ~0.09 -> NO fair ~0.91 vs ask ~0.88. Same 'BTC not crashing' theme as the 40k NO, so sized small (theme total 5%)."
+    "type": "order_filled",
+    "id": "o155",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "status": "filled",
+    "trigger": 48950,
+    "time": 1798500600000,
+    "detail": "filled at 48935.3"
    }
   ],
-  "market_view": "BTC broke the range down (04-08Z 4h close 47,972 with ETH 1,530), swept 47,647, retested the broken 48.9k level and is back at 48,590 below h4 ema20; daily trend down and alt breadth bearish (h4 RSI 30-38). Prefer a short on another retest of 48.9-49.1k rather than chasing.",
-  "watch_next": "Fill of the 48,950 short; 4h close > 49,450 cancels it, < 47,600 confirms the leg down. EUR funding must stay > 30% APR to keep the carry.",
+  "market_view": "BTC short filled 48,935 on the retest of broken 48.9-49.1k support. Since then BTC reclaimed h4 ema20 (48,880) and ETH pushed to 1,571 above its h4 ema20, but alts stay weak (XRP/LINK/DOT/LTC h4 RSI 34-41, below ema20) and the d1 trend is down (d1 ema50 54.8k). Retest is being tested, not failed.",
+  "watch_next": "4h close > 49,450 with ETH > 1,580 = breakdown failed -> close short. 4h close < 48,000 -> stop to ~49,000. Stall 2+ 4h candles around 48.9-49.1k -> scratch.",
   "news": "",
   "actions": [
    {
-    "type": "entry_order",
+    "type": "move_stop",
     "symbol": "BTCUSDT",
-    "side": "short",
-    "trigger": 48950,
-    "stop": 49750,
+    "stop": 49600,
     "take_profit": 47450,
-    "risk_pct": 0.0075,
-    "expires_hours": 24,
-    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses.",
-    "invalidation": "4h close > 49,450 or ETH reclaiming 1,580 = breakdown failed, back inside the range.",
+    "reason": "Tighten from 49,750 to 49,600 (~175 above the 49,425 24h/4h high): majors bounced into the retest zone, so if 49,425 breaks the breakdown thesis is gone and I want a smaller loss.",
     "result": "done",
-    "detail": "short 0.0021755999999999998 when price goes above 48950 (risk 0.8%, stop 49750.0, target 47450.0, expires in 24h) ok"
-   },
-   {
-    "type": "carry_open",
-    "symbol": "EURUSDT",
-    "size_pct": 0.25,
-    "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR.",
-    "result": "done",
-    "detail": "carry on EURUSDT: 61.92 USD, cost 0.19 USD, funding now 164.9%/yr ok"
+    "detail": "stop 49600.0, target 47450.0"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 238.942147,
+ "cash_usd": 238.94222,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
