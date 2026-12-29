@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T06:24:34Z",
+ "updated": "2026-12-29T07:45:04Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1433,
- "equity_pln": 544.21,
- "return_pct": -45.38,
+ "equity_pln": 544.26,
+ "return_pct": -45.37,
  "max_drawdown_pct": 47.03,
  "control_pln": 974.83,
  "control_trades": 5,
- "hodl_pln": 1091.51,
+ "hodl_pln": 1082.39,
  "spx_pln": 1027.08,
  "positions": [],
  "closed_trades": [
@@ -199,65 +199,43 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-29T05:21:35Z",
+  "time": "2026-12-29T07:45:04Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-29T05:21:01Z",
+  "decided_at": "2026-12-29T07:23:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.33,
-  "equity_pln": 544.16,
-  "events": [],
-  "market_view": "ETH is leading: the 04Z h4 bar closed 1,581.2, above my 1,580 cancel line, h1 RSI 64, above all h1/h4 EMAs, pressing the 1,585.6 24h high and 1,587.9 Dec 25 close. BTC 49,150 grinds up under 49.25k, still below h4 EMA200 50.0k, daily bear. Holiday-thin.",
-  "watch_next": "ETH trade > 1,602 (long fills) or BTC < 47,400 (short fills); trail per notebook. EUR carry funding stays > 50%.",
-  "news": "No fresh catalyst; holiday-thin books, last week's ETP outflows and a priced Jan Fed hike (~0.87) remain the backdrop.",
-  "actions": [
+  "equity_usd": 131.36,
+  "equity_pln": 544.26,
+  "events": [
    {
-    "type": "cancel_order",
+    "type": "order_cancelled",
+    "id": "o55",
     "symbol": "ETHUSDT",
-    "reason": "Plan's cancel condition met: ETH h4 closed 1,581.2 > 1,580; breakdown-short thesis is dead with ETH leading.",
-    "result": "done",
-    "detail": "cancelled 1 order(s)"
-   },
-   {
-    "type": "cancel_order",
-    "symbol": "BTCUSDT",
-    "reason": "Upside idea now rides on the nearer ETH breakout order (one bet per idea); BTC slot switches to the breakdown side to bracket with two coins.",
-    "result": "done",
-    "detail": "cancelled 1 order(s)"
-   },
-   {
-    "type": "entry_order",
-    "symbol": "ETHUSDT",
-    "side": "long",
-    "trigger": 1602,
-    "stop": 1556,
-    "take_profit": 1680,
-    "risk_pct": 0.05,
-    "expires_hours": 48,
-    "reason": "ETH relative-strength breakout: a trade above 1,602 clears the 1,585.6 24h high, the 1,587.9 Dec 25 top daily close and the 1,600 round number after an h4 close above 1,580, with ETH above h4 EMA20/50/200 (1,566/1,548/1,527) and funding only +10% APR. Room to d1 EMA50 1,672. Stop 1,556 = 3.8 h1 ATR, below h4 EMA20 and h1 EMA50.",
-    "invalidation": "ETH h4 close back below 1,560 after the fill; trades under 1,556.",
-    "result": "done",
-    "detail": "long 0.137487 when price goes above 1602 (risk 5.0%, stop 1556.0, target 1680.0, expires in 48h) ok"
-   },
-   {
-    "type": "entry_order",
-    "symbol": "BTCUSDT",
     "side": "short",
-    "trigger": 47400,
-    "stop": 49300,
-    "take_profit": 45100,
-    "risk_pct": 0.05,
-    "expires_hours": 48,
-    "reason": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high.",
-    "invalidation": "BTC h4 close back above 48,500 after the fill.",
-    "result": "done",
-    "detail": "short 0.0033637999999999997 when price goes below 47400 (risk 5.0%, stop 49300.0, target 45100.0, expires in 48h) ok"
+    "status": "cancelled",
+    "trigger": 1512,
+    "time": 1798521695017,
+    "detail": "cancelled by the brain"
+   },
+   {
+    "type": "order_cancelled",
+    "id": "o52",
+    "symbol": "BTCUSDT",
+    "side": "long",
+    "status": "cancelled",
+    "trigger": 51650,
+    "time": 1798521695017,
+    "detail": "cancelled by the brain"
    }
-  ]
+  ],
+  "market_view": "BTC 49.0k stalled just under the 49.25k 24h high in a holiday-thin 4h up-drift inside a daily downtrend; ETH 1,575 paused below its 1,585 high after the 1,581 h4 close. Brackets (ETH long 1,602 / BTC short 47,400) already cover both breakout directions. Input was 60 min old at look time.",
+  "watch_next": "ETH h4 close > 1,585 toward the 1,602 trigger, or < 1,545 (cancel ETH order); BTC below 47.65k toward 47,400 trigger; EUR funding staying > 50%; 52.5k-Dec NO at ask <= 0.80.",
+  "news": "No fresh catalyst for Dec 29; year-end ETF outflows and thin liquidity remain the backdrop, Fed January hike priced ~0.87.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 131.346591,
+ "cash_usd": 131.357953,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -508,11 +486,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 1.0998,
+   "earned": 1.1107,
    "fees": 0.1729,
-   "net_if_closed_now": 0.754,
-   "funding_pct_per_hour": 0.02024,
-   "funding_apr_pct": 177.3,
+   "net_if_closed_now": 0.7649,
+   "funding_pct_per_hour": 0.01891,
+   "funding_apr_pct": 165.6,
    "opened": 1798176121499,
    "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   }
@@ -547,7 +525,7 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": 0.26,
+  "carry": 0.31,
   "interest": 0.72
  },
  "cash_rate_pct": 4.101
