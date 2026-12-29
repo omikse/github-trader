@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:17:34Z",
+ "updated": "2026-12-29T01:22:35Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 47.03,
  "control_pln": 974.83,
  "control_trades": 5,
- "hodl_pln": 1093.87,
+ "hodl_pln": 1091.76,
  "spx_pln": 1027.08,
  "positions": [],
  "closed_trades": [
@@ -199,39 +199,22 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 1,
+ "brain_calls_today": 2,
  "last_decision": {
-  "time": "2026-12-29T00:45:34Z",
+  "time": "2026-12-29T01:22:35Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-28T23:20:52Z",
+  "decided_at": "2026-12-29T01:21:19Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.28,
-  "equity_pln": 543.92,
-  "events": [
-   {
-    "type": "prediction_settled",
-    "id": "p56",
-    "market": "7967460",
-    "question": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
-    "outcome": "Yes",
-    "shares": 15.246233766233765,
-    "entry": 0.77,
-    "exit": 0.0,
-    "cost": 12.0903,
-    "pnl": -12.0903,
-    "time": 1798505134622,
-    "opened": 1798248143575,
-    "why": "resolved loss",
-    "reason": "Avengers: Doomsday 2nd weekend >= $120M, ask 0.77, my P ~0.87. Christmas Eve $24.2M; The Force Awakens had the same calendar (Christmas on Friday, week 2) with ~$27M Xmas Eve -> $149M weekend (5.5x), Rise of Skywalker 6.5x. 5.5-6.5x of $24.2M = $133-157M; BoxOfficePro forecast $140-150M. Needs a ratio under 5.0x to miss. Crowd dropped 10 pts on the front-loading story, which is already priced into the Xmas Eve number."
-   }
-  ],
-  "market_view": "BTC 48.63k parked mid-box (47.65k sweep low / 49.9k 24h high), h1 RSI 48, h4 chop under EMA200 50.1k; ETH 1,554 above its 1,520 sweep low. No break, no trade: the brackets do the hunting. Input is 85 min old (21:55Z), engine may be stalled.",
-  "watch_next": "BTC h4 close > 49.6k (breakdown idea off) or trade < 47.6k (ETH short order should fire); BTC long order expires Dec 29 ~21Z; 52.5k-Dec NO if ask <= 0.80.",
-  "news": "Nothing new: holiday-thin books, ETP outflows on fading Fed-cut hopes, back-to-back Christmas declines.",
-  "error": "not executed: decision is 85 min old (limit 45)"
+  "equity_usd": 131.29,
+  "equity_pln": 543.97,
+  "events": [],
+  "market_view": "BTC 49.1k grinding up from the 47.65k sweep low, still mid-box under the h4 EMA200 (50.06k) that rejected it 4 times; ETH 1,578 outperforming at the top of its 4-day range. Holiday chop: only box breaks are worth size.",
+  "watch_next": "ETH 04Z h4 close: cancel the 1,512 short order if > 1,580. BTC h4 close > 49,600 strengthens the 51.65k long; < 47,600 flips to the breakdown. BTC long order expires 21Z: re-place only if BTC > 49.6k. 52.5k-Dec NO if ask <= 0.78.",
+  "news": "No new catalyst; last week's ~$454M ETP outflows and a priced-in Jan Fed hike (~0.87) frame a soft tape into thin year-end books.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 131.287864,
+ "cash_usd": 131.287893,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
