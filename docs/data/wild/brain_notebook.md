@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-29T13:21:16Z)
+# Notebook (updated 2026-12-29T15:23:00Z)
 
 ## Big picture
-Input 13:10Z (fresh). BTC 48,315: flat-heavy, h1 RSI 40, below h4 EMA20 48.75k / d1 EMA20 48.72k, holding h4 EMA50 48.28k and 24h low 48,127; h4 EMA200 49.87k caps; d1 EMA50 54.74k, 30d -19.4%. Daily bear, 4h coiling under 48.8k, holiday-thin. Funding ~flat (-3% APR).
+ENGINE STALL: 15:21Z session saw input from 13:22Z (2h old, last bot commit 13:25 'handover'). Check time_utc first next session. Last seen BTC 48,223 (h1 RSI 38.5); prior: BTC 48,315: flat-heavy, h1 RSI 40, below h4 EMA20 48.75k / d1 EMA20 48.72k, holding h4 EMA50 48.28k and 24h low 48,127; h4 EMA200 49.87k caps; d1 EMA50 54.74k, 30d -19.4%. Daily bear, 4h coiling under 48.8k, holiday-thin. Funding ~flat (-3% APR).
 ETH 1,549: 12Z h4 closed 1,547.1 (just above 1,545 cancel line; low 1,542.9). Leadership gone but not broken.
 Alts: NEAR 2.24 (+6%, h1 RSI 62) lone strong; LTC/DOGE/LINK/AVAX heavy.
 Funding: BONK +32%, PEPE +24%, PAXG +22%, LTC/WIF +21%, NEAR +19%, EUR +176% (carry).
@@ -43,6 +43,7 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8.
 
 ## Session log
+- 2026-12-29T15:23:00Z | equity $131.42 (546 PLN) | No change: input 2h stale (engine stall since 13:22Z handover). Last seen BTC 48.22k on 24h low, ETH 1,548 above 1,545 cancel line. ETH 1,602 long + BTC 47,400 short + EUR carry 176% held. Dip-45k NO ask 0.81 > 0.78 rule, passed.
 - 2026-12-29T13:21:16Z | equity $131.42 (546 PLN) | No change: BTC 48.31k coiling on h4 EMA50/24h low, ETH 12Z h4 close 1,547 held the 1,545 cancel line. ETH 1,602 long + BTC 47,400 short + EUR carry 176% held. No 10-pt Polymarket edge (dip-45k NO 0.82 vs fair ~0.90 < rule), no catalyst.
 - 2026-12-29T11:22:00Z | equity $131.40 (546 PLN) | No change: BTC 48.21k rolling over toward 48.07k/47.65k, ETH 1,546 at the 1,545 cancel line (no h4 close below yet). ETH 1,602 long + BTC 47,400 short + EUR carry 160% held. Dip-45k NO 0.81 re-priced: <10-pt edge, passed.
 - 2026-12-29T09:22:00Z | equity $131.38 (544 PLN) | No change: BTC 48.72k faded to h4/d1 EMA20, ETH 1,560 rejected at 1,585 but above 1,545 cancel line. ETH 1,602 long + BTC 47,400 short brackets and EUR carry 167% held. No 10-pt Polymarket edge, no news catalyst.
