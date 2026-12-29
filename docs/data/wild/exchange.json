@@ -1,5 +1,5 @@
 {
- "cash": 131.46919845593735,
+ "cash": 131.46920999706694,
  "positions": {},
  "closed": [
   {
@@ -182,22 +182,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798564810664,
+ "last_ms": 1798564930873,
  "next_id": 59,
  "orders": [
-  {
-   "id": "o57",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "qty": 0.137487,
-   "trigger": 1602,
-   "direction": "above",
-   "stop": 1556.0,
-   "tp": 1680.0,
-   "placed": 1798521695017,
-   "expires": 1798694495017,
-   "note": "ETH relative-strength breakout: a trade above 1,602 clears the 1,585.6 24h high, the 1,587.9 Dec 25 top daily close and the 1,600 round number after an h4 close above 1,580, with ETH above h4 EMA20/50/200 (1,566/1,548/1,527) and funding only +10% APR. Room to d1 EMA50 1,672. Stop 1,556 = 3.8 h1 ATR, below h4 EMA20 and h1 EMA50."
-  },
   {
    "id": "o58",
    "symbol": "BTCUSDT",
@@ -473,6 +460,15 @@
    "trigger": 51650,
    "time": 1798521695017,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o57",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1602,
+   "time": 1798564930873,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -717,6 +713,6 @@
  "income": {
   "funding": -0.05142931079855416,
   "carry": 0.18200088224124433,
-  "interest": 0.17719468730098545
+  "interest": 0.17720622843056338
  }
 }

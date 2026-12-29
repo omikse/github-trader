@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:20:10Z",
+ "updated": "2026-12-29T17:22:10Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 47.03,
  "control_pln": 977.3,
  "control_trades": 5,
- "hodl_pln": 1077.61,
+ "hodl_pln": 1078.39,
  "spx_pln": 1025.49,
  "positions": [],
  "closed_trades": [
@@ -199,22 +199,30 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 9,
+ "brain_calls_today": 10,
  "last_decision": {
-  "time": "2026-12-29T16:00:10Z",
+  "time": "2026-12-29T17:22:10Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-29T15:23:00Z",
+  "decided_at": "2026-12-29T17:22:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.46,
-  "equity_pln": 546.05,
+  "equity_usd": 131.47,
+  "equity_pln": 546.1,
   "events": [],
-  "market_view": "Input is 2h stale (13:22Z; engine appears stalled after a handover). Last seen BTC 48.22k sitting on its 24h low under h4/d1 EMA20, ETH 1,548 just above my 1,545 cancel line: coiled range, brackets ready for either break.",
-  "watch_next": "Whether the engine resumed (time_utc). ETH h4 close < 1,545 = cancel ETH long; BTC < 47.4k fires the short. Dip-45k NO only at ask <= 0.78.",
-  "news": "Holiday-thin year-end tape; no fresh catalyst beyond year-end recaps (extreme fear, ETF outflows).",
-  "actions": []
+  "market_view": "BTC 48,085 bleeding toward today's 47,856 low under h4/d1 EMA20 (~48.7k), daily bear intact. ETH's 16Z h4 closed 1,542.99, below my 1,545 cancel line: the ETH-leads breakout thesis is dead, so the long order goes. The BTC 47,400 breakdown short stays as the single directional bet.",
+  "watch_next": "BTC trade below 47,400 (short fills; manage stop to 48,300 under 46,400). Cancel the short if BTC h4 closes > 49,300. ETH re-long only on h4 close > 1,585. Dip-45k NO only at ask <= 0.78.",
+  "news": "No new catalyst: year-end recaps, thin holiday books, BTC/ETH ETF outflows vs XRP/SOL ETF inflows.",
+  "actions": [
+   {
+    "type": "cancel_order",
+    "symbol": "ETHUSDT",
+    "reason": "Plan rule hit: ETH 12-16Z h4 candle closed 1,542.99 < 1,545 cancel line; ETH lost leadership (24h low 1,533, h1 RSI 38), the 1,602 breakout idea is gone.",
+    "result": "done",
+    "detail": "cancelled 1 order(s)"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 131.469198,
+ "cash_usd": 131.46921,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -241,17 +249,6 @@
   "EURUSDT": "EURUSD"
  },
  "orders": [
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "trigger": 1602,
-   "direction": "above",
-   "stop": 1556.0,
-   "tp": 1680.0,
-   "qty": 0.137487,
-   "expires": 1798694495017,
-   "note": "ETH relative-strength breakout: a trade above 1,602 clears the 1,585.6 24h high, the 1,587.9 Dec 25 top daily close and the 1,600 round number after an h4 close above 1,580, with ETH above h4 EMA20/50/200 (1,566/1,548/1,527) and funding only +10% APR. Room to d1 EMA50 1,672. Stop 1,556 = 3.8 h1 ATR, below h4 EMA20 and h1 EMA50."
-  },
   {
    "symbol": "BTCUSDT",
    "side": "short",
