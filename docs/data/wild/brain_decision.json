@@ -1,18 +1,9 @@
 {
-  "id": "2026-12-29T05:21:01Z",
-  "decided_at": "2026-12-29T05:21:01Z",
-  "model": "claude-opus-5-5",
-  "market_view": "ETH is leading: the 04Z h4 bar closed 1,581.2, above my 1,580 cancel line, h1 RSI 64, above all h1/h4 EMAs, pressing the 1,585.6 24h high and 1,587.9 Dec 25 close. BTC 49,150 grinds up under 49.25k, still below h4 EMA200 50.0k, daily bear. Holiday-thin.",
-  "news": "No fresh catalyst; holiday-thin books, last week's ETP outflows and a priced Jan Fed hike (~0.87) remain the backdrop.",
-  "watch_next": "ETH trade > 1,602 (long fills) or BTC < 47,400 (short fills); trail per notebook. EUR carry funding stays > 50%.",
-  "actions": [
-    {"type": "cancel_order", "symbol": "ETHUSDT", "reason": "Plan's cancel condition met: ETH h4 closed 1,581.2 > 1,580; breakdown-short thesis is dead with ETH leading."},
-    {"type": "entry_order", "symbol": "ETHUSDT", "side": "long", "trigger": 1602, "stop": 1556, "take_profit": 1680, "risk_pct": 0.05, "expires_hours": 48,
-      "reason": "ETH relative-strength breakout: a trade above 1,602 clears the 1,585.6 24h high, the 1,587.9 Dec 25 top daily close and the 1,600 round number after an h4 close above 1,580, with ETH above h4 EMA20/50/200 (1,566/1,548/1,527) and funding only +10% APR. Room to d1 EMA50 1,672. Stop 1,556 = 3.8 h1 ATR, below h4 EMA20 and h1 EMA50.",
-      "invalidation": "ETH h4 close back below 1,560 after the fill; trades under 1,556."},
-    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "Upside idea now rides on the nearer ETH breakout order (one bet per idea); BTC slot switches to the breakdown side to bracket with two coins."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 47400, "stop": 49300, "take_profit": 45100, "risk_pct": 0.05, "expires_hours": 48,
-      "reason": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high.",
-      "invalidation": "BTC h4 close back above 48,500 after the fill."}
-  ]
+ "id": "2026-12-29T07:23:00Z",
+ "decided_at": "2026-12-29T07:23:00Z",
+ "model": "claude-opus-5-5",
+ "market_view": "BTC 49.0k stalled just under the 49.25k 24h high in a holiday-thin 4h up-drift inside a daily downtrend; ETH 1,575 paused below its 1,585 high after the 1,581 h4 close. Brackets (ETH long 1,602 / BTC short 47,400) already cover both breakout directions. Input was 60 min old at look time.",
+ "news": "No fresh catalyst for Dec 29; year-end ETF outflows and thin liquidity remain the backdrop, Fed January hike priced ~0.87.",
+ "watch_next": "ETH h4 close > 1,585 toward the 1,602 trigger, or < 1,545 (cancel ETH order); BTC below 47.65k toward 47,400 trigger; EUR funding staying > 50%; 52.5k-Dec NO at ask <= 0.80.",
+ "actions": []
 }
