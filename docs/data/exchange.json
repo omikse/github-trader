@@ -1,5 +1,5 @@
 {
- "cash": 238.96780107047314,
+ "cash": 238.98170128570922,
  "positions": {
   "BTCUSDT": {
    "side": "short",
@@ -9,7 +9,7 @@
    "tp": 47450.0,
    "opened": 1798500600000,
    "entry_fee": 0.058555019222700004,
-   "mark": 48817.1,
+   "mark": 48864.0,
    "note": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses."
   }
  },
@@ -593,7 +593,7 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798513164031,
+ "last_ms": 1798513644130,
  "next_id": 156,
  "orders": [],
  "order_events": [
@@ -1499,29 +1499,29 @@
   }
  ],
  "funding_rates": {
-  "BTCUSDT": 3.290091666667e-06,
-  "ETHUSDT": 6.093579166667e-06,
-  "SOLUSDT": 1.28692e-05,
-  "XRPUSDT": 1.0985008333333e-05,
-  "DOGEUSDT": 1.851029166667e-06,
-  "ADAUSDT": -9.274541666667e-06,
-  "AVAXUSDT": -2.151125e-06,
-  "LINKUSDT": -1.8472554166667e-05,
-  "SUIUSDT": -8.2943875e-06,
-  "PEPEUSDT": -5.0648375e-05,
-  "WIFUSDT": 2.9599358333333e-05,
-  "BONKUSDT": -3.603025e-05,
-  "LTCUSDT": -2.21798375e-05,
-  "DOTUSDT": -3.4607116666667e-05,
-  "NEARUSDT": 3.0260758333333e-05,
-  "PAXGUSDT": 1.2261895833333e-05,
-  "EURUSDT": 0.000183479333333333
+  "BTCUSDT": 1.50057375e-05,
+  "ETHUSDT": 6.743820833333e-06,
+  "SOLUSDT": 1.6680708333333e-05,
+  "XRPUSDT": -1.359725e-06,
+  "DOGEUSDT": 8.545508333333e-06,
+  "ADAUSDT": -9.739791666667e-06,
+  "AVAXUSDT": 1.337875e-06,
+  "LINKUSDT": -5.804758333333e-06,
+  "SUIUSDT": -5.62455e-06,
+  "PEPEUSDT": -3.0066754166667e-05,
+  "WIFUSDT": 1.3056458333333e-05,
+  "BONKUSDT": -3.09255375e-05,
+  "LTCUSDT": -8.109595833333e-06,
+  "DOTUSDT": -2.56015875e-05,
+  "NEARUSDT": 3.1957229166667e-05,
+  "PAXGUSDT": 4.10985e-06,
+  "EURUSDT": 0.0001971646625
  },
  "carry": {
   "EURUSDT": {
    "notional": 61.92,
    "opened": 1798491135552,
-   "earned": 0.07081146251399992,
+   "earned": 0.08301989841599992,
    "fees": 0.18576,
    "rate_at_open": 0.0001881913375,
    "note": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
@@ -1608,12 +1608,12 @@
    "shares": 8.764747356051704,
    "entry": 0.851,
    "cost": 7.58939473560517,
-   "mark": 0.983,
+   "mark": 0.984,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "note": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k).",
    "yes_bid": 0.013,
-   "yes_ask": 0.017
+   "yes_ask": 0.016
   }
  },
  "pred_closed": [
@@ -1695,8 +1695,8 @@
  ],
  "cash_rate": 0.04101,
  "income": {
-  "funding": 0.8240882849676665,
-  "carry": -0.2696846888025797,
-  "interest": 1.7123634922990543
+  "funding": 0.8256827979368793,
+  "carry": -0.2574762529005797,
+  "interest": 1.7124607586639122
  }
 }
