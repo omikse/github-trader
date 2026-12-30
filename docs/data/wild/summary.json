@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:14:24Z",
+ "updated": "2026-12-30T09:22:25Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 47.03,
  "control_pln": 977.3,
  "control_trades": 5,
- "hodl_pln": 1087.8,
+ "hodl_pln": 1085.27,
  "spx_pln": 1026.14,
  "positions": [],
  "closed_trades": [
@@ -199,22 +199,37 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2026-12-30T07:22:25Z",
+  "time": "2026-12-30T09:22:25Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-30T07:22:00Z",
+  "decided_at": "2026-12-30T09:24:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.57,
-  "equity_pln": 546.52,
+  "equity_usd": 131.59,
+  "equity_pln": 546.61,
   "events": [],
-  "market_view": "BTC 48.56k after sweeping 47,626 and ripping back onto the h4 EMA20: still a 47.6-49.0k holiday chop range inside a daily downtrend. No range break, so the 47,400 breakdown short order remains the only directional bet; EUR carry still pays 112% APR.",
-  "watch_next": "BTC < 47,400 fills the short (stop 49,300); BTC h4 close > 49,300 cancels it; EUR funding staying > 50%; Polymarket 10-pt edges and Jan 2027 BTC strikes once listed.",
-  "news": "No new catalyst: year-end 'worst quarter since 2022' narrative, BTC below its ~49.5k realized price, thin holiday volume until January.",
-  "actions": []
+  "market_view": "BTC 48.72k grinding up inside the 47.6-49.0k holiday range (24h high 48.95k), still under d1 EMA20 48.69k/realized price ~49.5k and h4 EMA200 49.56k. NEAR is the relative-strength leader: +7% 24h, broke its 2.37 wicks to 2.40, back above d1 EMA20, funding only +7% (not crowded).",
+  "watch_next": "NEAR > 2.43 fills the long (stop 2.29); BTC < 47,400 fills the short; BTC h4 close > 49,300 cancels the short; EUR funding > 50%; Polymarket reach-50k NO if gap widens to 10 pts.",
+  "news": "No new catalyst: worst quarter since 2022, Christmas-to-NYE seasonality negative, holiday-thin volume until Jan 2.",
+  "actions": [
+   {
+    "type": "entry_order",
+    "symbol": "NEARUSDT",
+    "side": "long",
+    "trigger": 2.43,
+    "stop": 2.29,
+    "take_profit": 2.62,
+    "risk_pct": 0.04,
+    "expires_hours": 24,
+    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
+    "invalidation": "h1 close back below 2.30 shelf / h1 EMA20, or BTC losing 47.6k.",
+    "result": "done",
+    "detail": "long 36.893 when price goes above 2.43 (risk 4.0%, stop 2.29, target 2.62, expires in 24h) ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 131.592662,
+ "cash_usd": 131.592708,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -251,6 +266,17 @@
    "qty": 0.0033637999999999997,
    "expires": 1798694495017,
    "note": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high."
+  },
+  {
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "trigger": 2.43,
+   "direction": "above",
+   "stop": 2.29,
+   "tp": 2.62,
+   "qty": 36.893,
+   "expires": 1798708945150,
+   "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
   }
  ],
  "balance_warning": false,
