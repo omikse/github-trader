@@ -1,12 +1,11 @@
 {
-  "id": "2026-12-29T20:51:30Z",
-  "decided_at": "2026-12-29T20:51:30Z",
+  "id": "2026-12-30T00:51:30Z",
+  "decided_at": "2026-12-30T00:51:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "20Z 4h candle closed 47,791 below 48,000 (low 47,684): third lower 4h high (49,248 > 48,801 > 48,585 > 48,288) and the grind finally broke lower. ETH 1,531 below h4 ema20, alts h1 RSI 30-38: breadth confirms down. Short is working; lock in profit and give it room toward 47k.",
-  "news": "",
-  "watch_next": "4h close < 47,600 -> trail stop behind 4h highs (~48,300) and consider a pyramid short on a retest of 47,650-47,800; 4h close back > 48,600 -> stopped/close. EUR carry funding 34.5% APR: close if < 30%.",
+  "market_view": "BTC 48,064 after an inside 4h bar (20-00Z) under the 48.3k breakdown; lower 4h highs keep forming (48,288 -> 48,230), h4 ema20 48,540 overhead, daily trend down. No follow-through yet below 47,684; breadth mixed (meme/NEAR bid, majors soft).",
+  "news": "Holiday-thin, quiet tape; headlines frame Q4 as BTC's worst quarter since 2022, no new catalyst.",
+  "watch_next": "4h close < 47,600 -> trail stop to ~48,300 and consider pyramid short on 47,650-47,800 retest; 4h close > 48,600 or ETH > 1,575 -> short done. EUR carry floor 30% APR.",
   "actions": [
-    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 48650, "take_profit": 47080,
-      "reason": "Plan rule fired: 4h close < 48,000 -> stop to 48,650, above the 48,585 lower-high (locks ~+0.6 USD). TP extended 47,450 -> 47,080 (just above 47k round number / 47,300 failure line) to let the winner run with d1 trend down and breadth weak."}
+    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 48480, "take_profit": 47080, "reason": "Trail behind the new 4h lower highs (48,288 / 48,230) with ~190 buffer, just under h1 ema50 48,511; locks ~+1.0 USD on the short while leaving room for holiday wicks."}
   ]
 }
