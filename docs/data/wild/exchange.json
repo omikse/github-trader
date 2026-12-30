@@ -1,5 +1,5 @@
 {
- "cash": 131.57222668840532,
+ "cash": 131.39933961892686,
  "positions": {
   "NEARUSDT": {
    "side": "long",
@@ -9,7 +9,7 @@
    "tp": 2.62,
    "opened": 1798628400000,
    "entry_fee": 0.04932228674835001,
-   "mark": 2.4542,
+   "mark": 2.456,
    "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
   }
  },
@@ -194,8 +194,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798636876708,
- "next_id": 60,
+ "last_ms": 1798637236845,
+ "next_id": 61,
  "orders": [
   {
    "id": "o58",
@@ -511,16 +511,7 @@
   "PAXGUSDT": 1.7623004032258e-05,
   "EURUSDT": 2.464160483871e-05
  },
- "carry": {
-  "EURUSDT": {
-   "notional": 57.64,
-   "opened": 1798176121499,
-   "earned": 1.3623377024978383,
-   "fees": 0.17292000000000002,
-   "rate_at_open": 0.000191775342741935,
-   "note": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
-  }
- },
+ "carry": {},
  "carry_closed": [
   {
    "id": "c30",
@@ -545,6 +536,18 @@
    "pnl": -0.1642,
    "why": "manual close",
    "reason": "BONK perp funding stayed above 50% APR on 3 consecutive looks (112/71/79%). 79% APR = 0.22%/day -> break-even 0.6/0.22 = ~2.8 days; idle cash earns only 4.1%. Close if funding < 30% APR on two looks or turns negative."
+  },
+  {
+   "id": "c60",
+   "symbol": "EURUSDT",
+   "notional": 57.64,
+   "opened": 1798176121499,
+   "time": 1798637236845,
+   "earned": 1.3623,
+   "fees": 0.3458,
+   "pnl": 1.0165,
+   "why": "manual close",
+   "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
   }
  ],
  "predictions": {},
@@ -733,7 +736,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": -0.04965147493682337,
-  "carry": 0.3256878802139594,
-  "interest": 0.18408037268287777
+  "carry": 0.15276788021395937,
+  "interest": 0.18411330320442992
  }
 }

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T13:21:16Z",
+ "updated": "2026-12-30T13:27:16Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 553.55,
- "return_pct": -44.96,
+ "equity_pln": 553.13,
+ "return_pct": -45.0,
  "max_drawdown_pct": 47.03,
  "control_pln": 983.96,
  "control_trades": 5,
- "hodl_pln": 1091.99,
+ "hodl_pln": 1091.38,
  "spx_pln": 1033.13,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 36.893,
    "entry": 2.430729,
-   "mark": 2.4542,
-   "upnl": 0.8659156030000089,
+   "mark": 2.456,
+   "upnl": 0.9323230030000016,
    "stop": 2.29,
    "tp": 2.62,
    "liq": null,
    "leverage": null,
    "opened": 1798628400000,
    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
-   "upnl_pln": 3.62
+   "upnl_pln": 3.9
   }
  ],
  "closed_trades": [
@@ -215,33 +215,30 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 6,
+ "brain_calls_today": 7,
  "last_decision": {
-  "time": "2026-12-30T11:21:17Z",
+  "time": "2026-12-30T13:27:16Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-30T11:24:00Z",
+  "decided_at": "2026-12-30T13:26:30Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.81,
-  "equity_pln": 551.23,
-  "events": [
+  "equity_usd": 132.48,
+  "equity_pln": 554.05,
+  "events": [],
+  "market_view": "BTC 48.59k pinned in the 47.6-49.0k holiday box on the d1 EMA20; no break either way. NEAR is the relative-strength leader: 2.47 (+11% 24h), new high 2.48, my breakout long is +$1.5. EUR perp funding collapsed to 21.6% APR, second look below 50%: carry has done its job.",
+  "watch_next": "NEAR > 2.52 -> stop to 2.36; h4 close < 2.35 -> exit. BTC 47,400 short trigger / h4 close > 49,300 -> cancel. Jan 2027 BTC strike markets on Polymarket.",
+  "news": "Nothing new: worst quarter since 2022, holiday-thin books, analysts eye a January bounce; no scheduled catalysts before Jan 2.",
+  "actions": [
    {
-    "type": "order_filled",
-    "id": "o59",
-    "symbol": "NEARUSDT",
-    "side": "long",
-    "status": "filled",
-    "trigger": 2.43,
-    "time": 1798628400000,
-    "detail": "filled at 2.43073"
+    "type": "carry_close",
+    "symbol": "EURUSDT",
+    "reason": "EUR perp funding 21.6% APR = second consecutive look below the 50% threshold (6.9% then 21.6%); net if closed +$1.02. Plan rule: close when <50% twice. Capital back to cash at 4.1% and free for the next real setup.",
+    "result": "done",
+    "detail": "closed carry: earned 1.36, fees 0.35, net +1.02 USD"
    }
-  ],
-  "market_view": "BTC 48.7k holding the 47.6-49.0k holiday range above h4 EMA20/50, capped by 49.0k and h4 EMA200 49.56k. NEAR is the relative-strength leader: my 2.43 breakout order filled, now 2.429 with unloaded funding.",
-  "watch_next": "NEAR follow-through above 2.48 (trail to 2.36 above 2.52), exit if h4 closes < 2.35; BTC 47,400 breakdown trigger; EUR funding second look (<50% -> close carry); new Jan BTC strike markets.",
-  "news": "No new catalyst: worst quarter since 2022, thin holiday books until Jan 2, Fed January hike priced ~88%.",
-  "actions": []
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 131.572227,
+ "cash_usd": 131.39934,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -477,20 +474,21 @@
    "pnl_pln": 13.73
   }
  ],
- "carry": [
+ "carry": [],
+ "carry_closed": [
   {
+   "id": "c60",
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 1.3623,
-   "fees": 0.1729,
-   "net_if_closed_now": 1.0165,
-   "funding_pct_per_hour": 0.00246,
-   "funding_apr_pct": 21.6,
    "opened": 1798176121499,
-   "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative."
-  }
- ],
- "carry_closed": [
+   "time": 1798637236845,
+   "earned": 1.3623,
+   "fees": 0.3458,
+   "pnl": 1.0165,
+   "why": "manual close",
+   "reason": "EUR perp funding +168% APR (look 3 of 3 >50%: 155/170/168) = ~0.46%/day; break-even 0.6/0.46 = ~1.3 days. Idle cash earns only 4.1%. Close if funding <50% APR or turns negative.",
+   "pnl_pln": 4.25
+  },
   {
    "id": "c50",
    "symbol": "BONKUSDT",
@@ -520,7 +518,7 @@
  ],
  "income_pln": {
   "funding": -0.21,
-  "carry": 1.36,
+  "carry": 0.64,
   "interest": 0.77
  },
  "cash_rate_pct": 4.101
