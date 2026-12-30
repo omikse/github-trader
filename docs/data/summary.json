@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:48:00Z",
+ "updated": "2026-12-30T20:52:00Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,10 +8,10 @@
  "equity_pln": 1040.35,
  "return_pct": -3.26,
  "max_drawdown_pct": 13.94,
- "control_pln": 1292.84,
+ "control_pln": 1290.92,
  "control_trades": 30,
- "hodl_pln": 613.12,
- "spx_pln": 1015.67,
+ "hodl_pln": 613.62,
+ "spx_pln": 1016.67,
  "positions": [],
  "closed_trades": [
   {
@@ -643,22 +643,37 @@
  ],
  "trade_count": 45,
  "win_rate_pct": 31.1,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-30T17:36:00Z",
+  "time": "2026-12-30T20:52:00Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-30T16:51:25Z",
+  "decided_at": "2026-12-30T20:51:02Z",
   "model": "claude-opus-5-5",
   "equity_usd": 248.76,
-  "equity_pln": 1040.33,
+  "equity_pln": 1040.35,
   "events": [],
-  "market_view": "BTC 48,847 (input 15:33Z, stale ~77 min) in the 47.6k-49.3k range, 12-16Z 4h probing 49.18k under h4 ema200 49,496; daily trend still down. Breadth mixed (NEAR/WIF/BONK strong, XRP/LTC/PAXG/EUR weak). No confirmed edge.",
-  "watch_next": "Range-top short only after a 4h wick into 49,250-49,560 and close back below 49,100 with ETH < 1,590; 4h close < 47,600 = breakdown short on retest; 4h close > 49,600 + ETH > 1,610 = retest long. Confirm engine is updating again.",
-  "news": "Holiday-thin year-end trade; Mt. Gox wallet moved ~$1.66B BTC (potential supply overhang).",
-  "actions": []
+  "market_view": "BTC 48,235: the 12-16Z 4h wicked to 49,183 (range-top zone, under h4 ema200 49,371) and 16-20Z closed back at 48,363; daily trend still down (d1 ema50 54,480). ETH 1,558 < 1,590, alt breadth weak (XRP/DOGE/SUI/AVAX h4 RSI 33-39). Mid-low range now, so no market entry; resting short on a bounce into the rejection zone.",
+  "watch_next": "Did the 48,750 short fill? 4h close < 47,600 = bear leg; 4h close > 49,400 = cancel short idea.",
+  "news": "No fresh search; holiday-thin year-end liquidity, Mt. Gox supply overhang noted earlier.",
+  "actions": [
+   {
+    "type": "entry_order",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "trigger": 48750,
+    "stop": 49450,
+    "take_profit": 47750,
+    "risk_pct": 0.0075,
+    "expires_hours": 24,
+    "reason": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250.",
+    "invalidation": "4h close above 49,400 (range breaking up) or ETH reclaiming 1,610 with breadth.",
+    "result": "done",
+    "detail": "short 0.0024755999999999997 when price goes above 48750 (risk 0.8%, stop 49450.0, target 47750.0, expires in 24h) ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 240.023444,
+ "cash_usd": 240.023519,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -689,7 +704,19 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [],
+ "orders": [
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "trigger": 48750,
+   "direction": "above",
+   "stop": 49450.0,
+   "tp": 47750.0,
+   "qty": 0.0024755999999999997,
+   "expires": 1798750320864,
+   "note": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250."
+  }
+ ],
  "balance_warning": false,
  "other_value_usd": 8.738453,
  "predictions": [
