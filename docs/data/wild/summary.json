@@ -1,18 +1,34 @@
 {
- "updated": "2026-12-30T10:54:16Z",
+ "updated": "2026-12-30T11:02:16Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 550.39,
- "return_pct": -45.27,
+ "equity_pln": 548.79,
+ "return_pct": -45.43,
  "max_drawdown_pct": 47.03,
  "control_pln": 983.96,
  "control_trades": 5,
- "hodl_pln": 1096.76,
+ "hodl_pln": 1097.4,
  "spx_pln": 1033.13,
- "positions": [],
+ "positions": [
+  {
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "size": 36.893,
+   "entry": 2.430729,
+   "mark": 2.4234,
+   "upnl": -0.270388796999997,
+   "stop": 2.29,
+   "tp": 2.62,
+   "liq": null,
+   "leverage": null,
+   "opened": 1798628400000,
+   "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
+   "upnl_pln": -1.13
+  }
+ ],
  "closed_trades": [
   {
    "id": "t47",
@@ -229,7 +245,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 131.605715,
+ "cash_usd": 131.568016,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -266,17 +282,6 @@
    "qty": 0.0033637999999999997,
    "expires": 1798694495017,
    "note": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high."
-  },
-  {
-   "symbol": "NEARUSDT",
-   "side": "long",
-   "trigger": 2.43,
-   "direction": "above",
-   "stop": 2.29,
-   "tp": 2.62,
-   "qty": 36.893,
-   "expires": 1798708945150,
-   "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
   }
  ],
  "balance_warning": false,
@@ -480,9 +485,9 @@
   {
    "symbol": "EURUSDT",
    "notional": 57.64,
-   "earned": 1.3491,
+   "earned": 1.3607,
    "fees": 0.1729,
-   "net_if_closed_now": 1.0032,
+   "net_if_closed_now": 1.0148,
    "funding_pct_per_hour": 0.02009,
    "funding_apr_pct": 176.0,
    "opened": 1798176121499,
@@ -519,7 +524,7 @@
  ],
  "income_pln": {
   "funding": -0.22,
-  "carry": 1.31,
+  "carry": 1.36,
   "interest": 0.77
  },
  "cash_rate_pct": 4.101
