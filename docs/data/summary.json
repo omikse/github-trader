@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:59:27Z",
+ "updated": "2026-12-30T07:07:27Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -10,7 +10,7 @@
  "max_drawdown_pct": 13.94,
  "control_pln": 1316.93,
  "control_trades": 29,
- "hodl_pln": 613.94,
+ "hodl_pln": 613.53,
  "spx_pln": 1018.02,
  "positions": [],
  "closed_trades": [
@@ -658,7 +658,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 240.139634,
+ "cash_usd": 240.147633,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -686,20 +686,20 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 8.712159,
+ "other_value_usd": 8.703394,
  "predictions": [
   {
    "market": "1339768",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "outcome": "No",
    "entry": 0.851,
-   "mark": 0.994,
+   "mark": 0.993,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "shares": 8.7647,
    "cost": 7.5894,
-   "value": 8.7122,
-   "pnl": 1.1228,
+   "value": 8.7034,
+   "pnl": 1.114,
    "reason": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k)."
   }
  ],
@@ -789,11 +789,11 @@
   {
    "symbol": "EURUSDT",
    "notional": 61.92,
-   "earned": 0.3401,
+   "earned": 0.348,
    "fees": 0.1858,
-   "net_if_closed_now": -0.0314,
-   "funding_pct_per_hour": 0.01335,
-   "funding_apr_pct": 117.0,
+   "net_if_closed_now": -0.0235,
+   "funding_pct_per_hour": 0.01274,
+   "funding_apr_pct": 111.6,
    "opened": 1798491135552,
    "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
   }
@@ -880,7 +880,7 @@
  ],
  "income_pln": {
   "funding": 3.43,
-  "carry": -0.0,
+  "carry": 0.03,
   "interest": 7.2
  },
  "cash_rate_pct": 4.101
