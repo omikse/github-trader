@@ -1,11 +1,13 @@
 {
-  "id": "2026-12-30T21:21:03Z",
-  "decided_at": "2026-12-30T21:21:03Z",
+  "id": "2026-12-30T23:21:30Z",
+  "decided_at": "2026-12-30T23:21:30Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 48.24k stuck mid holiday box (47.6-49.2k), under h1 EMAs, d1 bear. NEAR the lone leader: 2.53, +11.6% 24h, h4 RSI 73, funding -67% APR (shorts pay me), pressing into h4 EMA200 2.58.",
-  "news": "No fresh market-moving news; thin year-end books until Jan 2, Fed Jan hike priced ~0.88.",
-  "watch_next": "NEAR > 2.58 (trail stop to 2.45) / h4 close > 2.59 to pyramid at TP; BTC 47,400 breakdown trigger; Jan 2027 BTC Polymarket strikes.",
+  "market_view": "BTC ripped +3% in the last 4h from 48.2k to 49.81k (high 49,923), through h1 EMAs and above h4 EMA200 49.38k: the breakdown thesis is dead and the 47.6-49.2k holiday box broke UP. NEAR hit 2.5948 (trail condition >2.58 met) and holds 2.56 with shorts still paying -50% APR.",
+  "news": "No specific catalyst found; thin year-end books, January-bounce chatter; Fed Jan hike priced 0.88.",
+  "watch_next": "BTC h4 close vs 49.3k (failure = back in box) and a clean push through 50k/49,923 wick to fill the 50,350 long; NEAR vs 2.62 TP and h4 EMA200 2.58.",
   "actions": [
-    {"type": "move_stop", "symbol": "NEARUSDT", "stop": 2.36, "take_profit": 2.62, "reason": "Plan trail: NEAR traded above 2.52 (mark 2.53), stop 2.29 -> 2.36 below the 2.40-2.43 breakout shelf; cuts risk from ~ to ~.6 while the leader runs at the h4 EMA200 2.58 with shorts paying -67% APR funding."}
+    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "47,400 breakdown short invalidated: BTC at 49.8k, 4h candle closing well above the 49,300 cancel level; box broke upward."},
+    {"type": "move_stop", "symbol": "NEARUSDT", "stop": 2.45, "take_profit": 2.62, "reason": "Plan rule: NEAR traded above 2.58 (high 2.5948) -> stop to 2.45, above the 2.4307 entry; position is now risk-free."},
+    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 50350, "stop": 48850, "take_profit": 52500, "risk_pct": 0.05, "expires_hours": 24, "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf.", "invalidation": "h4 close back below 49,300 (back inside the box) or fill then h4 close < 49,400."}
   ]
 }
