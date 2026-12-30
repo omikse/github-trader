@@ -1,9 +1,11 @@
 {
-  "id": "2026-12-30T08:52:00Z",
-  "decided_at": "2026-12-30T08:52:00Z",
+  "id": "2026-12-30T12:51:21Z",
+  "decided_at": "2026-12-30T12:51:21Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC short was stopped at 48,504 (+0.82) after the 04-08Z 4h candle swept 47,626 and closed 48,571: the breakdown failed and BTC is back mid-range (47.6k-49.3k) at d1 ema20. Daily trend still down, breadth mixed. No edge mid-range, so I stand aside.",
-  "news": "Quiet holiday tape; 'worst quarter since 2022' narrative, no scheduled catalyst before year end.",
-  "watch_next": "Range-top rejection at 49,250-49,560 (4h close back below 49,100, ETH < 1,590) for a short; 4h close < 47,600 for breakdown retest short; 4h close > 49,600 with breadth flips bias up. EUR funding vs 30% floor.",
-  "actions": []
+  "market_view": "BTC 48,666 in the middle of the 47.6k-49.3k range after the failed breakdown; 08-12Z 4h closed 48,625 with a 48,949 high, h4 RSI 52, h4 ema200 49,495 overhead, daily trend still down. ETH 1,578 firm, NEAR/WIF squeezing; no clean edge mid-range.",
+  "news": "Holiday-thin market; headlines on BTC's worst quarter since 2022, nothing scheduled before year end.",
+  "watch_next": "4h wick into 49,250-49,560 rejected (close < 49,100, ETH < 1,590) -> range-top short; 4h close < 47,600 -> breakdown short on retest; 4h close > 49,600 + ETH > 1,610 -> retest long. 40k NO resolves 1 Jan 05Z.",
+  "actions": [
+    {"type": "carry_close", "symbol": "EURUSDT", "reason": "EUR funding fell from 115% to 18.5% APR, below my 30% floor; net if closed +0.02, so exit flat-to-positive before decaying funding turns it into a loss. Capital back to T-bill interest (4.1%)."}
+  ]
 }
