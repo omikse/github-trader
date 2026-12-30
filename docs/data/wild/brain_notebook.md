@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-30T15:21:00Z)
+# Notebook (updated 2026-12-30T17:24:00Z)
 
 ## Big picture
-Engine fresh (15:18Z input). BTC 48,893 (h1 RSI 59, h4 RSI 54), 24h high 49,183 / low 47,627: still the 47.6-49.2k box, now pressing the top, on the d1 EMA20 48.71k, above h4 EMA20/50 (48.57k/48.29k). Overhead: 49.2k, 49.3k, h4 EMA200 49.50k (caps), 50.1k. Daily bear (d1 EMA50 ~54.5k), holiday chop. BTC funding +7.9%.
+ENGINE STALLED: last input 15:33Z, last bot commit 15:38Z 'handover' (~1h50m old at 17:24Z). Last seen: BTC 48,847 (h1 RSI 59, h4 RSI 54), 24h high 49,183 / low 47,627: still the 47.6-49.2k box, now pressing the top, on the d1 EMA20 48.71k, above h4 EMA20/50 (48.57k/48.29k). Overhead: 49.2k, 49.3k, h4 EMA200 49.50k (caps), 50.1k. Daily bear (d1 EMA50 ~54.5k), holiday chop. BTC funding +7.9%.
 ETH 1,582 (high 1,597). NEAR 2.430 (high 2.4953 then -1.5% 1h; h4 RSI 68, funding +6%). WIF 0.118 (fading from 0.1241). Funding: WIF +53%, BONK +53%, SUI +41%, LTC +24%.
 BTC levels: overhead 49.2k, 49.5k, 50.1k. Support 48.3k, 47.63k (sweep low, short trigger 47.4k), 46.4k / 45.0k.
 Realized BTC vol: ~2.5%/day.
@@ -38,13 +38,14 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 - Exit touch bets by plan (50k Yes 0.24 -> 0.94). Same-day touch NOs within ~2 sigma are coin flips with bad payoff. Far-OTM touch YES bleed to zero.
 - Box-office: crowd moves on unpublished estimates; size <= 8%.
 - Carry: only structurally high funding; EUR carry earned ~+$1 net, funding then collapsed - close on rule, don't hope.
-- Engine stalls: decisions older than 45 min are dropped. Detached HEAD: `git fetch && git checkout -B main origin/main`.
+- Engine stalls (again Dec 30 15:38Z 'handover'): decisions older than 45 min are dropped -> during a stall, change nothing; resting stops/orders resume with the engine. Detached HEAD: `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
 - None held.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2026-12-30T17:24:00Z | equity $131.66 (551 PLN, stale 15:33Z) | ENGINE STALLED since 15:38Z. No change: NEAR long (2.44) + BTC 47,400 short order held; no new news/edge.
 - 2026-12-30T15:21:00Z | equity $131.77 (551 PLN) | No change: BTC 48.89k at box top; NEAR long (2.43, wick 2.495 rejected) held, BTC 47,400 short order held. No 10-pt Polymarket edge.
 - 2026-12-30T13:26:30Z | equity $133.14 (557 PLN) | Closed EUR carry (funding 21.6%, 2nd look <50%, ~+$1). NEAR long +$1.5 held (stop 2.29/TP 2.62). BTC 47,400 short order held. No 10-pt Polymarket edge.
 - 2026-12-30T11:24:00Z | equity $131.61 (550 PLN) | NEAR 2.43 breakout order filled; held. BTC 47,400 short held. EUR carry funding 6.9% (look 1/2).
