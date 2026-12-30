@@ -1,15 +1,15 @@
 {
- "cash": 131.456789536869,
+ "cash": 131.4568493962345,
  "positions": {
   "NEARUSDT": {
    "side": "long",
    "qty": 36.893,
    "entry": 2.430729,
-   "stop": 2.36,
+   "stop": 2.45,
    "tp": 2.62,
    "opened": 1798628400000,
    "entry_fee": 0.04932228674835001,
-   "mark": 2.5595,
+   "mark": 2.56,
    "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
   }
  },
@@ -194,21 +194,21 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798672598944,
- "next_id": 61,
+ "last_ms": 1798672959463,
+ "next_id": 62,
  "orders": [
   {
-   "id": "o58",
+   "id": "o61",
    "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0033637999999999997,
-   "trigger": 47400,
-   "direction": "below",
-   "stop": 49300.0,
-   "tp": 45100.0,
-   "placed": 1798521695017,
-   "expires": 1798694495017,
-   "note": "Breakdown bracket: a trade below 47,400 takes out the 47,647 sweep low and the 47.5k round number = daily bear (below d1 EMA50 54.8k, -18% 30d) resumes; longs trapped from the 47.6k-49.2k bounce capitulate toward the 46.4k/45.0k daily closes. Stop 49,300 above the 49.25k 24h high."
+   "side": "long",
+   "qty": 0.0043777,
+   "trigger": 50350,
+   "direction": "above",
+   "stop": 48850.0,
+   "tp": 52500.0,
+   "placed": 1798672959463,
+   "expires": 1798759359463,
+   "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
   }
  ],
  "order_events": [
@@ -490,6 +490,15 @@
    "trigger": 2.43,
    "time": 1798628400000,
    "detail": "filled at 2.43073"
+  },
+  {
+   "id": "o58",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "cancelled",
+   "trigger": 47400,
+   "time": 1798672959463,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -737,6 +746,6 @@
  "income": {
   "funding": 0.001922903282069747,
   "carry": 0.15276788021395937,
-  "interest": 0.18998884292770438
+  "interest": 0.19004870229321214
  }
 }
