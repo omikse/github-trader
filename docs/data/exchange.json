@@ -1,5 +1,5 @@
 {
- "cash": 240.20021124167545,
+ "cash": 240.01453479596663,
  "positions": {},
  "closed": [
   {
@@ -594,8 +594,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798634777731,
- "next_id": 157,
+ "last_ms": 1798635138129,
+ "next_id": 158,
  "orders": [],
  "order_events": [
   {
@@ -1518,16 +1518,7 @@
   "PAXGUSDT": 2.2828441666667e-05,
   "EURUSDT": 2.1117408333333e-05
  },
- "carry": {
-  "EURUSDT": {
-   "notional": 61.92,
-   "opened": 1798491135552,
-   "earned": 0.3958417199641936,
-   "fees": 0.18576,
-   "rate_at_open": 0.0001881913375,
-   "note": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
-  }
- },
+ "carry": {},
  "carry_closed": [
   {
    "id": "c20",
@@ -1600,6 +1591,18 @@
    "pnl": 0.5053,
    "why": "manual close",
    "reason": "EUR funding 162.6% APR last session, 188.6% now: two consecutive sessions >60% meets my persistence rule. Break-even ~1.2 days at 188% (0.6/0.52). Small size (25%) because EUR funding has collapsed before (126.7->9.7). Close if funding < 40% APR or turns negative."
+  },
+  {
+   "id": "c157",
+   "symbol": "EURUSDT",
+   "notional": 61.92,
+   "opened": 1798491135552,
+   "time": 1798635138129,
+   "earned": 0.3958,
+   "fees": 0.3715,
+   "pnl": 0.0243,
+   "why": "manual close",
+   "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
   }
  ],
  "predictions": {
@@ -1613,7 +1616,7 @@
    "end": "2027-01-01T05:00:00Z",
    "opened": 1797972768823,
    "note": "BTC 46,700, 9.3 days left, needs -14.4% to touch 40k. Touch model 2*N(-0.155/(0.55*sqrt(9.3/365))) = ~0.08; with fat tails (this month dropped 58.8k->43k in 2 days) fair Yes ~0.09-0.10, so NO fair ~0.90-0.91 vs 0.85 cost. Crowd has priced this dip rich all week (Yes was ~0.32 a day ago at 44.7k).",
-   "yes_bid": 0.003,
+   "yes_bid": 0.002,
    "yes_ask": 0.006
   }
  },
@@ -1697,7 +1700,7 @@
  "cash_rate": 0.04101,
  "income": {
   "funding": 0.8261830012164244,
-  "carry": 0.055345568647613946,
-  "interest": 1.7378411233011197
+  "carry": -0.13041443135238606,
+  "interest": 1.7379246775923198
  }
 }

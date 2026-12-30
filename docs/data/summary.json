@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T12:46:17Z",
+ "updated": "2026-12-30T12:52:18Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 1040.98,
- "return_pct": -3.2,
+ "equity_pln": 1040.2,
+ "return_pct": -3.27,
  "max_drawdown_pct": 13.94,
  "control_pln": 1325.9,
  "control_trades": 29,
- "hodl_pln": 618.73,
+ "hodl_pln": 618.51,
  "spx_pln": 1024.96,
  "positions": [],
  "closed_trades": [
@@ -643,37 +643,30 @@
  ],
  "trade_count": 45,
  "win_rate_pct": 31.1,
- "brain_calls_today": 3,
+ "brain_calls_today": 4,
  "last_decision": {
-  "time": "2026-12-30T08:52:28Z",
+  "time": "2026-12-30T12:52:18Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-30T08:52:00Z",
+  "decided_at": "2026-12-30T12:51:21Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 248.87,
-  "equity_pln": 1033.75,
-  "events": [
+  "equity_usd": 248.91,
+  "equity_pln": 1040.98,
+  "events": [],
+  "market_view": "BTC 48,666 in the middle of the 47.6k-49.3k range after the failed breakdown; 08-12Z 4h closed 48,625 with a 48,949 high, h4 RSI 52, h4 ema200 49,495 overhead, daily trend still down. ETH 1,578 firm, NEAR/WIF squeezing; no clean edge mid-range.",
+  "watch_next": "4h wick into 49,250-49,560 rejected (close < 49,100, ETH < 1,590) -> range-top short; 4h close < 47,600 -> breakdown short on retest; 4h close > 49,600 + ETH > 1,610 -> retest long. 40k NO resolves 1 Jan 05Z.",
+  "news": "Holiday-thin market; headlines on BTC's worst quarter since 2022, nothing scheduled before year end.",
+  "actions": [
    {
-    "type": "position_closed",
-    "id": "t156",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "qty": 0.0021755999999999998,
-    "entry": 48935.315,
-    "exit": 48504.24,
-    "pnl": 0.8213,
-    "time": 1798607700000,
-    "why": "stop",
-    "opened": 1798500600000,
-    "reason": "Retest short of broken 48.9-49.1k support after a 4h close below 48,600 with ETH < 1,540 (my breakdown trigger). d1 trend down (d1 ema50 55k), BTC under h4 ema20, alts h4 RSI 30-38. Stop above the 49,425 4h high and below 49,900; TP just above 47,300 failure line. 0.75% risk as first trade after 4 losses."
+    "type": "carry_close",
+    "symbol": "EURUSDT",
+    "reason": "EUR funding fell from 115% to 18.5% APR, below my 30% floor; net if closed +0.02, so exit flat-to-positive before decaying funding turns it into a loss. Capital back to T-bill interest (4.1%).",
+    "result": "done",
+    "detail": "closed carry: earned 0.40, fees 0.37, net +0.02 USD"
    }
-  ],
-  "market_view": "BTC short was stopped at 48,504 (+0.82) after the 04-08Z 4h candle swept 47,626 and closed 48,571: the breakdown failed and BTC is back mid-range (47.6k-49.3k) at d1 ema20. Daily trend still down, breadth mixed. No edge mid-range, so I stand aside.",
-  "watch_next": "Range-top rejection at 49,250-49,560 (4h close back below 49,100, ETH < 1,590) for a short; 4h close < 47,600 for breakdown retest short; 4h close > 49,600 with breadth flips bias up. EUR funding vs 30% floor.",
-  "news": "Quiet holiday tape; 'worst quarter since 2022' narrative, no scheduled catalyst before year end.",
-  "actions": []
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 240.200211,
+ "cash_usd": 240.014535,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -800,20 +793,21 @@
    "pnl_pln": 3.08
   }
  ],
- "carry": [
+ "carry": [],
+ "carry_closed": [
   {
+   "id": "c157",
    "symbol": "EURUSDT",
    "notional": 61.92,
-   "earned": 0.3958,
-   "fees": 0.1858,
-   "net_if_closed_now": 0.0243,
-   "funding_pct_per_hour": 0.00211,
-   "funding_apr_pct": 18.5,
    "opened": 1798491135552,
-   "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR."
-  }
- ],
- "carry_closed": [
+   "time": 1798635138129,
+   "earned": 0.3958,
+   "fees": 0.3715,
+   "pnl": 0.0243,
+   "why": "manual close",
+   "reason": "EUR perp funding ~165% APR (0.45%/day), persistent across sessions 27-28 Dec (173% earlier); break-even 0.6/0.45 = ~1.3 days. Two prior EUR carries were profitable. Close if funding drops below 30% APR.",
+   "pnl_pln": 0.1
+  },
   {
    "id": "c144",
    "symbol": "EURUSDT",
@@ -895,7 +889,7 @@
  ],
  "income_pln": {
   "funding": 3.46,
-  "carry": 0.23,
+  "carry": -0.55,
   "interest": 7.27
  },
  "cash_rate_pct": 4.101
