@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T11:18:16Z",
+ "updated": "2026-12-30T11:21:17Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 550.43,
- "return_pct": -45.27,
+ "equity_pln": 553.11,
+ "return_pct": -45.0,
  "max_drawdown_pct": 47.03,
  "control_pln": 983.96,
  "control_trades": 5,
- "hodl_pln": 1095.8,
+ "hodl_pln": 1097.26,
  "spx_pln": 1033.13,
  "positions": [
   {
@@ -18,15 +18,15 @@
    "side": "long",
    "size": 36.893,
    "entry": 2.430729,
-   "mark": 2.4324,
-   "upnl": 0.061648202999999194,
+   "mark": 2.4541,
+   "upnl": 0.8622263030000011,
    "stop": 2.29,
    "tp": 2.62,
    "liq": null,
    "leverage": null,
    "opened": 1798628400000,
    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
-   "upnl_pln": 0.26
+   "upnl_pln": 3.61
   }
  ],
  "closed_trades": [
@@ -215,37 +215,33 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 5,
+ "brain_calls_today": 6,
  "last_decision": {
-  "time": "2026-12-30T09:22:25Z",
+  "time": "2026-12-30T11:21:17Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-30T09:24:00Z",
+  "decided_at": "2026-12-30T11:24:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 131.59,
-  "equity_pln": 546.61,
-  "events": [],
-  "market_view": "BTC 48.72k grinding up inside the 47.6-49.0k holiday range (24h high 48.95k), still under d1 EMA20 48.69k/realized price ~49.5k and h4 EMA200 49.56k. NEAR is the relative-strength leader: +7% 24h, broke its 2.37 wicks to 2.40, back above d1 EMA20, funding only +7% (not crowded).",
-  "watch_next": "NEAR > 2.43 fills the long (stop 2.29); BTC < 47,400 fills the short; BTC h4 close > 49,300 cancels the short; EUR funding > 50%; Polymarket reach-50k NO if gap widens to 10 pts.",
-  "news": "No new catalyst: worst quarter since 2022, Christmas-to-NYE seasonality negative, holiday-thin volume until Jan 2.",
-  "actions": [
+  "equity_usd": 131.81,
+  "equity_pln": 551.23,
+  "events": [
    {
-    "type": "entry_order",
+    "type": "order_filled",
+    "id": "o59",
     "symbol": "NEARUSDT",
     "side": "long",
+    "status": "filled",
     "trigger": 2.43,
-    "stop": 2.29,
-    "take_profit": 2.62,
-    "risk_pct": 0.04,
-    "expires_hours": 24,
-    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
-    "invalidation": "h1 close back below 2.30 shelf / h1 EMA20, or BTC losing 47.6k.",
-    "result": "done",
-    "detail": "long 36.893 when price goes above 2.43 (risk 4.0%, stop 2.29, target 2.62, expires in 24h) ok"
+    "time": 1798628400000,
+    "detail": "filled at 2.43073"
    }
-  ]
+  ],
+  "market_view": "BTC 48.7k holding the 47.6-49.0k holiday range above h4 EMA20/50, capped by 49.0k and h4 EMA200 49.56k. NEAR is the relative-strength leader: my 2.43 breakout order filled, now 2.429 with unloaded funding.",
+  "watch_next": "NEAR follow-through above 2.48 (trail to 2.36 above 2.52), exit if h4 closes < 2.35; BTC 47,400 breakdown trigger; EUR funding second look (<50% -> close carry); new Jan BTC strike markets.",
+  "news": "No new catalyst: worst quarter since 2022, thin holiday books until Jan 2, Fed January hike priced ~88%.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 131.568104,
+ "cash_usd": 131.56812,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
