@@ -1,6 +1,18 @@
 {
- "cash": 240.0241178652861,
- "positions": {},
+ "cash": 239.9579067845299,
+ "positions": {
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.0024755999999999997,
+   "entry": 48735.375,
+   "stop": 49450.0,
+   "tp": 47750.0,
+   "opened": 1798666200000,
+   "entry_fee": 0.0663571118925,
+   "mark": 48803.8,
+   "note": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250."
+  }
+ },
  "closed": [
   {
    "id": "t5",
@@ -594,23 +606,9 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798665840770,
+ "last_ms": 1798666320714,
  "next_id": 159,
- "orders": [
-  {
-   "id": "o158",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0024755999999999997,
-   "trigger": 48750,
-   "direction": "above",
-   "stop": 49450.0,
-   "tp": 47750.0,
-   "placed": 1798663920864,
-   "expires": 1798750320864,
-   "note": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -1511,6 +1509,15 @@
    "trigger": 48950,
    "time": 1798500600000,
    "detail": "filled at 48935.3"
+  },
+  {
+   "id": "o158",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "filled",
+   "trigger": 48750,
+   "time": 1798666200000,
+   "detail": "filled at 48735.4"
   }
  ],
  "funding_rates": {
@@ -1715,6 +1722,6 @@
  "income": {
   "funding": 0.8261830012164244,
   "carry": -0.13041443135238606,
-  "interest": 1.7475077469119487
+  "interest": 1.7476537780483
  }
 }
