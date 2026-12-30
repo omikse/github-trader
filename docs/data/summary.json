@@ -1,35 +1,33 @@
 {
- "updated": "2026-12-30T22:04:00Z",
+ "updated": "2026-12-30T22:12:00Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 1038.89,
- "return_pct": -3.39,
+ "equity_pln": 1032.14,
+ "return_pct": -4.02,
  "max_drawdown_pct": 13.94,
  "control_pln": 1256.2,
  "control_trades": 31,
- "hodl_pln": 621.03,
+ "hodl_pln": 631.57,
  "spx_pln": 1016.37,
- "positions": [
+ "positions": [],
+ "closed_trades": [
   {
+   "id": "t159",
    "symbol": "BTCUSDT",
    "side": "short",
-   "size": 0.0024755999999999997,
+   "qty": 0.0024755999999999997,
    "entry": 48735.375,
-   "mark": 48850.4,
-   "upnl": -0.28475589000000356,
-   "stop": 49450.0,
-   "tp": 47750.0,
-   "liq": null,
-   "leverage": null,
+   "exit": 49474.725,
+   "pnl": -1.9641,
+   "time": 1798668660000,
+   "why": "stop",
    "opened": 1798666200000,
    "reason": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250.",
-   "upnl_pln": -1.19
-  }
- ],
- "closed_trades": [
+   "pnl_pln": -8.21
+  },
   {
    "id": "t156",
    "symbol": "BTCUSDT",
@@ -657,8 +655,8 @@
    "pnl_pln": -22.57
   }
  ],
- "trade_count": 45,
- "win_rate_pct": 31.1,
+ "trade_count": 46,
+ "win_rate_pct": 30.4,
  "brain_calls_today": 6,
  "last_decision": {
   "time": "2026-12-30T20:52:00Z",
@@ -689,7 +687,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 239.958985,
+ "cash_usd": 238.061423,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
