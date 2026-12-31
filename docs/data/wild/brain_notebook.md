@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-31T21:21:30Z)
+# Notebook (updated 2026-12-31T23:21:00Z)
 
 ## Big picture
-Input 21:13Z (fresh). 21:13Z: BTC 49,183 flat (h1 RSI 39, under h1 EMA20 49.8k, on h4 EMA20/200 ~49.1-49.3k), ETH 1,586 on h4 EMA20; quiet NYE drift, 24h low now 48,751. Earlier: year-end flush: BTC fell 51.2k -> 48.77k low, now 49,127 on h4 EMA200 49.15k / h4 EMA20 49.3k (h4 RSI 49, h1 RSI 36, h1 EMA20 50.14k overhead). New range 48,140 (24h low) - 51,674 (spike high). d1 EMA20 48.83k below, d1 EMA50 54.3k far above. ETH 1,582 held better (above h4 EMA200 1,519, d1 RSI 52); 24h range 1,547-1,658. NEAR 2.50 back to its breakout zone. Alt funding deeply NEGATIVE (SOL -70%, PEPE -48%, AVAX -25%, DOGE -19%) = crowded shorts, squeeze fuel if the market turns up.
+Input 23:13Z (fresh). 23:13Z: BTC 49,235 (h1 RSI 41, under h1 EMA20 49.76k, sitting on h4 EMA20/200 49.1-49.3k), ETH 1,595 above h4 EMA20 1,587; NYE drift continues, 24h range BTC 48,768-51,674. PEPE funding -94% APR (crowded shorts), price -6.6% at 24h low; data feed shows 0 for PEPE EMAs - no clean trigger. 21:13Z: BTC 49,183 flat (h1 RSI 39, under h1 EMA20 49.8k, on h4 EMA20/200 ~49.1-49.3k), ETH 1,586 on h4 EMA20; quiet NYE drift, 24h low now 48,751. Earlier: year-end flush: BTC fell 51.2k -> 48.77k low, now 49,127 on h4 EMA200 49.15k / h4 EMA20 49.3k (h4 RSI 49, h1 RSI 36, h1 EMA20 50.14k overhead). New range 48,140 (24h low) - 51,674 (spike high). d1 EMA20 48.83k below, d1 EMA50 54.3k far above. ETH 1,582 held better (above h4 EMA200 1,519, d1 RSI 52); 24h range 1,547-1,658. NEAR 2.50 back to its breakout zone. Alt funding deeply NEGATIVE (SOL -70%, PEPE -48%, AVAX -25%, DOGE -19%) = crowded shorts, squeeze fuel if the market turns up.
 Mind-changers: BTC < 48k = Dec 30-31 rally fully reversed, back to the 44-48k bear box; BTC h4 close > 50.2k = flush was a shakeout.
 News: BTC worst quarter since 2022 (-46% Q4), "burned investors" mood, Jan-bounce talk, no catalyst. Fed Jan hike 0.90.
 
@@ -23,6 +23,7 @@ Carry: only funding >50% APR on 3 looks (positive); none now - funding negative 
 - Short-squeeze long on SOL/PEPE (funding -50..-70%): only on an h1 close above h4 EMA20 (SOL 59.95) with BTC firm - not now.
 - WIF fade: short only after h1 close < 0.1134 with BTC weak (now 0.1144, funding +27% - watch).
 - Iran Dec31 (0.11) vs Jan8 (0.30) inversion persists; rules unverified, no fresh news - pass unless rule text read.
+- Polymarket 23:21Z: BTC>48k Jan 1 ask 0.878 vs ~0.85 (2.5% cushion, ~17h) - pass; dip 47.5k Dec ask 0.036 (~3h left) vs ~0.01 - NO 0.975 = 2 pts, pass. Iran ceasefire curve Jan1 0.84 / Jan2 0.78 / Jan5 0.67 / Jan31 0.53: no fresh news of breakdown found, rules unverified - pass. Fed Jan hike 0.91 - no edge.
 - Polymarket 21:21Z: BTC>48k Jan 1 ask 0.867 vs my ~0.81 (2.4% cushion, ~20h) - pass; dip 47.5k Dec ask 0.042 vs ~0.01, NO at 0.963 = 3 pts - pass; Grok 5 by Dec 31 0.69/0.77 jumped +72 pts in a day, no confirmation found, spread 8 pts - pass. 19:21Z: BTC>48k Jan 1 bid/ask 0.84 vs my ~0.80 - pass; 52k-by-Jan-3 0.23 vs ~0.25 - pass; dip 47.5k Dec 0.055 vs ~0.03 - pass. Earlier 17:22Z: BTC 52k by Jan 3 ask 0.22 vs my ~0.25-0.30 (momentum just failed, <10 pts) - pass; dip 47.5k Dec ask 0.134 vs ~0.17 - pass (far-OTM touch lesson); BTC > 48k Jan 1 ask 0.806 vs ~0.76 - pass. Look for Jan 2027 BTC strikes.
 
 ## Lessons
@@ -42,6 +43,7 @@ Carry: only funding >50% APR on 3 looks (positive); none now - funding negative 
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2026-12-31T23:21:00Z | equity $132.51 (555 PLN) | No change: bracket resting (BTC short <47,950 / ETH long >1,668). BTC 49.2k on h4 EMAs, NYE drift; no 10-pt Polymarket edge.
 - 2026-12-31T21:21:30Z | equity $132.51 (555 PLN) | No change: bracket confirmed resting (BTC short <47,950 / ETH long >1,668). BTC 49.18k dead NYE drift; no 10-pt Polymarket edge.
 - 2026-12-31T19:21:00Z | equity $132.51 (555 PLN) | Engine stall dropped the 17:22 bracket; re-sent identical BTC short <47,950 / ETH long >1,668 (4% each, 48h). No Polymarket edge, no fresh news.
 - 2026-12-31T17:22:00Z | equity $132.51 (555 PLN) | Both longs stopped in year-end flush (NEAR +$4.25, BTC -$3.26). Flat; bracketed new range: BTC short order <47,950 (stop 49.4k/TP 45.8k), ETH long order >1,668 (stop 1,610/TP 1,760), 4% each. No 10-pt Polymarket edge.
@@ -51,4 +53,3 @@ Carry: only funding >50% APR on 3 looks (positive); none now - funding negative 
 - 2026-12-31T09:24:00Z | equity $141.18 (590 PLN) | No change. Iran Dec31-vs-Jan8 inversion noted, rules unverified.
 - 2026-12-31T05:24:00Z | equity $142.63 (597 PLN) | No change: BTC flag 51.0-51.4k.
 - 2026-12-31T03:24:00Z | equity $141.03 (590 PLN) | NEAR stop 2.50 -> 2.55 (locks +$4.4).
-- 2026-12-31T01:21:10Z | equity $142.63 (597 PLN) | BTC 50,350 breakout order FILLED, stop 49,700.
