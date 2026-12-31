@@ -1,17 +1,6 @@
 {
- "cash": 131.3457081297596,
+ "cash": 135.64729530037783,
  "positions": {
-  "NEARUSDT": {
-   "side": "long",
-   "qty": 36.893,
-   "entry": 2.430729,
-   "stop": 2.55,
-   "tp": 2.78,
-   "opened": 1798628400000,
-   "entry_fee": 0.04932228674835001,
-   "mark": 2.5737,
-   "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
-  },
   "BTCUSDT": {
    "side": "long",
    "qty": 0.0043777,
@@ -20,7 +9,7 @@
    "tp": 52500.0,
    "opened": 1798676520000,
    "entry_fee": 0.121265826087175,
-   "mark": 50130.4,
+   "mark": 50170.9,
    "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
   }
  },
@@ -193,6 +182,19 @@
    "why": "stop",
    "opened": 1798236180000,
    "reason": "Breakout long on reclaim of h4 EMA200 51.17k and the 50,937 rejection top after a +8% week: flips the 4h regime up, target 54.5k. Stop 50,000 = ~3 h1 ATR below, under the 50.4k shelf."
+  },
+  {
+   "id": "t62",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 36.893,
+   "entry": 2.430729,
+   "exit": 2.548725,
+   "pnl": 4.2522,
+   "time": 1798731660000,
+   "why": "stop",
+   "opened": 1798628400000,
+   "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
   }
  ],
  "fills": [
@@ -205,8 +207,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798731483227,
- "next_id": 62,
+ "last_ms": 1798731963281,
+ "next_id": 63,
  "orders": [],
  "order_events": [
   {
@@ -752,6 +754,6 @@
  "income": {
   "funding": 0.00298346381291499,
   "carry": 0.15276788021395937,
-  "interest": 0.199112701375207
+  "interest": 0.1991900052772062
  }
 }
