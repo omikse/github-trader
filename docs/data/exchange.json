@@ -1,6 +1,18 @@
 {
- "cash": 231.57795875654088,
- "positions": {},
+ "cash": 231.49854768615498,
+ "positions": {
+  "BTCUSDT": {
+   "side": "long",
+   "qty": 0.00288621,
+   "entry": 50115.03,
+   "stop": 49300.0,
+   "tp": 52300.0,
+   "opened": 1798731480000,
+   "entry_fee": 0.07955337540496502,
+   "mark": 50166.4,
+   "note": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
+  }
+ },
  "closed": [
   {
    "id": "t5",
@@ -607,23 +619,9 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798731119589,
+ "last_ms": 1798731599651,
  "next_id": 161,
- "orders": [
-  {
-   "id": "o160",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "qty": 0.00288621,
-   "trigger": 50100,
-   "direction": "below",
-   "stop": 49300.0,
-   "tp": 52300.0,
-   "placed": 1798678357328,
-   "expires": 1798764757328,
-   "note": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -1533,6 +1531,15 @@
    "trigger": 48750,
    "time": 1798666200000,
    "detail": "filled at 48735.4"
+  },
+  {
+   "id": "o160",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 50100,
+   "time": 1798731480000,
+   "detail": "filled at 50115"
   }
  ],
  "funding_rates": {
@@ -1661,12 +1668,12 @@
    "shares": 9.492461538461537,
    "entry": 0.65,
    "cost": 6.502336153846153,
-   "mark": 0.921,
+   "mark": 0.947,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1798678357328,
    "note": "BTC reach 52,500 in December: ~28h left, needs +3.3% touch. Touch model 2*N(-0.0326/(0.55*sqrt(28/8760))) ~0.29; even with momentum fat tails ~0.33. Yes bid 0.392 -> NO ~0.61 vs fair ~0.68-0.71. Selling a rich short-horizon tail, per my lessons.",
-   "yes_bid": 0.072,
-   "yes_ask": 0.079
+   "yes_bid": 0.045,
+   "yes_ask": 0.053
   }
  },
  "pred_closed": [
@@ -1750,6 +1757,6 @@
  "income": {
   "funding": 0.8267226750375595,
   "carry": -0.13041443135238606,
-  "interest": 1.7672008861496877
+  "interest": 1.7673431911687625
  }
 }
