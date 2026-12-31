@@ -1,13 +1,30 @@
 {
-  "id": "2026-12-30T20:51:02Z",
-  "decided_at": "2026-12-30T20:51:02Z",
+  "id": "2026-12-31T00:51:14Z",
+  "decided_at": "2026-12-31T00:51:14Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 48,235: the 12-16Z 4h wicked to 49,183 (range-top zone, under h4 ema200 49,371) and 16-20Z closed back at 48,363; daily trend still down (d1 ema50 54,480). ETH 1,558 < 1,590, alt breadth weak (XRP/DOGE/SUI/AVAX h4 RSI 33-39). Mid-low range now, so no market entry; resting short on a bounce into the rejection zone.",
-  "news": "No fresh search; holiday-thin year-end liquidity, Mt. Gox supply overhang noted earlier.",
-  "watch_next": "Did the 48,750 short fill? 4h close < 47,600 = bear leg; 4h close > 49,400 = cancel short idea.",
+  "market_view": "BTC broke the 47.6-49.2k range upward: 20Z-00Z 4h closed 49,944 (above h4 ema200 49,335), now 50,815 with high 51,000; ETH 1,623 > 1,610 and every alt green = breadth confirms. My range-top short stopped at 49,475 (-1.96). Daily still below ema50 54.4k, so this is a range-up break, not a new bull trend yet.",
+  "news": "Holiday 'Santa rally' narrative, BTC back above 50k; thin year-end liquidity.",
+  "watch_next": "Does the 00-04Z 4h hold above 50k? Retest long fill near 50.1k; 52.5k NO mark; 40k NO resolves 1 Jan 05Z.",
   "actions": [
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "short", "trigger": 48750, "stop": 49450, "take_profit": 47750, "risk_pct": 0.0075, "expires_hours": 24,
-      "reason": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250.",
-      "invalidation": "4h close above 49,400 (range breaking up) or ETH reclaiming 1,610 with breadth."}
+    {
+      "type": "entry_order",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "trigger": 50100,
+      "stop": 49300,
+      "take_profit": 52300,
+      "risk_pct": 0.01,
+      "expires_hours": 24,
+      "reason": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R).",
+      "invalidation": "4h close back below 49,400 = breakout failed / range re-entered."
+    },
+    {
+      "type": "predict",
+      "market": "7580708",
+      "outcome": "No",
+      "stake_pct": 0.025,
+      "reason": "BTC reach 52,500 in December: ~28h left, needs +3.3% touch. Touch model 2*N(-0.0326/(0.55*sqrt(28/8760))) ~0.29; even with momentum fat tails ~0.33. Yes bid 0.392 -> NO ~0.61 vs fair ~0.68-0.71. Selling a rich short-horizon tail, per my lessons.",
+      "invalidation": "BTC trades above 52,000 with strong 4h momentum -> sell the NO."
+    }
   ]
 }
