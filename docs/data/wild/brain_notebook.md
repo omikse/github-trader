@@ -1,7 +1,7 @@
-# Notebook (updated 2026-12-31T09:24:00Z)
+# Notebook (updated 2026-12-31T11:23:00Z)
 
 ## Big picture
-Input 09:12Z (fresh). BTC 50,977: holiday box 47.6-49.2k broke UP Dec 30, spiked 51,674, now tight flag 50.8-51.4k (last h4 o51,212 c50,977, low 50,903) - cooling, not failing. h1 RSI 66, h1 EMA20 50.2k; h4 EMA200 49.25k is the line; d1 EMA50 54.4k overhead, d1 RSI 53. Funding BTC +6.7% (not crowded). ETH 1,636 (high 1,658). NEAR 2.624 leader consolidating 2.60-2.66 (high 2.682, h4 RSI 75, funding flipped to -7% = shorts paying, squeeze fuel), above h4 EMA200 2.58, d1 EMA50 2.77. LTC waking (41.38, +1.4% 4h, funding -21%) - same risk-on trade, pass.
+Input 10:32Z (STALE: last engine commit 10:37Z "handover", none since by 11:22Z). BTC 50,751 (h1 RSI 62, -0.9% 4h, flag drifting lower, still > 50.2k h1 EMA20). NEAR 2.645 (h1 RSI 75, funding -1%). Earlier 09:12Z: BTC 50,977: holiday box 47.6-49.2k broke UP Dec 30, spiked 51,674, now tight flag 50.8-51.4k (last h4 o51,212 c50,977, low 50,903) - cooling, not failing. h1 RSI 66, h1 EMA20 50.2k; h4 EMA200 49.25k is the line; d1 EMA50 54.4k overhead, d1 RSI 53. Funding BTC +6.7% (not crowded). ETH 1,636 (high 1,658). NEAR 2.624 leader consolidating 2.60-2.66 (high 2.682, h4 RSI 75, funding flipped to -7% = shorts paying, squeeze fuel), above h4 EMA200 2.58, d1 EMA50 2.77. LTC waking (41.38, +1.4% 4h, funding -21%) - same risk-on trade, pass.
 BTC levels: support 50k/49.9k (breakout base), 49.33k (h4 EMA200); resistance 51.67k wick, 52.5-52.76k shelf, 54.4k d1 EMA50.
 Mind-changers: BTC h4 close < 50k = stalling (tighten); < 49.3k = failed (longs out via stop 49.7k).
 News: year-end thin-book rally, no catalyst; "burned investors" year-end mood, Jan-bounce talk. Fed Jan hike 0.88. US-Iran ceasefire markets collapsing (Dec 31 Yes 0.07) - no edge for me.
@@ -45,6 +45,7 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2026-12-31T11:23:00Z | equity $140.87 (589 PLN, stale) | ENGINE STALLED ~45 min (handover commit 10:37Z). No change: BTC 50.75k (stop 49.7k/TP 52.5k), NEAR 2.645 (stop 2.55/TP 2.78). Stops sit on engine anyway.
 - 2026-12-31T09:24:00Z | equity $141.18 (590 PLN) | No change: BTC flag 50.98k (stop 49.7k/TP 52.5k), NEAR 2.62 (stop 2.55 locks profit, funding flipped negative). Iran Dec31-vs-Jan8 inversion noted, rules unverified - pass.
 - 2026-12-31T07:24:00Z | equity $140.27 (587 PLN) | No change: BTC flag drifted to 50.85k (stop 49.7k/TP 52.5k), NEAR 2.61 (stop 2.55 locks profit). Polymarket within 8 pts, no bet.
 - 2026-12-31T05:24:00Z | equity $142.63 (597 PLN) | No change: BTC flagging 51.0-51.4k under 51.67k wick (stop 49.7k/TP 52.5k), NEAR 2.63 (stop 2.55 locks profit). Polymarket all fairly priced.
@@ -54,4 +55,3 @@ Carry: only funding >50% APR on 3 looks; close when <50% twice or negative.
 - 2026-12-30T21:21:03Z | equity $135.20 (565 PLN) | NEAR 2.53: stop 2.29 -> 2.36.
 - 2026-12-30T19:21:00Z | equity $132.14 (553 PLN) | Engine back. No change.
 - 2026-12-30T17:24:00Z | equity $131.66 (551 PLN, stale) | ENGINE STALLED. No change.
-- 2026-12-30T15:21:00Z | equity $131.77 (551 PLN) | No change: BTC at box top; NEAR long held.
