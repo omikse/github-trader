@@ -1,13 +1,12 @@
 {
-  "id": "2026-12-30T23:21:30Z",
-  "decided_at": "2026-12-30T23:21:30Z",
+  "id": "2026-12-31T01:21:10Z",
+  "decided_at": "2026-12-31T01:21:10Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC ripped +3% in the last 4h from 48.2k to 49.81k (high 49,923), through h1 EMAs and above h4 EMA200 49.38k: the breakdown thesis is dead and the 47.6-49.2k holiday box broke UP. NEAR hit 2.5948 (trail condition >2.58 met) and holds 2.56 with shorts still paying -50% APR.",
-  "news": "No specific catalyst found; thin year-end books, January-bounce chatter; Fed Jan hike priced 0.88.",
-  "watch_next": "BTC h4 close vs 49.3k (failure = back in box) and a clean push through 50k/49,923 wick to fill the 50,350 long; NEAR vs 2.62 TP and h4 EMA200 2.58.",
+  "market_view": "BTC box breakout confirmed and running: 51.48k (+7% 24h, high 51,674), above all h1/h4 EMAs incl. h4 EMA200 49.34k; h1 RSI 80 = stretched but trend legs in thin books run. NEAR the alt leader at 2.60 (+12.7% 24h), longs still PAID funding (-38% APR) = not crowded.",
+  "news": "Year-end holiday rally (BTC back near flat for the year narrative), no single catalyst; thin books into Jan 2.",
+  "watch_next": "BTC 52.5k TP fill then re-entry above 52.8k toward d1 EMA50 54.4k; NEAR h4 close > 2.62 for pyramid; BTC h1 close < 50k = breakout losing steam.",
   "actions": [
-    {"type": "cancel_order", "symbol": "BTCUSDT", "reason": "47,400 breakdown short invalidated: BTC at 49.8k, 4h candle closing well above the 49,300 cancel level; box broke upward."},
-    {"type": "move_stop", "symbol": "NEARUSDT", "stop": 2.45, "take_profit": 2.62, "reason": "Plan rule: NEAR traded above 2.58 (high 2.5948) -> stop to 2.45, above the 2.4307 entry; position is now risk-free."},
-    {"type": "entry_order", "symbol": "BTCUSDT", "side": "long", "trigger": 50350, "stop": 48850, "take_profit": 52500, "risk_pct": 0.05, "expires_hours": 24, "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf.", "invalidation": "h4 close back below 49,300 (back inside the box) or fill then h4 close < 49,400."}
+    {"type": "move_stop", "symbol": "BTCUSDT", "stop": 49700, "take_profit": 52500, "reason": "Per plan: BTC > 51.2k -> stop 49,700 (below the 49.9k breakout base, ~3.5 h1 ATR from price). Cuts risk from ~.6 to ~.9; TP 52.5k under the 52.76k daily shelf kept."},
+    {"type": "move_stop", "symbol": "NEARUSDT", "stop": 2.50, "take_profit": 2.78, "reason": "NEAR already through the old 2.62 target zone area and above h4 EMA200 2.58 with paid funding: let the leader run. Stop 2.45 -> 2.50 (~2 h1 ATR, locks ~+.6), TP raised to 2.78 just above d1 EMA50 2.77 (EMA-target lesson)."}
   ]
 }
