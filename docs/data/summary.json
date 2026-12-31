@@ -1,35 +1,33 @@
 {
- "updated": "2026-12-31T16:27:59Z",
+ "updated": "2026-12-31T16:35:59Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1874,
- "equity_pln": 1035.34,
- "return_pct": -3.85,
+ "equity_pln": 1034.48,
+ "return_pct": -3.93,
  "max_drawdown_pct": 13.94,
  "control_pln": 1285.03,
  "control_trades": 32,
- "hodl_pln": 627.76,
+ "hodl_pln": 627.17,
  "spx_pln": 1006.35,
- "positions": [
+ "positions": [],
+ "closed_trades": [
   {
+   "id": "t161",
    "symbol": "BTCUSDT",
    "side": "long",
-   "size": 0.00288621,
+   "qty": 0.00288621,
    "entry": 50115.03,
-   "mark": 49317.3,
-   "upnl": -2.3024163032999883,
-   "stop": 49300.0,
-   "tp": 52300.0,
-   "liq": null,
-   "leverage": null,
+   "exit": 49275.35,
+   "pnl": -2.5813,
+   "time": 1798734480000,
+   "why": "stop",
    "opened": 1798731480000,
    "reason": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R).",
-   "upnl_pln": -9.64
-  }
- ],
- "closed_trades": [
+   "pnl_pln": -10.81
+  },
   {
    "id": "t159",
    "symbol": "BTCUSDT",
@@ -671,8 +669,8 @@
    "pnl_pln": -22.6
   }
  ],
- "trade_count": 46,
- "win_rate_pct": 30.4,
+ "trade_count": 47,
+ "win_rate_pct": 29.8,
  "brain_calls_today": 4,
  "last_decision": {
   "time": "2026-12-31T12:52:00Z",
@@ -688,7 +686,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 231.498818,
+ "cash_usd": 228.997245,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -716,7 +714,7 @@
  },
  "orders": [],
  "balance_warning": false,
- "other_value_usd": 18.040338,
+ "other_value_usd": 18.04983,
  "predictions": [
   {
    "market": "1339768",
@@ -737,13 +735,13 @@
    "question": "Will Bitcoin reach $52,500 in December?",
    "outcome": "No",
    "entry": 0.65,
-   "mark": 0.979,
+   "mark": 0.98,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1798678357328,
    "shares": 9.4925,
    "cost": 6.5023,
-   "value": 9.2931,
-   "pnl": 2.7908,
+   "value": 9.3026,
+   "pnl": 2.8003,
    "reason": "BTC reach 52,500 in December: ~28h left, needs +3.3% touch. Touch model 2*N(-0.0326/(0.55*sqrt(28/8760))) ~0.29; even with momentum fat tails ~0.33. Yes bid 0.392 -> NO ~0.61 vs fair ~0.68-0.71. Selling a rich short-horizon tail, per my lessons."
   }
  ],

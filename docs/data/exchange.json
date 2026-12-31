@@ -1,18 +1,6 @@
 {
- "cash": 231.4988178275277,
- "positions": {
-  "BTCUSDT": {
-   "side": "long",
-   "qty": 0.00288621,
-   "entry": 50115.03,
-   "stop": 49300.0,
-   "tp": 52300.0,
-   "opened": 1798731480000,
-   "entry_fee": 0.07955337540496502,
-   "mark": 49317.3,
-   "note": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
-  }
- },
+ "cash": 228.99724548289012,
+ "positions": {},
  "closed": [
   {
    "id": "t5",
@@ -607,6 +595,19 @@
    "why": "stop",
    "opened": 1798666200000,
    "reason": "Range-top rejection: 4h wick 49,183 under h4 ema200 then close back below 49,100 with ETH < 1,590 and weak alt breadth; daily trend down. Sell a bounce into 48,750 (h4 ema20 48,514 / 48,830 prior resistance), stop above the 49,183 wick + ~270, TP 47,750 just above the 47,630 sweep low. Reduced size because the wick did not reach 49,250."
+  },
+  {
+   "id": "t161",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.00288621,
+   "entry": 50115.03,
+   "exit": 49275.35,
+   "pnl": -2.5813,
+   "time": 1798734480000,
+   "why": "stop",
+   "opened": 1798731480000,
+   "reason": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
   }
  ],
  "fills": [
@@ -619,8 +620,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798734479674,
- "next_id": 161,
+ "last_ms": 1798734959702,
+ "next_id": 162,
  "orders": [],
  "order_events": [
   {
@@ -1668,12 +1669,12 @@
    "shares": 9.492461538461537,
    "entry": 0.65,
    "cost": 6.502336153846153,
-   "mark": 0.979,
+   "mark": 0.98,
    "end": "2027-01-01T05:00:00Z",
    "opened": 1798678357328,
    "note": "BTC reach 52,500 in December: ~28h left, needs +3.3% touch. Touch model 2*N(-0.0326/(0.55*sqrt(28/8760))) ~0.29; even with momentum fat tails ~0.33. Yes bid 0.392 -> NO ~0.61 vs fair ~0.68-0.71. Selling a rich short-horizon tail, per my lessons.",
-   "yes_bid": 0.017,
-   "yes_ask": 0.021
+   "yes_bid": 0.016,
+   "yes_ask": 0.02
   }
  },
  "pred_closed": [
@@ -1757,6 +1758,6 @@
  "income": {
   "funding": 0.8262331933826673,
   "carry": -0.13041443135238606,
-  "interest": 1.7681028141962847
+  "interest": 1.7682437367166217
  }
 }
