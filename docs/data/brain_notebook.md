@@ -1,9 +1,9 @@
-# Notebook (updated 2026-12-31T16:52:00Z)
+# Notebook (updated 2026-12-31T20:52:00Z)
 
 ## Big picture
-- Input 16:43Z (fresh). BTC 49,146; 24h 48,140-51,674. Breakout above 49.2k FAILED: 4h closed 49,582 after rejecting 51.1k, in-progress 4h at 49,152 (< my 49,400 change-of-mind line). h1 RSI 37, h1 ema20 50,254 rolling over; price sits on h4 ema200 49,147 / ema20 49,313. d1 ema20 48,840 just below, d1 ema50 54,341 far above, d1 trend still down (30d -17.6%).
+- Input 20:44Z (fresh). BTC 49,210, coiling 49.1-49.3k for 4h after the 51.1k rejection; last 4h closed 49,289 (low 48,768). h1 ema20 49,894 above (RSI 40), h4 ema20 49,315 / ema200 49,096 right here, d1 ema20 48,846 below, d1 ema50 54,343. d1 trend still down (30d -17.5%). Pure range-middle.
 - Back to range thinking: 47.6-51.7k with 49.2k as pivot. Support 48,840 (d1 ema20), 48,140 (24h low), 47,600. Resistance 49,600-50,250, 51,000-51,674.
-- Breadth: ETH 1,586 lost 1,600. Funding: SOL -90%, AVAX/PEPE -25% (shorts crowded, don't short them); WIF 40%, BONK 60%, NEAR 43% longs paying.
+- Breadth: ETH 1,584 below 1,600, alts all slightly red. Funding: PEPE -55%, DOT -32%, SOL -21% (shorts crowded, don't short them); WIF 25%, LTC 19% longs paying; BONK/NEAR funding normalised.
 - Events: holiday-thin New Year liquidity (moves overshoot, both ways). Fed Jan hike ~0.90 priced.
 
 ## Strategy for this experiment
@@ -20,7 +20,7 @@
 - Range long: only after a sweep of 47.6-48.1k with a 4h reclaim close; stop under the sweep low.
 - No trade in the 48.8-49.6k middle.
 - WIF/BONK fade: funding high; only after 4h close back under h4 ema20, never short strength. Never short SOL/AVAX/PEPE/NEAR into deeply negative funding (NEAR is +43% now but strong).
-- Prediction markets: 47.5k-dip-Dec Yes 0.11 vs touch fair ~0.10 (12h, -3.4%) -> no edge. After 1 Jan, look for new January BTC level markets and sell rich tails.
+- Prediction markets (20:44Z): BTC>48k Jan1 Yes 0.87 vs my ~0.83 (vol-dependent, NO side is a tail bet -> skip); 52k Dec28-Jan3 Yes 0.24 vs touch fair ~0.29 -> no edge to sell. After 1 Jan, look for new January BTC level markets and sell rich tails.
 
 ## Lessons
 - 31 Dec retest long 50,115 -> stopped 49,275 in 50 min (-2.58): order rested 16h while the flag drifted lower and momentum cooled; the 'retest' became a breakdown through the level. An old resting order at a broken level must be re-checked against current momentum; a 1h flush through it is not a retest. Two losses in a row now -> stand aside.
@@ -46,6 +46,7 @@
 - Closed: 42k Dec21-27 NO won +0.61. BTC dip-48k YES sold (-1.8). BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2026-12-31T20:52:00Z | eq 247.07 (1,035 PLN) | BTC 49,210 range-middle, coiling. Standing aside on perps (2 losses, holiday). Dec NOs at 0.98-0.998. No actions.
 - 2026-12-31T16:52:00Z | eq 247.02 (1,034 PLN) | BTC long order filled 50,115 and stopped 49,275 (-2.58). Breakout failed, BTC 49,146. Two losses in a row -> standing aside. Dec NOs near full value.
 - 2026-12-31T12:52:00Z | eq 247.98 (1,038 PLN) | BTC 50,933 flag 50.6-51.4k drifting lower, no fill yet. Held 50.1k retest order + both Dec NOs. No actions.
 - 2026-12-31T08:52:00Z | eq 247.08 (1,033 PLN) | BTC 51,029 flag 50.8-51.4k for 8h. Held 50.1k retest order + both Dec NOs. No actions.
@@ -55,4 +56,3 @@
 - 2026-12-30T16:51:25Z | eq 248.76 | Input stale. BTC 48,847 testing 49.2k range top. No actions.
 - 2026-12-30T12:51:21Z | eq 248.91 | BTC 48,666 mid-range. Closed EUR carry (funding < floor).
 - 2026-12-30T08:52:00Z | eq 248.87 | BTC short stopped 48,504 (+0.82) on 47.6k sweep + reclaim.
-- 2026-12-30T04:51:25Z | eq 250.18 | BTC short +2.26 held (stop 48,480).
