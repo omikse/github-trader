@@ -1,18 +1,6 @@
 {
- "cash": 135.6473744564615,
- "positions": {
-  "BTCUSDT": {
-   "side": "long",
-   "qty": 0.0043777,
-   "entry": 50365.104999999996,
-   "stop": 49700.0,
-   "tp": 52500.0,
-   "opened": 1798676520000,
-   "entry_fee": 0.121265826087175,
-   "mark": 49868.2,
-   "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
-  }
- },
+ "cash": 132.50743531414932,
+ "positions": {},
  "closed": [
   {
    "id": "t4",
@@ -195,6 +183,19 @@
    "why": "stop",
    "opened": 1798628400000,
    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
+  },
+  {
+   "id": "t63",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "qty": 0.0043777,
+   "entry": 50365.104999999996,
+   "exit": 49675.15,
+   "pnl": -3.2613,
+   "time": 1798732620000,
+   "why": "stop",
+   "opened": 1798676520000,
+   "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
   }
  ],
  "fills": [
@@ -207,8 +208,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798732442996,
- "next_id": 63,
+ "last_ms": 1798732923314,
+ "next_id": 64,
  "orders": [],
  "order_events": [
   {
@@ -754,6 +755,6 @@
  "income": {
   "funding": 0.00298346381291499,
   "carry": 0.15276788021395937,
-  "interest": 0.19926916136086728
+  "interest": 0.19935061983389477
  }
 }
