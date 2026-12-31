@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T03:21:38Z",
+ "updated": "2026-12-31T03:22:38Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 590.89,
- "return_pct": -41.24,
+ "equity_pln": 591.6,
+ "return_pct": -41.17,
  "max_drawdown_pct": 47.03,
- "control_pln": 966.4,
+ "control_pln": 967.34,
  "control_trades": 7,
- "hodl_pln": 1142.28,
+ "hodl_pln": 1142.99,
  "spx_pln": 1024.47,
  "positions": [
   {
@@ -18,30 +18,30 @@
    "side": "long",
    "size": 36.893,
    "entry": 2.430729,
-   "mark": 2.6542,
-   "upnl": 8.244515603,
-   "stop": 2.5,
+   "mark": 2.6562,
+   "upnl": 8.318301603000007,
+   "stop": 2.55,
    "tp": 2.78,
    "liq": null,
    "leverage": null,
    "opened": 1798628400000,
    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
-   "upnl_pln": 34.48
+   "upnl_pln": 34.79
   },
   {
    "symbol": "BTCUSDT",
    "side": "long",
    "size": 0.0043777,
    "entry": 50365.104999999996,
-   "mark": 50785.5,
-   "upnl": 1.8403631915000178,
+   "mark": 50813.5,
+   "upnl": 1.9629387915000178,
    "stop": 49700.0,
    "tp": 52500.0,
    "liq": null,
    "leverage": null,
    "opened": 1798676520000,
    "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf.",
-   "upnl_pln": 7.7
+   "upnl_pln": 8.21
   }
  ],
  "closed_trades": [
@@ -230,62 +230,32 @@
  ],
  "trade_count": 13,
  "win_rate_pct": 15.4,
- "brain_calls_today": 1,
+ "brain_calls_today": 2,
  "last_decision": {
-  "time": "2026-12-31T01:21:39Z",
+  "time": "2026-12-31T03:22:38Z",
   "trigger": "brain session",
-  "decided_at": "2026-12-31T01:21:10Z",
+  "decided_at": "2026-12-31T03:24:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 142.69,
-  "equity_pln": 596.76,
-  "events": [
-   {
-    "type": "order_cancelled",
-    "id": "o58",
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "status": "cancelled",
-    "trigger": 47400,
-    "time": 1798672959463,
-    "detail": "cancelled by the brain"
-   },
-   {
-    "type": "order_filled",
-    "id": "o61",
-    "symbol": "BTCUSDT",
-    "side": "long",
-    "status": "filled",
-    "trigger": 50350,
-    "time": 1798676520000,
-    "detail": "filled at 50365.1"
-   }
-  ],
-  "market_view": "BTC box breakout confirmed and running: 51.48k (+7% 24h, high 51,674), above all h1/h4 EMAs incl. h4 EMA200 49.34k; h1 RSI 80 = stretched but trend legs in thin books run. NEAR the alt leader at 2.60 (+12.7% 24h), longs still PAID funding (-38% APR) = not crowded.",
-  "watch_next": "BTC 52.5k TP fill then re-entry above 52.8k toward d1 EMA50 54.4k; NEAR h4 close > 2.62 for pyramid; BTC h1 close < 50k = breakout losing steam.",
-  "news": "Year-end holiday rally (BTC back near flat for the year narrative), no single catalyst; thin books into Jan 2.",
+  "equity_usd": 141.46,
+  "equity_pln": 591.62,
+  "events": [],
+  "market_view": "BTC breakout from the 47.6-49.2k holiday box holding at 50.8k after a 51,674 spike; h1 RSI cooling from 80 to 72, still above all h1/h4 EMAs incl. h4 EMA200 49.33k. NEAR leader printed a new high 2.66 with longs still paid funding, but h1/h4 RSI ~79 = stretched.",
+  "watch_next": "BTC 52k (trail stop to 50,600) / 52.5k TP then re-entry order above 52.8k; BTC h4 close < 50k = stalling; NEAR > 2.70 -> stop 2.60; Jan 2027 BTC strike markets on Polymarket.",
+  "news": "Thin year-end tape, no catalyst; year-end 'burned investors' mood with January-bounce talk. Fed Jan hike priced 0.88.",
   "actions": [
    {
     "type": "move_stop",
-    "symbol": "BTCUSDT",
-    "stop": 49700,
-    "take_profit": 52500,
-    "reason": "Per plan: BTC > 51.2k -> stop 49,700 (below the 49.9k breakout base, ~3.5 h1 ATR from price). Cuts risk from ~.6 to ~.9; TP 52.5k under the 52.76k daily shelf kept.",
-    "result": "done",
-    "detail": "stop 49700.0, target 52500.0"
-   },
-   {
-    "type": "move_stop",
     "symbol": "NEARUSDT",
-    "stop": 2.5,
+    "stop": 2.55,
     "take_profit": 2.78,
-    "reason": "NEAR already through the old 2.62 target zone area and above h4 EMA200 2.58 with paid funding: let the leader run. Stop 2.45 -> 2.50 (~2 h1 ATR, locks ~+.6), TP raised to 2.78 just above d1 EMA50 2.77 (EMA-target lesson).",
+    "reason": "NEAR 2.646 at new high with h1/h4 RSI ~79 (overextended); raise stop 2.50 -> 2.55 = just under 2.549, the open of the breakout h4 candle, ~1.9 h1 ATR away. Locks ~+$4.4 of the +$8 open profit; TP 2.78 just above d1 EMA50 2.77 kept.",
     "result": "done",
-    "detail": "stop 2.5, target 2.78"
+    "detail": "stop 2.55, target 2.78"
    }
   ]
  },
  "brain_mode": "session",
- "cash_usd": 131.342075,
+ "cash_usd": 131.342084,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
