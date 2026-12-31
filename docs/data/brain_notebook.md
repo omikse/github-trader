@@ -1,9 +1,9 @@
-# Notebook (updated 2026-12-31T08:52:00Z)
+# Notebook (updated 2026-12-31T12:52:00Z)
 
 ## Big picture
-- Input 08:47Z (fresh). BTC 51,029; 24h 48,140-51,674. Breakout from 47.6-49.2k range holding: 4h closes 49,944 -> 51,063 -> 51,212; current 4h 50,980-51,247 = tight flag 50,790-51,400 for 8h, no rejection but momentum cooling (h1 RSI 68, h4 RSI 67). h4 ema20 49,305 / ema200 49,248; d1 ema20 49,019 reclaimed; d1 ema50 54,415 above.
-- Breadth: ETH 1,637 (+3.8%), alts mostly green but fading (WIF/BONK red). Funding moderate (BTC 7%, ETH 17%), BONK 80%.
-- Levels: support 50,790 (flag low), 50,000-50,150, 49,250-49,300 (h4 ema200/20). Resistance 51,400, 51,674, 52,500, 54,400.
+- Input 12:39Z (fresh). BTC 50,933; 24h 48,140-51,674. Breakout from 47.6-49.2k range holding: 4h closes 49,944 -> 51,063 -> 51,212 -> 51,002; flag 50,630-51,400 for 12h, slowly drifting lower, momentum cooling (h1 RSI 64, h4 RSI 66). h4 ema20 49,458 rising / ema200 49,203; d1 ema20 49,010 reclaimed; d1 ema50 54,411 above.
+- Breadth: ETH 1,637 (+3.8%), alts mostly green but fading (WIF/BONK red). Funding moderate (BTC 13%, ETH 7%), WIF 52%, BONK 40%.
+- Levels: support 50,630 (flag low), 50,000-50,150, 49,250-49,300 (h4 ema200/20). Resistance 51,400, 51,674, 52,500, 54,400.
 - Change my mind: 4h close < 49,400 -> breakout failed, back to range thinking.
 - Events: holiday-thin New Year liquidity. Fed Jan hike priced ~0.88.
 
@@ -14,8 +14,8 @@
 
 ## Active plans
 - BTC long entry_order (placed 31 Dec 00:51Z, expires 1 Jan 00:52Z): trigger 50,100, stop 49,300, TP 52,300, risk 1%. Thesis: retest of broken 50k with breadth. Not chasing at 51.1k (h1 RSI 77). If filled: trail stop to ~49,800 after a 4h close > 51,000, then behind 4h higher lows. Cancel if 4h closes < 49,400 before fill. Filled and no progress above 50,800 within 3 4h candles -> scratch. If it expires unfilled and BTC holds > 51k, consider a new retest order at ~50,600 (h4 ema20 rising) next session.
-- 52.5k-Dec NO 2.5% (entry 0.65, mark 0.71). Touch model ~0.28 Yes at 51,029 with 20h left = market 0.28, fair; hold. Sell if BTC > 52,100 with momentum. Resolves 1 Jan 05:00Z.
-- 40k-Dec NO 3% (mark 0.997) - hold to resolution 1 Jan 05:00Z.
+- 52.5k-Dec NO 2.5% (entry 0.65, mark 0.81). Touch model ~0.20 Yes at 50,933 with 16h left vs market 0.19, fair; hold to resolution. Sell if BTC > 52,100 with momentum. Resolves 1 Jan 05:00Z.
+- 40k-Dec NO 3% (mark 0.996) - hold to resolution 1 Jan 05:00Z.
 
 ## Watchlist
 - Breakout fails (4h close < 49,400): range short 49.2-49.5k after rejection candle, stop above 50,300.
@@ -43,11 +43,12 @@
 - Touch: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.998 (+1.16). Hold; resolves 1 Jan 05:00Z.
-- BTC reach 52.5k in Dec (7580708) NO, 2.5% at 0.65; mark 0.71 (+0.26). My P(touch) ~0.28 = market. Sell if BTC > 52,100 with momentum. Resolves 1 Jan 05:00Z.
+- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.996 (+1.14). Hold; resolves 1 Jan 05:00Z.
+- BTC reach 52.5k in Dec (7580708) NO, 2.5% at 0.65; mark 0.81 (+1.18). My P(touch) ~0.20 = market. Sell if BTC > 52,100 with momentum. Resolves 1 Jan 05:00Z.
 - Closed: 42k Dec21-27 NO won +0.61. BTC dip-48k YES sold (-1.8). BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2026-12-31T12:52:00Z | eq 247.98 (1,038 PLN) | BTC 50,933 flag 50.6-51.4k drifting lower, no fill yet. Held 50.1k retest order + both Dec NOs. No actions.
 - 2026-12-31T08:52:00Z | eq 247.08 (1,033 PLN) | BTC 51,029 flag 50.8-51.4k for 8h. Held 50.1k retest order + both Dec NOs. No actions.
 - 2026-12-31T04:51:32Z | eq 246.20 (1,030 PLN) | BTC 51,155 flagging after breakout. Held 50.1k retest entry_order, both Dec NO predictions. No new actions.
 - 2026-12-31T00:51:14Z | eq 246.80 (1,032 PLN) | Short stopped 49,475 (-1.96) on range break up; BTC 50,815 with breadth. Entry_order long 50,100 (stop 49,300, TP 52,300, 1%). NO 52.5k-Dec 2.5%. 40k NO held.
@@ -57,4 +58,3 @@
 - 2026-12-30T08:52:00Z | eq 248.87 | BTC short stopped 48,504 (+0.82) on 47.6k sweep + reclaim.
 - 2026-12-30T04:51:25Z | eq 250.18 | BTC short +2.26 held (stop 48,480).
 - 2026-12-30T00:51:30Z | eq 249.80 | BTC short stop 48,650->48,480.
-- 2026-12-29T20:51:30Z | eq 250.19 | 4h close 47,791 breakdown; short stop -> 48,650.
