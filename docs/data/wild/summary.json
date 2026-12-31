@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T00:18:39Z",
+ "updated": "2026-12-31T00:26:38Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1821,
- "equity_pln": 572.03,
- "return_pct": -43.12,
+ "equity_pln": 578.18,
+ "return_pct": -42.51,
  "max_drawdown_pct": 47.03,
- "control_pln": 945.62,
+ "control_pln": 963.43,
  "control_trades": 7,
- "hodl_pln": 1126.75,
+ "hodl_pln": 1140.06,
  "spx_pln": 1024.47,
  "positions": [
   {
@@ -18,15 +18,30 @@
    "side": "long",
    "size": 36.893,
    "entry": 2.430729,
-   "mark": 2.5778,
-   "upnl": 5.425890402999999,
+   "mark": 2.5853,
+   "upnl": 5.702587903000008,
    "stop": 2.45,
    "tp": 2.62,
    "liq": null,
    "leverage": null,
    "opened": 1798628400000,
    "reason": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59.",
-   "upnl_pln": 22.69
+   "upnl_pln": 23.85
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "size": 0.0043777,
+   "entry": 50365.104999999996,
+   "mark": 50674.6,
+   "upnl": 1.3548762615000114,
+   "stop": 48850.0,
+   "tp": 52500.0,
+   "liq": null,
+   "leverage": null,
+   "opened": 1798676520000,
+   "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf.",
+   "upnl_pln": 5.67
   }
  ],
  "closed_trades": [
@@ -261,7 +276,7 @@
   ]
  },
  "brain_mode": "session",
- "cash_usd": 131.462765,
+ "cash_usd": 131.341576,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -292,19 +307,7 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "trigger": 50350,
-   "direction": "above",
-   "stop": 48850.0,
-   "tp": 52500.0,
-   "qty": 0.0043777,
-   "expires": 1798759359463,
-   "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
-  }
- ],
+ "orders": [],
  "balance_warning": false,
  "other_value_usd": 0,
  "predictions": [],

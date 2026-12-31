@@ -1,5 +1,5 @@
 {
- "cash": 131.4627648526667,
+ "cash": 131.34157585624007,
  "positions": {
   "NEARUSDT": {
    "side": "long",
@@ -9,8 +9,19 @@
    "tp": 2.62,
    "opened": 1798628400000,
    "entry_fee": 0.04932228674835001,
-   "mark": 2.5778,
+   "mark": 2.5853,
    "note": "NEAR relative-strength breakout: higher highs 2.366->2.371->2.40 on h4, reclaimed d1 EMA20 2.38, funding +7% (unloaded) while LTC/WIF/BONK longs are crowded. Trigger 2.43 sits beyond the 2.40 wick and round number; target 2.62 just above h4 EMA200 2.59."
+  },
+  "BTCUSDT": {
+   "side": "long",
+   "qty": 0.0043777,
+   "entry": 50365.104999999996,
+   "stop": 48850.0,
+   "tp": 52500.0,
+   "opened": 1798676520000,
+   "entry_fee": 0.121265826087175,
+   "mark": 50674.6,
+   "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
   }
  },
  "closed": [
@@ -194,23 +205,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798676319310,
+ "last_ms": 1798676798921,
  "next_id": 62,
- "orders": [
-  {
-   "id": "o61",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "qty": 0.0043777,
-   "trigger": 50350,
-   "direction": "above",
-   "stop": 48850.0,
-   "tp": 52500.0,
-   "placed": 1798672959463,
-   "expires": 1798759359463,
-   "note": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -499,6 +496,15 @@
    "trigger": 47400,
    "time": 1798672959463,
    "detail": "cancelled by the brain"
+  },
+  {
+   "id": "o61",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "status": "filled",
+   "trigger": 50350,
+   "time": 1798676520000,
+   "detail": "filled at 50365.1"
   }
  ],
  "funding_rates": {
@@ -746,6 +752,6 @@
  "income": {
   "funding": 0.007280489090998505,
   "carry": 0.15276788021395937,
-  "interest": 0.19060657291648275
+  "interest": 0.1906834025770069
  }
 }
