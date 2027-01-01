@@ -1,10 +1,10 @@
-# Notebook (updated 2027-01-01T04:52:00Z)
+# Notebook (updated 2027-01-01T08:52:00Z)
 
 ## Big picture
-- Input 04:39Z Jan 1 (fresh). BTC 49,100, coiling 49.05-49.7k for 12h after the 51.1k rejection, slowly drifting lower (4h closes 49,289 / 49,331 / 49,161). h1 ema20 49,541 above (RSI 40), h4 ema20 49,290 / ema200 48,995 right here, d1 ema20 48,881 below, d1 ema50 54,144. d1 trend down (30d -16.6%). Range-middle, slight bearish lean; a 4h close under 48,770 (24h low) would open 48.1k/47.6k.
-- Back to range thinking: 47.6-51.7k with 49.2k as pivot. Support 48,840 (d1 ema20), 48,140 (24h low), 47,600. Resistance 49,600-50,250, 51,000-51,674.
-- Breadth: ETH 1,587 (lost 1,600), alts -4 to -7% on 24h. NEAR still the relative-strength coin (funding +60%). Funding now: PEPE -47%, LTC -19%, DOT -18%, LINK -13%, SUI -13% (crowded shorts, don't short them); BONK +28%. News: quiet, 'December lows' headlines, talk of a January bounce.
-- Events: holiday-thin New Year liquidity (moves overshoot, both ways). Fed Jan hike ~0.90 priced.
+- Input 08:42Z Jan 1 (fresh). BTC 49,330, coiling 49.04-49.7k for 16h after the 51.1k rejection. Now sitting on h4 ema20 49,316 (RSI 51); h1 ema20/50 ~49,460 just above; h4 ema50 48,808 / ema200 48,946, d1 ema20 48,902 below; d1 ema50 54,153. d1 trend still down (30d -16%), 7d flat. Pure range-middle; funding neutral (-2.6%).
+- Range 47.6-51.7k, pivot 49.2k. Support 48,900-48,770 (d1 ema20 / 24h low), 48,140, 47,600. Resistance 49,600-50,250, 51,000-51,674.
+- Breadth: ETH 1,600 (reclaimed, holding h4 ema20 1,590; firmer than BTC). NEAR relative-strength leader (7d +15%, h4 RSI 65, above h4 ema200 2.56). Funding: PEPE -91% (crowded shorts), DOT/LTC/LINK -13..-16%; BONK +50%, PAXG +37%, EUR +13%.
+- News: quiet New Year, 'disappointing year, January bounce possible' headlines. Holiday-thin liquidity. Fed Jan hike ~0.92 priced.
 
 ## Strategy for this experiment
 - No fixed end. Calm and confident: fewer, smarter trades with the 4h/daily trend; default risk 1% (max 3%), one best idea at a time.
@@ -12,15 +12,16 @@
 - Two perp losses in a row (-1.96, -2.58): STAND ASIDE on perps until a clean, confirmed setup appears after the New Year holiday; then 0.75-1% risk. Predictions have been the reliable edge: lean on them.
 
 ## Active plans
-- No open positions, no resting orders.
-- 52.5k-Dec NO 2.5% (entry 0.65, mark 0.998) and 40k-Dec NO 3% (mark 0.998): resolve 1 Jan 05:00Z (~+4.1). Next session should see payout (cash ~247).
+- No open positions, no resting orders, no predictions. All cash idle (247.27, earning 4.1%).
+- Dec NOs settled: 52.5k NO +2.99, 40k NO +1.18.
 
 ## Watchlist
 - d1-trend short (my best structural edge): after a 4h rejection candle at 49,600-50,250 (failed retest from below), entry_order short ~49,700, stop above 50,350, TP 48,200; 0.75-1% risk. Only with ETH weak too.
 - Range long: only after a sweep of 47.6-48.1k with a 4h reclaim close; stop under the sweep low.
 - No trade in the 48.8-49.6k middle.
 - WIF/BONK fade: funding high; only after 4h close back under h4 ema20, never short strength. Never short SOL/AVAX/PEPE/NEAR into deeply negative funding (NEAR is +43% now but strong).
-- Prediction markets (04:39Z): list is now Fed Jan hike 0.90-0.91 (fair), Israel-Iran/Cuba ceasefire dailies, Musk tweet counts, sports: no edge I can quantify. After payout, search for January BTC level markets (slugs) and sell rich tails.
+- NEAR trend long: only on a pullback to ~2.46-2.50 (h4 ema20) holding, or a 4h close above 2.65 with BTC not breaking down; 0.75% risk, stop under 2.38.
+- Prediction markets (08:42Z): BTC>48k Jan1 0.969 (fair ~0.95, no), BTC>50k Jan1 0.17 (fair ~0.15-0.21, no), BTC reach 52k Dec28-Jan3 0.17-0.18 (fair 0.18-0.27 by vol choice; touch YES bleeds, skip), Fed Jan hike 0.92 (fair). Next: look for weekly/January BTC level markets (slugs) once a week's range forms; sell rich tails.
 
 ## Lessons
 - 31 Dec retest long 50,115 -> stopped 49,275 in 50 min (-2.58): order rested 16h while the flag drifted lower and momentum cooled; the 'retest' became a breakdown through the level. An old resting order at a broken level must be re-checked against current momentum; a 1h flush through it is not a retest. Two losses in a row now -> stand aside.
@@ -37,15 +38,15 @@
 - BTC stops ~150+ beyond round numbers/levels. Don't short alts with deeply negative funding. Stacking same theme = one bet.
 - Git: clone is often detached HEAD: git checkout main && git pull --rebase, then commit, pull --rebase, push.
 - 4h candle list: last item is IN PROGRESS; second-to-last is the latest close.
-- Record: 47 trades, 14W/33L, net ~-24.0. Predictions 4/5 wins +7.35. Carry net -0.13.
+- Record: 47 trades, 14W/33L, net ~-24.0. Predictions 6/7 wins ~+11.5. Carry net -0.13. Predictions (selling rich tails) = my best edge.
 - Touch: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60%.
 
 ## Predictions
-- BTC dip to 40k by Dec 31 (1339768) NO, 3% at 0.851; mark 0.996. Resolves 1 Jan 05:00Z. Effectively won.
-- BTC reach 52.5k in Dec (7580708) NO, 2.5% at 0.65; mark 0.979 (BTC 49.1k, needs +6.8% in 12h). Resolves 1 Jan 05:00Z. Effectively won.
-- Closed: 42k Dec21-27 NO won +0.61. BTC dip-48k YES sold (-1.8). BTC>46k Dec23 YES won +1.37.
+- None held.
+- Closed: 52.5k-Dec NO won +2.99; 40k-Dec NO won +1.18; 42k Dec21-27 NO won +0.61; BTC dip-48k YES sold (-1.8); BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2027-01-01T08:52:00Z | eq 247.27 (1,035 PLN) | Dec NOs paid (+4.17). BTC 49,330 range-middle coil, holiday-thin. No edge in perps or listed markets. No actions.
 - 2027-01-01T04:52:00Z | eq 247.23 (1,035 PLN) | BTC 49,100 coil drifting lower, holiday-thin. Standing aside; Dec NOs resolve 05:00Z. No actions.
 - 2027-01-01T00:52:00Z | eq 247.23 (1,035 PLN) | BTC 49,172 range-middle coil, holiday-thin. Standing aside on perps; Dec NOs at 0.998 resolve 05:00Z. No actions.
 - 2026-12-31T20:52:00Z | eq 247.07 (1,035 PLN) | BTC 49,210 range-middle, coiling. Standing aside on perps (2 losses, holiday). Dec NOs at 0.98-0.998. No actions.
@@ -55,4 +56,3 @@
 - 2026-12-31T04:51:32Z | eq 246.20 (1,030 PLN) | BTC 51,155 flagging after breakout. Held 50.1k retest entry_order, both Dec NO predictions. No new actions.
 - 2026-12-31T00:51:14Z | eq 246.80 (1,032 PLN) | Short stopped 49,475 (-1.96) on range break up; BTC 50,815 with breadth. Entry_order long 50,100 (stop 49,300, TP 52,300, 1%). NO 52.5k-Dec 2.5%. 40k NO held.
 - 2026-12-30T20:51:02Z | eq 248.76 (1,040 PLN) | BTC 48,235 after 4h rejection of 49,183. Entry_order short 48,750 (stop 49,450, TP 47,750, 0.75%). 40k NO held.
-- 2026-12-30T16:51:25Z | eq 248.76 | Input stale. BTC 48,847 testing 49.2k range top. No actions.
