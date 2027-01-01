@@ -1,15 +1,15 @@
 {
- "cash": 127.07497870228217,
+ "cash": 127.07498809453855,
  "positions": {
   "BTCUSDT": {
    "side": "short",
    "qty": 0.0035271,
    "entry": 47935.615,
-   "stop": 49400.0,
+   "stop": 48300.0,
    "tp": 45800.0,
    "opened": 1798838280000,
    "entry_fee": 0.09299053921657499,
-   "mark": 47432.7,
+   "mark": 47376.4,
    "note": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf."
   }
  },
@@ -233,23 +233,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798845705072,
+ "last_ms": 1798845765067,
  "next_id": 68,
- "orders": [
-  {
-   "id": "o65",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "qty": 0.088583,
-   "trigger": 1668,
-   "direction": "above",
-   "stop": 1610.0,
-   "tp": 1760.0,
-   "placed": 1798744907355,
-   "expires": 1798917707355,
-   "note": "Upside bracket on the stronger major (re-sent): ETH held above h4 EMA200 1,519 with d1 RSI 52; trigger 1,668 beyond the 1,657.78 24h wick and 1,650/1,660 numbers, so a fill means the flush was a shakeout and negative-funding alt shorts get squeezed. Stop 1,610 (~3.5 h1 ATR), target 1,760."
-  }
- ],
+ "orders": [],
  "order_events": [
   {
    "id": "o2",
@@ -565,6 +551,15 @@
    "trigger": 47950,
    "time": 1798838280000,
    "detail": "filled at 47935.6"
+  },
+  {
+   "id": "o65",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1668,
+   "time": 1798845765067,
+   "detail": "cancelled by the brain"
   }
  ],
  "funding_rates": {
@@ -812,6 +807,6 @@
  "income": {
   "funding": 0.026232777124456656,
   "carry": 0.15276788021395937,
-  "interest": 0.21846665294020737
+  "interest": 0.2184760451966014
  }
 }
