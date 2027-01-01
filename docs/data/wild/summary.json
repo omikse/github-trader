@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:18:43Z",
+ "updated": "2027-01-01T09:21:43Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,9 +8,9 @@
  "equity_pln": 554.91,
  "return_pct": -44.89,
  "max_drawdown_pct": 47.03,
- "control_pln": 947.81,
+ "control_pln": 948.49,
  "control_trades": 8,
- "hodl_pln": 1113.0,
+ "hodl_pln": 1112.64,
  "spx_pln": 1016.56,
  "positions": [],
  "closed_trades": [
@@ -227,22 +227,37 @@
  ],
  "trade_count": 15,
  "win_rate_pct": 20.0,
- "brain_calls_today": 4,
+ "brain_calls_today": 5,
  "last_decision": {
-  "time": "2027-01-01T07:42:43Z",
+  "time": "2027-01-01T09:21:43Z",
   "trigger": "brain session",
-  "decided_at": "2027-01-01T07:22:00Z",
+  "decided_at": "2027-01-01T09:21:02Z",
   "model": "claude-opus-5-5",
   "equity_usd": 132.52,
-  "equity_pln": 554.9,
+  "equity_pln": 554.91,
   "events": [],
-  "market_view": "BTC 49,160 still coiling 49.04-49.43k on pinned h4 EMAs; ETH 1,595. Range resolution bracket (BTC short <47,950 / ETH long >1,668) stays the play. Input is 61 min stale (engine stalled since 06:24Z), so per plan I change nothing.",
-  "watch_next": "Engine back alive; BTC break <48k or ETH >1,668 fills the bracket -> cancel the other leg; BTC h4 close >50.2k cancels the short.",
-  "news": "No fresh market-moving crypto or macro news on New Year's Day.",
-  "actions": []
+  "market_view": "BTC 49.42k still coiling inside 49.04-49.50k on flat h1/h4 EMAs; ETH 1,604 firmer above its h4 EMAs. NEAR is the relative-strength alt (+14.5% 7d, above h4 EMA20/50, h4 RSI 65) and its funding has flipped to -15.8% APR: shorts are now paying to fade it.",
+  "watch_next": "Which side of the bracket fills (BTC <47,950 or ETH >1,668); NEAR trade above 2.70; BTC h4 close >50.2k or <48k.",
+  "news": "No fresh catalyst on New Year's Day: 'burned investors' mood after BTC's worst quarter since 2022; no new Iran-ceasefire news.",
+  "actions": [
+   {
+    "type": "entry_order",
+    "symbol": "NEARUSDT",
+    "side": "long",
+    "trigger": 2.715,
+    "stop": 2.585,
+    "take_profit": 2.95,
+    "risk_pct": 0.04,
+    "expires_hours": 48,
+    "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes.",
+    "invalidation": "Fails back below 2.585 after triggering, or BTC breaks below 48k first (cancel the order).",
+    "result": "done",
+    "detail": "long 39.859 when price goes above 2.715 (risk 4.0%, stop 2.585, target 2.95, expires in 48h) ok"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 132.518154,
+ "cash_usd": 132.518185,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -295,6 +310,17 @@
    "qty": 0.088583,
    "expires": 1798917707355,
    "note": "Upside bracket on the stronger major (re-sent): ETH held above h4 EMA200 1,519 with d1 RSI 52; trigger 1,668 beyond the 1,657.78 24h wick and 1,650/1,660 numbers, so a fill means the flush was a shakeout and negative-funding alt shorts get squeezed. Stop 1,610 (~3.5 h1 ATR), target 1,760."
+  },
+  {
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "trigger": 2.715,
+   "direction": "above",
+   "stop": 2.585,
+   "tp": 2.95,
+   "qty": 39.859,
+   "expires": 1798968103790,
+   "note": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
   }
  ],
  "balance_warning": false,

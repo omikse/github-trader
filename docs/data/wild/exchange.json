@@ -1,5 +1,5 @@
 {
- "cash": 132.51815373300673,
+ "cash": 132.5181848425418,
  "positions": {},
  "closed": [
   {
@@ -208,8 +208,8 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798795123266,
- "next_id": 66,
+ "last_ms": 1798795303790,
+ "next_id": 67,
  "orders": [
   {
    "id": "o64",
@@ -236,6 +236,19 @@
    "placed": 1798744907355,
    "expires": 1798917707355,
    "note": "Upside bracket on the stronger major (re-sent): ETH held above h4 EMA200 1,519 with d1 RSI 52; trigger 1,668 beyond the 1,657.78 24h wick and 1,650/1,660 numbers, so a fill means the flush was a shakeout and negative-funding alt shorts get squeezed. Stop 1,610 (~3.5 h1 ATR), target 1,760."
+  },
+  {
+   "id": "o66",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 39.859,
+   "trigger": 2.715,
+   "direction": "above",
+   "stop": 2.585,
+   "tp": 2.95,
+   "placed": 1798795303790,
+   "expires": 1798968103790,
+   "note": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
   }
  ],
  "order_events": [
@@ -782,6 +795,6 @@
  "income": {
   "funding": 0.00298346381291499,
   "carry": 0.15276788021395937,
-  "interest": 0.21006903869098636
+  "interest": 0.21010014822607032
  }
 }
