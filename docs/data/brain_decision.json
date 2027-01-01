@@ -1,9 +1,13 @@
 {
-  "id": "2027-01-01T08:52:00Z",
-  "decided_at": "2027-01-01T08:52:00Z",
+  "id": "2027-01-01T12:52:00Z",
+  "decided_at": "2027-01-01T12:52:00Z",
   "model": "claude-opus-5-5",
-  "market_view": "BTC 49,330 coiling in the middle of its 47.6-51.7k range for 16h after the 51.1k rejection; d1 trend down, 4h neutral, holiday-thin. ETH firmer at 1,600, NEAR the relative-strength leader.",
-  "news": "Quiet New Year; headlines on a disappointing 2026 and a possible January bounce. Both December NO predictions settled as wins (+4.17).",
-  "watch_next": "4h rejection at 49.6-50.25k for a d1-trend short (with ETH weak); sweep-and-reclaim of 47.6-48.1k for a long; NEAR pullback to 2.46-2.50 holding; new weekly BTC level markets to sell rich tails.",
-  "actions": []
+  "market_view": "BTC 49.4k still coiling mid-range (49.0-49.7k) for 20h, holiday-thin; ETH firm above h4 ema20. NEAR is the relative-strength leader and broke out of 2.65 on a 4h close with funding -49% (crowded shorts), but 2.71 is extended (h4 RSI 71), so I want the retest rather than a chase.",
+  "news": "Quiet New Year; no market-moving crypto or macro news, Fed January hike ~92% priced.",
+  "watch_next": "Whether NEAR retests 2.64 and holds (fill) or flushes through it (cancel); BTC 48,770 support and 49.6-50.25k resistance for a d1-trend short setup.",
+  "actions": [
+    {"type": "entry_order", "symbol": "NEARUSDT", "side": "long", "trigger": 2.64, "stop": 2.52, "take_profit": 2.98, "risk_pct": 0.0075, "expires_hours": 24,
+     "reason": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R).",
+     "invalidation": "NEAR 1h close below 2.60 / 4h close below 2.56, or BTC loses 48,770."}
+  ]
 }
