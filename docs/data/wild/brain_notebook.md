@@ -1,4 +1,4 @@
-# Notebook (updated 2027-01-01T13:22:00Z)
+# Notebook (updated 2027-01-01T15:22:00Z)
 
 ## Big picture
 Input 13:12Z Jan 1 (fresh): BTC 49,451 still coiling 49.04-49.6k on h1/h4 EMAs (h4 RSI 52); 24h range 48,768-51,166. ETH 1,617.7 firm (h1 RSI 59, above all h4 EMAs), 24h high 1,650. NEAR 2.7103 BROKE OUT (filled 2.7158), 24h high 2.7208, +20% 7d, h4 RSI 71; funding now -35% = shorts paying harder, squeeze fuel. AVAX/DOT/ADA/WIF +0.6-1.3% 1h: alts bid. Funding: PEPE +31%, BONK +27%, PAXG +30%, EUR +33%; LINK -16%, XRP -11%, DOT -9%. Context: year-end flush 51.2k -> 48.77k; d1 EMA20 48.9k below, d1 EMA50 54.2k above; alts bouncing +1-2.5% 4h (New Year risk-on drift).
@@ -40,6 +40,7 @@ Carry: only funding >50% APR on 3 looks (positive); none now - funding negative 
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2027-01-01T15:22:00Z | equity $132.40 (554 PLN) | ENGINE STALLED (input 13:21Z, ~2h old, no bot commit since 13:22Z). No change per stall rule: NEAR long (stop 2.585/TP 2.95) + BTC/ETH bracket stay. No fresh news found.
 - 2027-01-01T13:22:00Z | equity $132.23 (554 PLN) | NEAR long breakout FILLED 11:17Z @2.716 (now 2.710), holding plan (stop 2.585/TP 2.95). BTC/ETH bracket kept. No news, no 10-pt Polymarket edge.
 - 2027-01-01T11:22:00Z | equity $132.52 (555 PLN) | No change: three breakout orders resting (BTC short <47,950 / ETH long >1,668 / NEAR long >2.715). NEAR 2.69 pressing trigger, alts bid into New Year; no 10-pt Polymarket edge.
 - 2027-01-01T09:21:00Z | equity $132.52 (555 PLN) | Bracket kept (BTC short <47,950 / ETH long >1,668). Added NEAR long breakout order >2.715 (stop 2.585, TP 2.95, 4%): RS leader, funding flipped negative. No Polymarket edge.
@@ -49,4 +50,3 @@ Carry: only funding >50% APR on 3 looks (positive); none now - funding negative 
 - 2027-01-01T01:24:00Z | equity $132.51 (555 PLN) | No change: bracket resting (BTC short <47,950 / ETH long >1,668). BTC 49.17k pinned on h4 EMAs over New Year; no news, no 10-pt Polymarket edge.
 - 2026-12-31T23:21:00Z | equity $132.51 (555 PLN) | No change: bracket resting (BTC short <47,950 / ETH long >1,668). BTC 49.2k on h4 EMAs, NYE drift; no 10-pt Polymarket edge.
 - 2026-12-31T21:21:30Z | equity $132.51 (555 PLN) | No change: bracket confirmed resting (BTC short <47,950 / ETH long >1,668). BTC 49.18k dead NYE drift; no 10-pt Polymarket edge.
-- 2026-12-31T19:21:00Z | equity $132.51 (555 PLN) | Engine stall dropped the 17:22 bracket; re-sent identical BTC short <47,950 / ETH long >1,668 (4% each, 48h). No Polymarket edge, no fresh news.
