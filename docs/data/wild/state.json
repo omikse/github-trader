@@ -235,7 +235,7 @@
    "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
   }
  ],
- "last_closed_check_ms": 1798845765067,
+ "last_closed_check_ms": 1798846245127,
  "seen_order_events": [
   "o2:cancelled",
   "o3:filled",
@@ -271,12 +271,24 @@
   "o58:cancelled",
   "o61:filled",
   "o66:filled",
-  "o64:filled"
+  "o64:filled",
+  "o65:cancelled"
  ],
  "day": "2027-01-01",
  "day_start_equity": 132.51238495620728,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "order_cancelled",
+   "id": "o65",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "status": "cancelled",
+   "trigger": 1668,
+   "time": 1798845765067,
+   "detail": "cancelled by the brain"
+  }
+ ],
  "control": {
   "equity": 227.46924843899546,
   "pos": {
@@ -289,7 +301,7 @@
   "trades": 8,
   "wins": 3
  },
- "last_btc": 47376.4,
+ "last_btc": 47072.1,
  "spx_start": 7196.60009765625,
  "spx_at": 1798845797.219241,
  "spx_last": 7265.61,
