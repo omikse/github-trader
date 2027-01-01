@@ -1,35 +1,49 @@
 {
- "updated": "2027-01-01T21:13:46Z",
+ "updated": "2027-01-01T21:21:46Z",
  "status": "live",
  "start": "2026-12-18T05:56:56Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1874,
- "equity_pln": 538.67,
- "return_pct": -46.5,
- "max_drawdown_pct": 47.6,
- "control_pln": 990.51,
+ "equity_pln": 530.56,
+ "return_pct": -47.31,
+ "max_drawdown_pct": 48.3,
+ "control_pln": 1004.77,
  "control_trades": 8,
- "hodl_pln": 1089.79,
+ "hodl_pln": 1082.04,
  "spx_pln": 1016.56,
  "positions": [
   {
-   "symbol": "NEARUSDT",
-   "side": "long",
-   "size": 39.859,
-   "entry": 2.7158144999999996,
-   "mark": 2.6189,
-   "upnl": -3.862915055499983,
-   "stop": 2.585,
-   "tp": 2.95,
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "size": 0.0035271,
+   "entry": 47935.615,
+   "mark": 48042.8,
+   "upnl": -0.37805221350001744,
+   "stop": 49400.0,
+   "tp": 45800.0,
    "liq": null,
    "leverage": null,
-   "opened": 1798802220000,
-   "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes.",
-   "upnl_pln": -16.18
+   "opened": 1798838280000,
+   "reason": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf.",
+   "upnl_pln": -1.58
   }
  ],
  "closed_trades": [
+  {
+   "id": "t67",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 39.859,
+   "entry": 2.7158144999999996,
+   "exit": 2.5837075,
+   "pnl": -5.3818,
+   "time": 1798838340000,
+   "why": "stop",
+   "opened": 1798802220000,
+   "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes.",
+   "pnl_pln": -22.54
+  },
   {
    "id": "t63",
    "symbol": "BTCUSDT",
@@ -241,24 +255,49 @@
    "pnl_pln": -32.94
   }
  ],
- "trade_count": 15,
- "win_rate_pct": 20.0,
- "brain_calls_today": 10,
+ "trade_count": 16,
+ "win_rate_pct": 18.8,
+ "brain_calls_today": 11,
  "last_decision": {
-  "time": "2027-01-01T19:21:46Z",
+  "time": "2027-01-01T21:21:46Z",
   "trigger": "brain session",
-  "decided_at": "2027-01-01T19:22:00Z",
+  "decided_at": "2027-01-01T21:21:08Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 130.73,
-  "equity_pln": 547.44,
-  "events": [],
-  "market_view": "BTC 48.95k drifting down inside the 48.3-49.7k range, testing d1 EMA20/h4 EMA200 ~48.85k; ETH 1,609 faded from 1,627 high; NEAR 2.662 pulled back from 2.744 but holds above h1 EMA20 and the 2.62 breakout base.",
-  "watch_next": "BTC < 47,950 fills the short (then cancel ETH order, consider closing NEAR); ETH > 1,668 fills the long; NEAR h4 close < 2.62 = exit; NEAR > 2.82 = stop to 2.70.",
-  "news": "Quiet New Year's Day; Polymarket Israel-Iran ceasefire odds keep sliding (Jan 2 0.61) with no verifiable headline - risk-off tail.",
+  "equity_usd": 126.77,
+  "equity_pln": 530.85,
+  "events": [
+   {
+    "type": "order_filled",
+    "id": "o64",
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "status": "filled",
+    "trigger": 47950,
+    "time": 1798838280000,
+    "detail": "filled at 47935.6"
+   },
+   {
+    "type": "position_closed",
+    "id": "t67",
+    "symbol": "NEARUSDT",
+    "side": "long",
+    "qty": 39.859,
+    "entry": 2.7158144999999996,
+    "exit": 2.5837075,
+    "pnl": -5.3818,
+    "time": 1798838340000,
+    "why": "stop",
+    "opened": 1798802220000,
+    "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
+   }
+  ],
+  "market_view": "BTC 48,387 broke the 48,345 wick to a new 48,206 low, h1 RSI 32 under all h1 EMAs and slipping below d1 EMA20/h4 EMA200 (~48.8k): the 48k shelf is the last floor. ETH 1,586 lost its h1 EMA20/50; NEAR long 2.624 faded but still above its 2.585 stop and the last h4 close (2.682) held the breakout base.",
+  "watch_next": "BTC < 47,950 fills the short (then cancel ETH order and close NEAR unless it holds > 2.62); NEAR h4 close < 2.62 = exit; NEAR > 2.82 = stop to 2.70; Iran strike headlines.",
+  "news": "Israel on 'maximal alert' as Trump weighs Iran strikes (Times of Israel, Jan 1); Polymarket Israel-Iran ceasefire through Jan 2 collapsed to 0.41, a risk-off catalyst for the BTC breakdown.",
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 132.496367,
+ "cash_usd": 127.08116,
  "start_usd": 240.46,
  "start_btc": 44706.8,
  "control_live": {
@@ -290,17 +329,6 @@
   "EURUSDT": "EURUSD"
  },
  "orders": [
-  {
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "trigger": 47950,
-   "direction": "below",
-   "stop": 49400.0,
-   "tp": 45800.0,
-   "qty": 0.0035271,
-   "expires": 1798917707355,
-   "note": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf."
-  },
   {
    "symbol": "ETHUSDT",
    "side": "long",

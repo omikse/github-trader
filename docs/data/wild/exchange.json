@@ -1,16 +1,16 @@
 {
- "cash": 132.49636665551878,
+ "cash": 127.08116037686746,
  "positions": {
-  "NEARUSDT": {
-   "side": "long",
-   "qty": 39.859,
-   "entry": 2.7158144999999996,
-   "stop": 2.585,
-   "tp": 2.95,
-   "opened": 1798802220000,
-   "entry_fee": 0.059537307585525,
-   "mark": 2.6189,
-   "note": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
+  "BTCUSDT": {
+   "side": "short",
+   "qty": 0.0035271,
+   "entry": 47935.615,
+   "stop": 49400.0,
+   "tp": 45800.0,
+   "opened": 1798838280000,
+   "entry_fee": 0.09299053921657499,
+   "mark": 48042.8,
+   "note": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf."
   }
  },
  "closed": [
@@ -208,6 +208,19 @@
    "why": "stop",
    "opened": 1798676520000,
    "reason": "Range breakout long: BTC broke the 47.6-49.2k box and reclaimed h4 EMA200 49.38k; trigger 50,350 sits beyond the 49,923 latest wick AND the 50k round number; stop 48,850 (~3.5 h1 ATR, below EMA200 and 49.2k box top); target 52.5k just under the 52.76k daily close shelf."
+  },
+  {
+   "id": "t67",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 39.859,
+   "entry": 2.7158144999999996,
+   "exit": 2.5837075,
+   "pnl": -5.3818,
+   "time": 1798838340000,
+   "why": "stop",
+   "opened": 1798802220000,
+   "reason": "NEAR relative-strength breakout re-entry: +14.5% 7d, higher lows above h4 EMA20/50 (2.46/2.36), funding flipped to -15.8% APR (crowded shorts = squeeze fuel). Trigger 2.715 sits beyond the 2.6999 wick AND 2.70 round number and through the d1 EMA50 2.76 zone; stop 2.585 (~3 h1 ATR) back under the breakout base; target 2.95 toward the early-December 2.8-2.9 closes."
   }
  ],
  "fills": [
@@ -220,22 +233,9 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798838026588,
- "next_id": 67,
+ "last_ms": 1798838506904,
+ "next_id": 68,
  "orders": [
-  {
-   "id": "o64",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "qty": 0.0035271,
-   "trigger": 47950,
-   "direction": "below",
-   "stop": 49400.0,
-   "tp": 45800.0,
-   "placed": 1798744907355,
-   "expires": 1798917707355,
-   "note": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf."
-  },
   {
    "id": "o65",
    "symbol": "ETHUSDT",
@@ -556,6 +556,15 @@
    "trigger": 2.715,
    "time": 1798802220000,
    "detail": "filled at 2.71581"
+  },
+  {
+   "id": "o64",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "status": "filled",
+   "trigger": 47950,
+   "time": 1798838280000,
+   "detail": "filled at 47935.6"
   }
  ],
  "funding_rates": {
@@ -803,6 +812,6 @@
  "income": {
   "funding": 0.033541027868587515,
   "carry": 0.15276788021395937,
-  "interest": 0.21726170473276862
+  "interest": 0.21734007678140072
  }
 }
