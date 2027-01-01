@@ -689,11 +689,28 @@
    "reason": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
   }
  ],
- "last_closed_check_ms": 1798781014228,
+ "last_closed_check_ms": 1798781494234,
  "day": "2027-01-01",
  "day_start_equity": 247.18790561266005,
  "paused_day": null,
- "pending_events": [],
+ "pending_events": [
+  {
+   "type": "prediction_settled",
+   "id": "p162",
+   "market": "7580708",
+   "question": "Will Bitcoin reach $52,500 in December?",
+   "outcome": "No",
+   "shares": 9.492461538461537,
+   "entry": 0.65,
+   "exit": 1.0,
+   "cost": 6.5023,
+   "pnl": 2.9901,
+   "time": 1798781073989,
+   "opened": 1798678357328,
+   "why": "resolved win",
+   "reason": "BTC reach 52,500 in December: ~28h left, needs +3.3% touch. Touch model 2*N(-0.0326/(0.55*sqrt(28/8760))) ~0.29; even with momentum fat tails ~0.33. Yes bid 0.392 -> NO ~0.61 vs fair ~0.68-0.71. Selling a rich short-horizon tail, per my lessons."
+  }
+ ],
  "last_brain": "2026-10-21T22:31:35Z",
  "control": {
   "equity": 306.8810376153353,
@@ -702,7 +719,7 @@
   "trades": 32,
   "wins": 16
  },
- "last_btc": 49077.3,
+ "last_btc": 49119.6,
  "seen_order_events": [
   "o2:filled",
   "o1:cancelled",
