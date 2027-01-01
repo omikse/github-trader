@@ -1,5 +1,5 @@
 {
- "cash": 247.27656636743288,
+ "cash": 247.27672073574112,
  "positions": {},
  "closed": [
   {
@@ -620,9 +620,23 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798807425782,
- "next_id": 164,
- "orders": [],
+ "last_ms": 1798807905838,
+ "next_id": 165,
+ "orders": [
+  {
+   "id": "o164",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 15.089,
+   "trigger": 2.64,
+   "direction": "below",
+   "stop": 2.52,
+   "tp": 2.98,
+   "placed": 1798807905838,
+   "expires": 1798894305838,
+   "note": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R)."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -1761,6 +1775,6 @@
  "income": {
   "funding": 0.8262331933826673,
   "carry": -0.13041443135238606,
-  "interest": 1.7903557267458536
+  "interest": 1.7905100950540946
  }
 }
