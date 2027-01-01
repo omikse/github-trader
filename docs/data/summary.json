@@ -1,18 +1,34 @@
 {
- "updated": "2027-01-01T20:51:33Z",
+ "updated": "2027-01-01T20:59:33Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1874,
- "equity_pln": 1035.49,
- "return_pct": -3.83,
+ "equity_pln": 1036.03,
+ "return_pct": -3.78,
  "max_drawdown_pct": 13.94,
- "control_pln": 1306.33,
+ "control_pln": 1312.79,
  "control_trades": 32,
- "hodl_pln": 622.4,
+ "hodl_pln": 620.92,
  "spx_pln": 1008.52,
- "positions": [],
+ "positions": [
+  {
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "size": 15.089,
+   "entry": 2.6407920000000003,
+   "mark": 2.6505,
+   "upnl": 0.14648401199999742,
+   "stop": 2.52,
+   "tp": 2.98,
+   "liq": null,
+   "leverage": null,
+   "opened": 1798836840000,
+   "reason": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R).",
+   "upnl_pln": 0.61
+  }
+ ],
  "closed_trades": [
   {
    "id": "t161",
@@ -686,7 +702,7 @@
   "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 247.285978,
+ "cash_usd": 247.264213,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -717,19 +733,7 @@
   "PAXGUSDT": "PAXGUSD",
   "EURUSDT": "EURUSD"
  },
- "orders": [
-  {
-   "symbol": "NEARUSDT",
-   "side": "long",
-   "trigger": 2.64,
-   "direction": "below",
-   "stop": 2.52,
-   "tp": 2.98,
-   "qty": 15.089,
-   "expires": 1798894305838,
-   "note": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R)."
-  }
- ],
+ "orders": [],
  "balance_warning": false,
  "other_value_usd": 0,
  "predictions": [],
