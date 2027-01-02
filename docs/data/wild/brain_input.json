@@ -1,14 +1,14 @@
 {
- "time_utc": "2027-01-02T08:53:09Z",
+ "time_utc": "2027-01-02T09:03:09Z",
  "experiment_ends_utc": "2030-12-31T21:00:00Z",
  "account": {
-  "equity_usd": 131.1,
-  "equity_pln": 548.98,
+  "equity_usd": 130.66,
+  "equity_pln": 547.14,
   "start_pln": 1000.0,
-  "return_pct": -45.48,
+  "return_pct": -45.66,
   "peak_equity_usd": 248.17,
   "today_start_equity_usd": 129.41,
-  "position_size_vs_equity": 1.26
+  "position_size_vs_equity": 1.27
  },
  "positions": [
   {
@@ -16,9 +16,9 @@
    "side": "short",
    "size": 0.0035271,
    "entry": 47935.615,
-   "mark": 46786.9,
-   "pnl_usd": 4.05,
-   "pnl_pct_of_equity": 3.09,
+   "mark": 46917.0,
+   "pnl_usd": 3.59,
+   "pnl_pct_of_equity": 2.75,
    "stop": 47700.0,
    "take_profit": 45800.0,
    "why_opened": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf.",
@@ -216,35 +216,35 @@
  "markets": {
   "BTCUSDT": {
    "symbol": "BTCUSDT",
-   "price": 46786.9,
-   "change_15m": -0.02,
-   "change_1h": 0.1,
-   "change_4h": 0.1,
-   "change_24h": -5.15,
+   "price": 46916.9,
+   "change_15m": 0.05,
+   "change_1h": 0.05,
+   "change_4h": 0.38,
+   "change_24h": -5.09,
    "high_24h": 49597.2,
    "low_24h": 46342.5,
    "h1": {
-    "ema20": 47670.5673,
-    "ema50": 48471.8713,
-    "ema200": 49077.6075,
-    "rsi14": 26.82,
-    "atr14": 400.8975,
-    "atr_pct": 0.86
+    "ema20": 47607.8112,
+    "ema50": 48414.8451,
+    "ema200": 49065.088,
+    "rsi14": 30.22,
+    "atr14": 376.9477,
+    "atr_pct": 0.8
    },
    "h4": {
-    "ema20": 48519.6645,
-    "ema50": 48559.0895,
-    "ema200": 48582.6165,
-    "rsi14": 32.84
+    "ema20": 48532.0454,
+    "ema50": 48564.1876,
+    "ema200": 48583.2665,
+    "rsi14": 34.32
    },
-   "funding_pct_per_hour": 0.00114,
-   "funding_apr_pct": 10.0,
+   "funding_pct_per_hour": 2e-05,
+   "funding_apr_pct": 0.2,
    "d1": {
-    "ema20": 48527.8985,
-    "ema50": 53792.1358,
-    "rsi14": 41.58,
-    "change_7d": -5.09,
-    "change_30d": -11.32,
+    "ema20": 48540.2795,
+    "ema50": 53797.2338,
+    "rsi14": 41.9,
+    "change_7d": -4.83,
+    "change_30d": -11.08,
     "high_30d": 53518.3,
     "low_30d": 40702.6
    },
@@ -278,10 +278,9 @@
     49944.1,
     49331.0,
     47321.1,
-    46786.9
+    46916.9
    ],
    "last_24_hourly_closes": [
-    49435.6,
     49518.6,
     49408.3,
     49320.9,
@@ -304,7 +303,8 @@
     46811.8,
     46869.4,
     46738.1,
-    46786.9
+    46891.6,
+    46916.9
    ],
    "last_6_4h_candles": [
     {
@@ -341,41 +341,41 @@
      "o": 46738.1,
      "h": 46957.0,
      "l": 46675.7,
-     "c": 46786.9
+     "c": 46916.9
     }
    ]
   },
   "ETHUSDT": {
    "symbol": "ETHUSDT",
-   "price": 1518.5,
-   "change_15m": -0.12,
-   "change_1h": -0.16,
-   "change_4h": -0.16,
-   "change_24h": -5.05,
+   "price": 1523.77,
+   "change_15m": 0.12,
+   "change_1h": 0.12,
+   "change_4h": 0.19,
+   "change_24h": -5.35,
    "high_24h": 1627.51,
    "low_24h": 1511.29,
    "h1": {
-    "ema20": 1556.0095,
-    "ema50": 1576.7726,
-    "ema200": 1576.4892,
-    "rsi14": 24.96,
-    "atr14": 14.4705,
-    "atr_pct": 0.95
+    "ema20": 1553.232,
+    "ema50": 1574.8225,
+    "ema200": 1576.282,
+    "rsi14": 27.86,
+    "atr14": 13.6597,
+    "atr_pct": 0.9
    },
    "h4": {
-    "ema20": 1573.7226,
-    "ema50": 1566.9358,
-    "ema200": 1514.9872,
-    "rsi14": 35.78
+    "ema20": 1574.2245,
+    "ema50": 1567.1425,
+    "ema200": 1515.0136,
+    "rsi14": 37.06
    },
-   "funding_pct_per_hour": -0.00192,
-   "funding_apr_pct": -16.8,
+   "funding_pct_per_hour": -0.00205,
+   "funding_apr_pct": -18.0,
    "d1": {
-    "ema20": 1545.561,
-    "ema50": 1655.6109,
-    "rsi14": 45.73,
-    "change_7d": -3.77,
-    "change_30d": -5.76,
+    "ema20": 1546.0629,
+    "ema50": 1655.8176,
+    "rsi14": 46.23,
+    "change_7d": -3.44,
+    "change_30d": -5.44,
     "high_30d": 1657.78,
     "low_30d": 1240.01
    },
@@ -409,10 +409,9 @@
     1594.31,
     1597.64,
     1548.52,
-    1518.5
+    1523.77
    ],
    "last_24_hourly_closes": [
-    1609.92,
     1617.82,
     1612.21,
     1613.31,
@@ -435,7 +434,8 @@
     1524.64,
     1524.33,
     1520.86,
-    1518.5
+    1521.9,
+    1523.77
    ],
    "last_6_4h_candles": [
     {
@@ -472,41 +472,41 @@
      "o": 1520.79,
      "h": 1525.41,
      "l": 1516.92,
-     "c": 1518.5
+     "c": 1523.77
     }
    ]
   },
   "SOLUSDT": {
    "symbol": "SOLUSDT",
-   "price": 57.36,
-   "change_15m": 0.05,
-   "change_1h": 0.31,
-   "change_4h": 0.31,
-   "change_24h": -4.72,
+   "price": 57.53,
+   "change_15m": 0.16,
+   "change_1h": 0.16,
+   "change_4h": 0.61,
+   "change_24h": -5.05,
    "high_24h": 61.23,
    "low_24h": 57.09,
    "h1": {
-    "ema20": 58.5564,
-    "ema50": 59.3628,
-    "ema200": 60.0016,
-    "rsi14": 31.99,
-    "atr14": 0.5797,
-    "atr_pct": 1.01
+    "ema20": 58.4656,
+    "ema50": 59.2939,
+    "ema200": 59.9825,
+    "rsi14": 34.57,
+    "atr14": 0.5511,
+    "atr_pct": 0.96
    },
    "h4": {
-    "ema20": 59.3351,
-    "ema50": 59.5455,
-    "ema200": 60.3465,
-    "rsi14": 36.21
+    "ema20": 59.3522,
+    "ema50": 59.5526,
+    "ema200": 60.3473,
+    "rsi14": 37.58
    },
-   "funding_pct_per_hour": -0.0016,
-   "funding_apr_pct": -14.0,
+   "funding_pct_per_hour": -0.00501,
+   "funding_apr_pct": -43.9,
    "d1": {
-    "ema20": 59.7683,
-    "ema50": 66.3007,
-    "rsi14": 39.75,
-    "change_7d": -4.27,
-    "change_30d": -16.45,
+    "ema20": 59.7854,
+    "ema50": 66.3078,
+    "rsi14": 40.15,
+    "change_7d": -3.99,
+    "change_30d": -16.2,
     "high_30d": 69.74,
     "low_30d": 52.92
    },
@@ -540,10 +540,9 @@
     60.35,
     59.72,
     58.58,
-    57.36
+    57.54
    ],
    "last_24_hourly_closes": [
-    60.59,
     60.87,
     60.64,
     60.65,
@@ -566,7 +565,8 @@
     57.35,
     57.37,
     57.18,
-    57.36
+    57.44,
+    57.53
    ],
    "last_6_4h_candles": [
     {
@@ -601,43 +601,43 @@
     },
     {
      "o": 57.19,
-     "h": 57.47,
+     "h": 57.54,
      "l": 57.09,
-     "c": 57.36
+     "c": 57.54
     }
    ]
   },
   "XRPUSDT": {
    "symbol": "XRPUSDT",
-   "price": 0.71571,
-   "change_15m": 0.05,
-   "change_1h": 0.14,
-   "change_4h": 0.14,
-   "change_24h": -3.64,
+   "price": 0.71665,
+   "change_15m": 0.03,
+   "change_1h": 0.03,
+   "change_4h": 0.27,
+   "change_24h": -4.0,
    "high_24h": 0.7548,
    "low_24h": 0.71315,
    "h1": {
-    "ema20": 0.7282,
-    "ema50": 0.7383,
-    "ema200": 0.7721,
-    "rsi14": 28.58,
-    "atr14": 0.0057,
-    "atr_pct": 0.8
+    "ema20": 0.7272,
+    "ema50": 0.7375,
+    "ema200": 0.7716,
+    "rsi14": 30.26,
+    "atr14": 0.0054,
+    "atr_pct": 0.75
    },
    "h4": {
-    "ema20": 0.7419,
-    "ema50": 0.758,
+    "ema20": 0.742,
+    "ema50": 0.7581,
     "ema200": 0.7904,
-    "rsi14": 30.2
+    "rsi14": 30.96
    },
-   "funding_pct_per_hour": -0.00082,
-   "funding_apr_pct": -7.2,
+   "funding_pct_per_hour": -0.00065,
+   "funding_apr_pct": -5.7,
    "d1": {
-    "ema20": 0.7723,
+    "ema20": 0.7724,
     "ema50": 0.8642,
-    "rsi14": 33.67,
-    "change_7d": -10.98,
-    "change_30d": -15.73,
+    "rsi14": 33.8,
+    "change_7d": -10.86,
+    "change_30d": -15.62,
     "high_30d": 0.87127,
     "low_30d": 0.65
    },
@@ -671,10 +671,9 @@
     0.75623,
     0.73883,
     0.72916,
-    0.71571
+    0.71665
    ],
    "last_24_hourly_closes": [
-    0.7465,
     0.7499,
     0.7486,
     0.7472,
@@ -697,7 +696,8 @@
     0.718,
     0.7168,
     0.7147,
-    0.7157
+    0.7165,
+    0.7167
    ],
    "last_6_4h_candles": [
     {
@@ -732,43 +732,43 @@
     },
     {
      "o": 0.71475,
-     "h": 0.7163,
+     "h": 0.71708,
      "l": 0.71315,
-     "c": 0.71571
+     "c": 0.71665
     }
    ]
   },
   "DOGEUSDT": {
    "symbol": "DOGEUSDT",
-   "price": 0.0436347,
-   "change_15m": 0.21,
-   "change_1h": 0.35,
-   "change_4h": 0.35,
-   "change_24h": -5.67,
+   "price": 0.0437725,
+   "change_15m": 0.07,
+   "change_1h": 0.07,
+   "change_4h": 0.67,
+   "change_24h": -5.71,
    "high_24h": 0.0468049,
    "low_24h": 0.0430864,
    "h1": {
-    "ema20": 0.0445,
+    "ema20": 0.0444,
     "ema50": 0.0454,
     "ema200": 0.0475,
-    "rsi14": 29.43,
+    "rsi14": 32.57,
     "atr14": 0.0004,
-    "atr_pct": 0.98
+    "atr_pct": 0.92
    },
    "h4": {
     "ema20": 0.0457,
     "ema50": 0.0468,
     "ema200": 0.049,
-    "rsi14": 29.97
+    "rsi14": 31.42
    },
-   "funding_pct_per_hour": -0.00132,
-   "funding_apr_pct": -11.5,
+   "funding_pct_per_hour": -8e-05,
+   "funding_apr_pct": -0.7,
    "d1": {
-    "ema20": 0.0476,
+    "ema20": 0.0477,
     "ema50": 0.0533,
-    "rsi14": 34.61,
-    "change_7d": -10.73,
-    "change_30d": -22.47,
+    "rsi14": 34.89,
+    "change_7d": -10.45,
+    "change_30d": -22.23,
     "high_30d": 0.0574864,
     "low_30d": 0.0415416
    },
@@ -802,10 +802,9 @@
     0.046966,
     0.046098,
     0.043948,
-    0.043635
+    0.043772
    ],
    "last_24_hourly_closes": [
-    0.0464,
     0.0466,
     0.0465,
     0.0464,
@@ -828,7 +827,8 @@
     0.0437,
     0.0437,
     0.0435,
-    0.0436
+    0.0437,
+    0.0438
    ],
    "last_6_4h_candles": [
     {
@@ -863,43 +863,43 @@
     },
     {
      "o": 0.0434983,
-     "h": 0.0436866,
+     "h": 0.0437725,
      "l": 0.0434437,
-     "c": 0.0436347
+     "c": 0.0437725
     }
    ]
   },
   "ADAUSDT": {
    "symbol": "ADAUSDT",
-   "price": 0.11775,
-   "change_15m": 0.19,
-   "change_1h": -0.33,
-   "change_4h": -0.33,
-   "change_24h": -6.04,
+   "price": 0.117944,
+   "change_15m": 0.15,
+   "change_1h": 0.15,
+   "change_4h": -0.17,
+   "change_24h": -6.35,
    "high_24h": 0.130993,
    "low_24h": 0.117155,
    "h1": {
-    "ema20": 0.1221,
-    "ema50": 0.1241,
+    "ema20": 0.1217,
+    "ema50": 0.1238,
     "ema200": 0.1257,
-    "rsi14": 25.09,
-    "atr14": 0.0015,
-    "atr_pct": 1.28
+    "rsi14": 26.41,
+    "atr14": 0.0014,
+    "atr_pct": 1.2
    },
    "h4": {
     "ema20": 0.1239,
     "ema50": 0.1251,
     "ema200": 0.1287,
-    "rsi14": 34.81
+    "rsi14": 35.1
    },
-   "funding_pct_per_hour": -0.00642,
-   "funding_apr_pct": -56.2,
+   "funding_pct_per_hour": -0.00625,
+   "funding_apr_pct": -54.8,
    "d1": {
-    "ema20": 0.1263,
+    "ema20": 0.1264,
     "ema50": 0.1399,
-    "rsi14": 36.0,
-    "change_7d": -7.23,
-    "change_30d": -16.2,
+    "rsi14": 36.16,
+    "change_7d": -7.07,
+    "change_30d": -16.06,
     "high_30d": 0.142751,
     "low_30d": 0.1111
    },
@@ -933,10 +933,9 @@
     0.126353,
     0.124599,
     0.122442,
-    0.11775
+    0.117944
    ],
    "last_24_hourly_closes": [
-    0.1259,
     0.1287,
     0.1281,
     0.1283,
@@ -959,7 +958,8 @@
     0.1188,
     0.119,
     0.1181,
-    0.1177
+    0.1178,
+    0.1179
    ],
    "last_6_4h_candles": [
     {
@@ -996,41 +996,41 @@
      "o": 0.118186,
      "h": 0.118329,
      "l": 0.117155,
-     "c": 0.11775
+     "c": 0.117944
     }
    ]
   },
   "AVAXUSDT": {
    "symbol": "AVAXUSDT",
-   "price": 5.295,
-   "change_15m": 0.02,
-   "change_1h": -0.36,
-   "change_4h": -0.36,
-   "change_24h": -4.58,
+   "price": 5.296,
+   "change_15m": -0.11,
+   "change_1h": -0.11,
+   "change_4h": -0.34,
+   "change_24h": -4.85,
    "high_24h": 5.697,
    "low_24h": 5.229,
    "h1": {
-    "ema20": 5.4159,
-    "ema50": 5.4975,
-    "ema200": 5.6549,
-    "rsi14": 27.16,
-    "atr14": 0.059,
-    "atr_pct": 1.11
+    "ema20": 5.405,
+    "ema50": 5.4899,
+    "ema200": 5.6517,
+    "rsi14": 27.2,
+    "atr14": 0.0553,
+    "atr_pct": 1.04
    },
    "h4": {
-    "ema20": 5.5094,
-    "ema50": 5.6092,
+    "ema20": 5.5095,
+    "ema50": 5.6093,
     "ema200": 5.8032,
-    "rsi14": 33.42
+    "rsi14": 33.46
    },
-   "funding_pct_per_hour": -0.00334,
-   "funding_apr_pct": -29.3,
+   "funding_pct_per_hour": 0.00348,
+   "funding_apr_pct": 30.5,
    "d1": {
-    "ema20": 5.7071,
+    "ema20": 5.7072,
     "ema50": 6.2929,
-    "rsi14": 34.04,
-    "change_7d": -8.01,
-    "change_30d": -14.94,
+    "rsi14": 34.06,
+    "change_7d": -7.99,
+    "change_30d": -14.92,
     "high_30d": 6.323,
     "low_30d": 5.0
    },
@@ -1064,10 +1064,9 @@
     5.616,
     5.506,
     5.413,
-    5.295
+    5.296
    ],
    "last_24_hourly_closes": [
-    5.566,
     5.61,
     5.607,
     5.625,
@@ -1090,7 +1089,8 @@
     5.315,
     5.312,
     5.314,
-    5.295
+    5.302,
+    5.296
    ],
    "last_6_4h_candles": [
     {
@@ -1127,41 +1127,41 @@
      "o": 5.314,
      "h": 5.347,
      "l": 5.229,
-     "c": 5.295
+     "c": 5.296
     }
    ]
   },
   "LINKUSDT": {
    "symbol": "LINKUSDT",
-   "price": 7.05392,
-   "change_15m": 0.07,
-   "change_1h": 0.26,
-   "change_4h": 0.26,
-   "change_24h": -5.13,
+   "price": 7.07012,
+   "change_15m": 0.14,
+   "change_1h": 0.14,
+   "change_4h": 0.49,
+   "change_24h": -5.77,
    "high_24h": 7.63133,
    "low_24h": 7.02728,
    "h1": {
-    "ema20": 7.2369,
-    "ema50": 7.3696,
-    "ema200": 7.6171,
-    "rsi14": 28.56,
-    "atr14": 0.0747,
-    "atr_pct": 1.06
+    "ema20": 7.2216,
+    "ema50": 7.3581,
+    "ema200": 7.6126,
+    "rsi14": 30.61,
+    "atr14": 0.0703,
+    "atr_pct": 1.0
    },
    "h4": {
-    "ema20": 7.3897,
-    "ema50": 7.5229,
+    "ema20": 7.3912,
+    "ema50": 7.5235,
     "ema200": 7.6814,
-    "rsi14": 33.34
+    "rsi14": 34.21
    },
-   "funding_pct_per_hour": -9e-05,
-   "funding_apr_pct": -0.8,
+   "funding_pct_per_hour": 0.00041,
+   "funding_apr_pct": 3.6,
    "d1": {
-    "ema20": 7.5843,
-    "ema50": 8.3082,
-    "rsi14": 36.29,
-    "change_7d": -9.71,
-    "change_30d": -17.87,
+    "ema20": 7.5859,
+    "ema50": 8.3088,
+    "rsi14": 36.52,
+    "change_7d": -9.51,
+    "change_30d": -17.69,
     "high_30d": 8.72352,
     "low_30d": 6.70083
    },
@@ -1195,10 +1195,9 @@
     7.62183,
     7.401,
     7.20925,
-    7.05392
+    7.07012
    ],
    "last_24_hourly_closes": [
-    7.5027,
     7.5475,
     7.5269,
     7.52,
@@ -1221,7 +1220,8 @@
     7.0921,
     7.0811,
     7.0354,
-    7.0539
+    7.0605,
+    7.0701
    ],
    "last_6_4h_candles": [
     {
@@ -1258,41 +1258,41 @@
      "o": 7.03989,
      "h": 7.07565,
      "l": 7.03355,
-     "c": 7.05392
+     "c": 7.07012
     }
    ]
   },
   "SUIUSDT": {
    "symbol": "SUIUSDT",
-   "price": 0.5178,
-   "change_15m": 0.19,
-   "change_1h": 0.23,
-   "change_4h": 0.23,
-   "change_24h": -6.26,
+   "price": 0.5198,
+   "change_15m": 0.13,
+   "change_1h": 0.13,
+   "change_4h": 0.62,
+   "change_24h": -6.38,
    "high_24h": 0.5687,
    "low_24h": 0.515,
    "h1": {
-    "ema20": 0.5347,
-    "ema50": 0.5449,
-    "ema200": 0.5608,
-    "rsi14": 25.06,
-    "atr14": 0.0062,
-    "atr_pct": 1.19
+    "ema20": 0.5334,
+    "ema50": 0.5439,
+    "ema200": 0.5605,
+    "rsi14": 28.36,
+    "atr14": 0.0058,
+    "atr_pct": 1.12
    },
    "h4": {
-    "ema20": 0.5458,
-    "ema50": 0.5554,
+    "ema20": 0.5459,
+    "ema50": 0.5555,
     "ema200": 0.5814,
-    "rsi14": 32.93
+    "rsi14": 34.28
    },
-   "funding_pct_per_hour": -0.00066,
-   "funding_apr_pct": -5.7,
+   "funding_pct_per_hour": -0.00109,
+   "funding_apr_pct": -9.5,
    "d1": {
-    "ema20": 0.5653,
-    "ema50": 0.6298,
-    "rsi14": 33.18,
-    "change_7d": -9.14,
-    "change_30d": -20.25,
+    "ema20": 0.5655,
+    "ema50": 0.6299,
+    "rsi14": 33.53,
+    "change_7d": -8.79,
+    "change_30d": -19.94,
     "high_30d": 0.6632,
     "low_30d": 0.508
    },
@@ -1326,10 +1326,9 @@
     0.5548,
     0.549,
     0.5387,
-    0.5178
+    0.5198
    ],
    "last_24_hourly_closes": [
-    0.5552,
     0.5584,
     0.5583,
     0.5578,
@@ -1352,7 +1351,8 @@
     0.5214,
     0.5188,
     0.5166,
-    0.5178
+    0.5191,
+    0.5198
    ],
    "last_6_4h_candles": [
     {
@@ -1387,43 +1387,43 @@
     },
     {
      "o": 0.5158,
-     "h": 0.5183,
+     "h": 0.5198,
      "l": 0.515,
-     "c": 0.5178
+     "c": 0.5198
     }
    ]
   },
   "PEPEUSDT": {
    "symbol": "PEPEUSDT",
-   "price": 3.379e-06,
-   "change_15m": 0.21,
-   "change_1h": 0.39,
-   "change_4h": 0.39,
+   "price": 3.39e-06,
+   "change_15m": 0.06,
+   "change_1h": 0.06,
+   "change_4h": 0.71,
    "change_24h": -9.82,
-   "high_24h": 3.778e-06,
+   "high_24h": 3.767e-06,
    "low_24h": 3.334e-06,
    "h1": {
     "ema20": 0.0,
     "ema50": 0.0,
     "ema200": 0.0,
-    "rsi14": 23.4,
+    "rsi14": 25.76,
     "atr14": 0.0,
-    "atr_pct": 1.38
+    "atr_pct": 1.32
    },
    "h4": {
     "ema20": 0.0,
     "ema50": 0.0,
     "ema200": 0.0,
-    "rsi14": 25.81
+    "rsi14": 26.97
    },
-   "funding_pct_per_hour": 0.0027,
-   "funding_apr_pct": 23.6,
+   "funding_pct_per_hour": 0.00428,
+   "funding_apr_pct": 37.5,
    "d1": {
     "ema20": 0.0,
     "ema50": 0.0,
-    "rsi14": 38.85,
-    "change_7d": -12.23,
-    "change_30d": 2.21,
+    "rsi14": 39.1,
+    "change_7d": -11.95,
+    "change_30d": 2.54,
     "high_30d": 4.292e-06,
     "low_30d": 2.486e-06
    },
@@ -1518,43 +1518,43 @@
     },
     {
      "o": 3.368e-06,
-     "h": 3.385e-06,
+     "h": 3.394e-06,
      "l": 3.36e-06,
-     "c": 3.379e-06
+     "c": 3.39e-06
     }
    ]
   },
   "WIFUSDT": {
    "symbol": "WIFUSDT",
-   "price": 0.1077,
-   "change_15m": 0.19,
-   "change_1h": -0.09,
-   "change_4h": -0.09,
-   "change_24h": -7.55,
+   "price": 0.1083,
+   "change_15m": 0.0,
+   "change_1h": 0.0,
+   "change_4h": 0.46,
+   "change_24h": -7.51,
    "high_24h": 0.1219,
    "low_24h": 0.1069,
    "h1": {
-    "ema20": 0.1117,
-    "ema50": 0.1143,
+    "ema20": 0.1114,
+    "ema50": 0.1141,
     "ema200": 0.1142,
-    "rsi14": 24.53,
-    "atr14": 0.0014,
-    "atr_pct": 1.31
+    "rsi14": 28.18,
+    "atr14": 0.0013,
+    "atr_pct": 1.24
    },
    "h4": {
-    "ema20": 0.1141,
+    "ema20": 0.1142,
     "ema50": 0.114,
     "ema200": 0.1172,
-    "rsi14": 36.27
+    "rsi14": 37.63
    },
-   "funding_pct_per_hour": -0.00136,
-   "funding_apr_pct": -11.9,
+   "funding_pct_per_hour": -0.00139,
+   "funding_apr_pct": -12.2,
    "d1": {
-    "ema20": 0.1143,
+    "ema20": 0.1144,
     "ema50": 0.1266,
-    "rsi14": 41.46,
-    "change_7d": -4.52,
-    "change_30d": -20.28,
+    "rsi14": 41.92,
+    "change_7d": -3.99,
+    "change_30d": -19.84,
     "high_30d": 0.1406,
     "low_30d": 0.0958
    },
@@ -1588,10 +1588,9 @@
     0.1183,
     0.1151,
     0.1126,
-    0.1077
+    0.1083
    ],
    "last_24_hourly_closes": [
-    0.1171,
     0.1175,
     0.1182,
     0.118,
@@ -1614,7 +1613,8 @@
     0.1074,
     0.1072,
     0.1078,
-    0.1077
+    0.1083,
+    0.1083
    ],
    "last_6_4h_candles": [
     {
@@ -1649,9 +1649,9 @@
     },
     {
      "o": 0.1072,
-     "h": 0.1079,
+     "h": 0.1083,
      "l": 0.1072,
-     "c": 0.1077
+     "c": 0.1083
     }
    ]
   },
@@ -1659,9 +1659,9 @@
    "symbol": "BONKUSDT",
    "price": 1.762e-06,
    "change_15m": 0.0,
-   "change_1h": -0.34,
+   "change_1h": 0.0,
    "change_4h": -0.34,
-   "change_24h": -7.46,
+   "change_24h": -7.56,
    "high_24h": 1.942e-06,
    "low_24h": 1.762e-06,
    "h1": {
@@ -1670,7 +1670,7 @@
     "ema200": 0.0,
     "rsi14": 22.4,
     "atr14": 0.0,
-    "atr_pct": 1.01
+    "atr_pct": 0.94
    },
    "h4": {
     "ema20": 0.0,
@@ -1678,8 +1678,8 @@
     "ema200": 0.0,
     "rsi14": 31.11
    },
-   "funding_pct_per_hour": -0.00621,
-   "funding_apr_pct": -54.4,
+   "funding_pct_per_hour": -0.00684,
+   "funding_apr_pct": -59.9,
    "d1": {
     "ema20": 0.0,
     "ema50": 0.0,
@@ -1788,35 +1788,35 @@
   },
   "LTCUSDT": {
    "symbol": "LTCUSDT",
-   "price": 38.1,
-   "change_15m": 0.18,
-   "change_1h": 0.16,
-   "change_4h": 0.16,
-   "change_24h": -3.96,
+   "price": 38.29,
+   "change_15m": 0.21,
+   "change_1h": 0.21,
+   "change_4h": 0.66,
+   "change_24h": -3.94,
    "high_24h": 40.8,
    "low_24h": 37.86,
    "h1": {
-    "ema20": 39.0137,
-    "ema50": 39.5781,
-    "ema200": 40.7647,
-    "rsi14": 30.2,
-    "atr14": 0.4056,
-    "atr_pct": 1.06
+    "ema20": 38.9543,
+    "ema50": 39.5317,
+    "ema200": 40.7439,
+    "rsi14": 34.44,
+    "atr14": 0.3843,
+    "atr_pct": 1.0
    },
    "h4": {
-    "ema20": 39.6308,
-    "ema50": 40.3378,
-    "ema200": 39.8265,
-    "rsi14": 34.57
+    "ema20": 39.6489,
+    "ema50": 40.3452,
+    "ema200": 39.8274,
+    "rsi14": 36.54
    },
-   "funding_pct_per_hour": -0.00322,
-   "funding_apr_pct": -28.2,
+   "funding_pct_per_hour": -0.00055,
+   "funding_apr_pct": -4.8,
    "d1": {
-    "ema20": 40.4734,
-    "ema50": 42.6997,
-    "rsi14": 38.1,
-    "change_7d": -9.67,
-    "change_30d": -4.85,
+    "ema20": 40.4915,
+    "ema50": 42.7071,
+    "rsi14": 38.71,
+    "change_7d": -9.22,
+    "change_30d": -4.37,
     "high_30d": 44.36,
     "low_30d": 31.13
    },
@@ -1850,10 +1850,9 @@
     40.16,
     39.96,
     39.22,
-    38.1
+    38.29
    ],
    "last_24_hourly_closes": [
-    39.86,
     40.03,
     39.83,
     39.98,
@@ -1876,7 +1875,8 @@
     38.24,
     38.32,
     38.04,
-    38.1
+    38.21,
+    38.29
    ],
    "last_6_4h_candles": [
     {
@@ -1911,43 +1911,43 @@
     },
     {
      "o": 37.99,
-     "h": 38.2,
+     "h": 38.29,
      "l": 37.97,
-     "c": 38.1
+     "c": 38.29
     }
    ]
   },
   "DOTUSDT": {
    "symbol": "DOTUSDT",
-   "price": 0.4956,
-   "change_15m": 0.16,
-   "change_1h": 0.61,
-   "change_4h": 0.61,
-   "change_24h": -6.75,
+   "price": 0.4966,
+   "change_15m": -0.02,
+   "change_1h": -0.02,
+   "change_4h": 0.81,
+   "change_24h": -6.81,
    "high_24h": 0.5454,
    "low_24h": 0.492,
    "h1": {
-    "ema20": 0.511,
-    "ema50": 0.5212,
-    "ema200": 0.5331,
-    "rsi14": 27.67,
-    "atr14": 0.0062,
-    "atr_pct": 1.25
+    "ema20": 0.5097,
+    "ema50": 0.5203,
+    "ema200": 0.5328,
+    "rsi14": 29.28,
+    "atr14": 0.0058,
+    "atr_pct": 1.17
    },
    "h4": {
-    "ema20": 0.5216,
-    "ema50": 0.5311,
+    "ema20": 0.5217,
+    "ema50": 0.5312,
     "ema200": 0.5568,
-    "rsi14": 35.04
+    "rsi14": 35.66
    },
-   "funding_pct_per_hour": -0.00374,
-   "funding_apr_pct": -32.8,
+   "funding_pct_per_hour": -0.00173,
+   "funding_apr_pct": -15.1,
    "d1": {
-    "ema20": 0.5432,
-    "ema50": 0.6249,
-    "rsi14": 32.16,
-    "change_7d": -8.39,
-    "change_30d": -22.36,
+    "ema20": 0.5433,
+    "ema50": 0.625,
+    "rsi14": 32.33,
+    "change_7d": -8.21,
+    "change_30d": -22.2,
     "high_30d": 0.6412,
     "low_30d": 0.4609
    },
@@ -1981,10 +1981,9 @@
     0.5389,
     0.5215,
     0.5112,
-    0.4956
+    0.4966
    ],
    "last_24_hourly_closes": [
-    0.5329,
     0.5399,
     0.5393,
     0.5406,
@@ -2007,7 +2006,8 @@
     0.4948,
     0.4958,
     0.4926,
-    0.4956
+    0.4967,
+    0.4966
    ],
    "last_6_4h_candles": [
     {
@@ -2044,41 +2044,41 @@
      "o": 0.493,
      "h": 0.4968,
      "l": 0.4925,
-     "c": 0.4956
+     "c": 0.4966
     }
    ]
   },
   "NEARUSDT": {
    "symbol": "NEARUSDT",
-   "price": 2.4209,
-   "change_15m": 0.24,
-   "change_1h": -1.16,
-   "change_4h": -1.16,
-   "change_24h": -6.56,
+   "price": 2.4347,
+   "change_15m": 0.62,
+   "change_1h": 0.62,
+   "change_4h": -0.6,
+   "change_24h": -7.32,
    "high_24h": 2.7437,
    "low_24h": 2.4107,
    "h1": {
-    "ema20": 2.5446,
-    "ema50": 2.5489,
-    "ema200": 2.3449,
-    "rsi14": 30.37,
-    "atr14": 0.0534,
-    "atr_pct": 2.21
+    "ema20": 2.534,
+    "ema50": 2.5443,
+    "ema200": 2.3457,
+    "rsi14": 33.19,
+    "atr14": 0.0507,
+    "atr_pct": 2.08
    },
    "h4": {
-    "ema20": 2.5044,
-    "ema50": 2.4071,
-    "ema200": 2.5509,
-    "rsi14": 45.7
+    "ema20": 2.5056,
+    "ema50": 2.4077,
+    "ema200": 2.551,
+    "rsi14": 46.65
    },
-   "funding_pct_per_hour": 0.00498,
-   "funding_apr_pct": 43.6,
+   "funding_pct_per_hour": 0.00603,
+   "funding_apr_pct": 52.8,
    "d1": {
-    "ema20": 2.4248,
-    "ema50": 2.7466,
-    "rsi14": 47.13,
-    "change_7d": 7.63,
-    "change_30d": -30.46,
+    "ema20": 2.426,
+    "ema50": 2.7471,
+    "rsi14": 47.6,
+    "change_7d": 8.24,
+    "change_30d": -30.06,
     "high_30d": 3.5265,
     "low_30d": 2.0273
    },
@@ -2112,10 +2112,9 @@
     2.5503,
     2.4997,
     2.5852,
-    2.4219
+    2.4347
    ],
    "last_24_hourly_closes": [
-    2.6269,
     2.6742,
     2.662,
     2.693,
@@ -2138,7 +2137,8 @@
     2.4544,
     2.4715,
     2.4493,
-    2.4209
+    2.4197,
+    2.4347
    ],
    "last_6_4h_candles": [
     {
@@ -2175,41 +2175,41 @@
      "o": 2.4508,
      "h": 2.4591,
      "l": 2.4107,
-     "c": 2.4212
+     "c": 2.4347
     }
    ]
   },
   "PAXGUSDT": {
    "symbol": "PAXGUSDT",
-   "price": 3528.62,
-   "change_15m": -0.01,
-   "change_1h": -0.07,
-   "change_4h": -0.07,
-   "change_24h": -0.67,
+   "price": 3531.12,
+   "change_15m": 0.03,
+   "change_1h": 0.03,
+   "change_4h": 0.0,
+   "change_24h": -0.6,
    "high_24h": 3553.12,
    "low_24h": 3521.27,
    "h1": {
-    "ema20": 3539.0294,
-    "ema50": 3543.0716,
-    "ema200": 3572.2075,
-    "rsi14": 28.4,
-    "atr14": 4.8752,
-    "atr_pct": 0.14
+    "ema20": 3538.4114,
+    "ema50": 3542.6621,
+    "ema200": 3571.8185,
+    "rsi14": 32.31,
+    "atr14": 4.5934,
+    "atr_pct": 0.13
    },
    "h4": {
-    "ema20": 3544.6301,
-    "ema50": 3563.8154,
-    "ema200": 3645.8571,
-    "rsi14": 39.04
+    "ema20": 3544.8682,
+    "ema50": 3563.9135,
+    "ema200": 3645.8696,
+    "rsi14": 40.08
    },
-   "funding_pct_per_hour": -0.00056,
-   "funding_apr_pct": -4.9,
+   "funding_pct_per_hour": 0.00053,
+   "funding_apr_pct": 4.6,
    "d1": {
-    "ema20": 3595.1896,
-    "ema50": 3689.5494,
-    "rsi14": 37.94,
-    "change_7d": -2.36,
-    "change_30d": -4.89,
+    "ema20": 3595.4277,
+    "ema50": 3689.6475,
+    "rsi14": 38.18,
+    "change_7d": -2.29,
+    "change_30d": -4.82,
     "high_30d": 3827.25,
     "low_30d": 3497.01
    },
@@ -2243,10 +2243,9 @@
     3506.96,
     3554.17,
     3547.29,
-    3528.62
+    3531.12
    ],
    "last_24_hourly_closes": [
-    3552.42,
     3552.21,
     3552.43,
     3551.95,
@@ -2269,7 +2268,8 @@
     3531.3,
     3532.29,
     3530.95,
-    3528.62
+    3530.19,
+    3531.12
    ],
    "last_6_4h_candles": [
     {
@@ -2306,41 +2306,41 @@
      "o": 3531.91,
      "h": 3531.91,
      "l": 3528.62,
-     "c": 3528.62
+     "c": 3531.12
     }
    ]
   },
   "EURUSDT": {
    "symbol": "EURUSDT",
-   "price": 1.05293,
-   "change_15m": -0.02,
-   "change_1h": -0.01,
-   "change_4h": -0.01,
-   "change_24h": 0.02,
+   "price": 1.053,
+   "change_15m": 0.0,
+   "change_1h": 0.0,
+   "change_4h": 0.0,
+   "change_24h": 0.04,
    "high_24h": 1.05322,
    "low_24h": 1.0516,
    "h1": {
     "ema20": 1.0528,
     "ema50": 1.0542,
     "ema200": 1.0634,
-    "rsi14": 48.82,
+    "rsi14": 50.3,
     "atr14": 0.0005,
-    "atr_pct": 0.05
+    "atr_pct": 0.04
    },
    "h4": {
     "ema20": 1.0558,
     "ema50": 1.0609,
     "ema200": 1.0734,
-    "rsi14": 25.5
+    "rsi14": 25.69
    },
-   "funding_pct_per_hour": 0.00196,
-   "funding_apr_pct": 17.2,
+   "funding_pct_per_hour": 0.00077,
+   "funding_apr_pct": 6.8,
    "d1": {
     "ema20": 1.066,
     "ema50": 1.08,
-    "rsi14": 24.69,
-    "change_7d": -1.58,
-    "change_30d": -2.59,
+    "rsi14": 24.84,
+    "change_7d": -1.57,
+    "change_30d": -2.58,
     "high_30d": 1.287,
     "low_30d": 1.0516
    },
@@ -2374,10 +2374,9 @@
     1.0594,
     1.05283,
     1.05254,
-    1.05293
+    1.053
    ],
    "last_24_hourly_closes": [
-    1.0526,
     1.0526,
     1.0523,
     1.0522,
@@ -2400,7 +2399,8 @@
     1.0529,
     1.053,
     1.053,
-    1.0529
+    1.053,
+    1.053
    ],
    "last_6_4h_candles": [
     {
@@ -2437,20 +2437,20 @@
      "o": 1.05295,
      "h": 1.05322,
      "l": 1.05291,
-     "c": 1.05293
+     "c": 1.053
     }
    ]
   }
  },
  "cash": {
   "cash_usd": 127.07,
-  "locked_usd": 6.6,
-  "idle_usd": 120.47,
+  "locked_usd": 6.62,
+  "idle_usd": 120.45,
   "interest_rate_pct": 4.101,
   "income_so_far_usd": {
-   "funding": 0.0122,
+   "funding": 0.0141,
    "carry": 0.1528,
-   "interest": 0.2238
+   "interest": 0.2239
   }
  },
  "predictions": [],
@@ -2588,23 +2588,23 @@
   {
    "market": "8114514",
    "question": "Iran leadership change by January 31, 2027?",
-   "yes_bid": 0.743,
-   "yes_ask": 0.748,
+   "yes_bid": 0.748,
+   "yes_ask": 0.755,
    "days_left": 29.8,
-   "volume_24h": 1831845,
-   "liquidity": 92081,
-   "change_1d": 0.6755,
+   "volume_24h": 1833118,
+   "liquidity": 95542,
+   "change_1d": 0.6815,
    "change_1w": null,
    "fee": "no"
   },
   {
    "market": "8087888",
    "question": "Cuban regime falls by January 31, 2027?",
-   "yes_bid": 0.027,
-   "yes_ask": 0.035,
+   "yes_bid": 0.028,
+   "yes_ask": 0.034,
    "days_left": 29.8,
    "volume_24h": 693840,
-   "liquidity": 172348,
+   "liquidity": 186718,
    "change_1d": -0.0155,
    "change_1w": null,
    "fee": "no"
@@ -2616,9 +2616,21 @@
    "yes_ask": 0.08,
    "days_left": 25.8,
    "volume_24h": 333823,
-   "liquidity": 1509816,
+   "liquidity": 1464014,
    "change_1d": null,
    "change_1w": -0.02,
+   "fee": "yes"
+  },
+  {
+   "market": "3215013",
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "yes_bid": 0.9,
+   "yes_ask": 0.92,
+   "days_left": 25.8,
+   "volume_24h": 328035,
+   "liquidity": 1856449,
+   "change_1d": -0.005,
+   "change_1w": 0.025,
    "fee": "yes"
   },
   {
@@ -2628,22 +2640,10 @@
    "yes_ask": 0.14,
    "days_left": 29.8,
    "volume_24h": 313627,
-   "liquidity": 99964,
+   "liquidity": 104489,
    "change_1d": 0.04,
    "change_1w": -0.005,
    "fee": "no"
-  },
-  {
-   "market": "3215013",
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "yes_bid": 0.9,
-   "yes_ask": 0.91,
-   "days_left": 25.8,
-   "volume_24h": 276570,
-   "liquidity": 1923737,
-   "change_1d": -0.01,
-   "change_1w": 0.02,
-   "fee": "yes"
   },
   {
    "market": "3074712",
@@ -2652,7 +2652,7 @@
    "yes_ask": 0.69,
    "days_left": 57.8,
    "volume_24h": 201706,
-   "liquidity": 25462,
+   "liquidity": 25449,
    "change_1d": -0.015,
    "change_1w": 0.165,
    "fee": "yes"
@@ -2664,7 +2664,7 @@
    "yes_ask": 0.12,
    "days_left": 29.8,
    "volume_24h": 188024,
-   "liquidity": 92955,
+   "liquidity": 94875,
    "change_1d": 0.055,
    "change_1w": null,
    "fee": "yes"
@@ -2674,9 +2674,9 @@
    "question": "Will Ipswich Town FC win on 2027-01-02?",
    "yes_bid": 0.041,
    "yes_ask": 0.042,
-   "days_left": 0.3,
+   "days_left": 0.2,
    "volume_24h": 150416,
-   "liquidity": 604588,
+   "liquidity": 605608,
    "change_1d": -0.0135,
    "change_1w": -0.0085,
    "fee": "yes"
@@ -2684,12 +2684,12 @@
   {
    "market": "8114513",
    "question": "Iran leadership change by February 28, 2027?",
-   "yes_bid": 0.76,
-   "yes_ask": 0.78,
+   "yes_bid": 0.77,
+   "yes_ask": 0.79,
    "days_left": 57.8,
-   "volume_24h": 143463,
-   "liquidity": 67223,
-   "change_1d": 0.645,
+   "volume_24h": 143596,
+   "liquidity": 67960,
+   "change_1d": 0.655,
    "change_1w": null,
    "fee": "no"
   },
@@ -2700,7 +2700,7 @@
    "yes_ask": 0.82,
    "days_left": 3.8,
    "volume_24h": 139314,
-   "liquidity": 208952,
+   "liquidity": 210988,
    "change_1d": -0.03,
    "change_1w": null,
    "fee": "no"
@@ -2712,7 +2712,7 @@
    "yes_ask": 0.13,
    "days_left": 29.8,
    "volume_24h": 136796,
-   "liquidity": 227885,
+   "liquidity": 226142,
    "change_1d": 0.015,
    "change_1w": null,
    "fee": "no"
@@ -2720,24 +2720,24 @@
   {
    "market": "8057180",
    "question": "Will the price of Bitcoin be above $46,000 on January 2?",
-   "yes_bid": 0.868,
-   "yes_ask": 0.872,
+   "yes_bid": 0.886,
+   "yes_ask": 0.892,
    "days_left": 0.3,
    "volume_24h": 120830,
-   "liquidity": 35107,
-   "change_1d": -0.116,
+   "liquidity": 35738,
+   "change_1d": -0.097,
    "change_1w": null,
    "fee": "yes"
   },
   {
    "market": "8057182",
    "question": "Will the price of Bitcoin be above $48,000 on January 2?",
-   "yes_bid": 0.04,
-   "yes_ask": 0.05,
+   "yes_bid": 0.05,
+   "yes_ask": 0.06,
    "days_left": 0.3,
-   "volume_24h": 116793,
-   "liquidity": 35788,
-   "change_1d": -0.83,
+   "volume_24h": 116936,
+   "liquidity": 36127,
+   "change_1d": -0.82,
    "change_1w": null,
    "fee": "yes"
   },
@@ -2748,7 +2748,7 @@
    "yes_ask": 0.75,
    "days_left": 29.8,
    "volume_24h": 109970,
-   "liquidity": 29284,
+   "liquidity": 30522,
    "change_1d": 0.07,
    "change_1w": -0.02,
    "fee": "yes"
@@ -2759,8 +2759,8 @@
    "yes_bid": 0.82,
    "yes_ask": 0.83,
    "days_left": 0.5,
-   "volume_24h": 104137,
-   "liquidity": 244618,
+   "volume_24h": 104145,
+   "liquidity": 244570,
    "change_1d": -0.02,
    "change_1w": -0.01,
    "fee": "yes"
@@ -2768,12 +2768,12 @@
   {
    "market": "8102656",
    "question": "US x Cuba effective ceasefire continues through January 31, 2027?",
-   "yes_bid": 0.59,
+   "yes_bid": 0.6,
    "yes_ask": 0.61,
    "days_left": 29.8,
    "volume_24h": 103464,
-   "liquidity": 47317,
-   "change_1d": 0.015,
+   "liquidity": 31002,
+   "change_1d": 0.02,
    "change_1w": null,
    "fee": "no"
   },
@@ -2783,8 +2783,8 @@
    "yes_bid": 0.7,
    "yes_ask": 0.71,
    "days_left": 13.8,
-   "volume_24h": 89790,
-   "liquidity": 72600,
+   "volume_24h": 89261,
+   "liquidity": 54693,
    "change_1d": null,
    "change_1w": null,
    "fee": "no"
@@ -2796,32 +2796,32 @@
    "yes_ask": 0.14,
    "days_left": 29.8,
    "volume_24h": 89198,
-   "liquidity": 76823,
+   "liquidity": 76859,
    "change_1d": 0.05,
-   "change_1w": null,
-   "fee": "yes"
-  },
-  {
-   "market": "8094171",
-   "question": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
-   "yes_bid": 0.205,
-   "yes_ask": 0.215,
-   "days_left": 0.3,
-   "volume_24h": 84621,
-   "liquidity": 11115,
-   "change_1d": 0.1825,
    "change_1w": null,
    "fee": "yes"
   },
   {
    "market": "8085131",
    "question": "Will Bitcoin dip to $44,000 December 28-January 3?",
-   "yes_bid": 0.152,
-   "yes_ask": 0.163,
+   "yes_bid": 0.141,
+   "yes_ask": 0.148,
    "days_left": 1.8,
-   "volume_24h": 84536,
-   "liquidity": 35249,
-   "change_1d": 0.127,
+   "volume_24h": 84634,
+   "liquidity": 39288,
+   "change_1d": 0.114,
+   "change_1w": null,
+   "fee": "yes"
+  },
+  {
+   "market": "8094171",
+   "question": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+   "yes_bid": 0.203,
+   "yes_ask": 0.222,
+   "days_left": 0.3,
+   "volume_24h": 84621,
+   "liquidity": 11182,
+   "change_1d": 0.185,
    "change_1w": null,
    "fee": "yes"
   },
@@ -2830,11 +2830,23 @@
    "question": "Will Manchester United FC win on 2027-01-02?",
    "yes_bid": 0.23,
    "yes_ask": 0.24,
-   "days_left": 0.2,
+   "days_left": 0.1,
    "volume_24h": 82697,
-   "liquidity": 487543,
+   "liquidity": 485818,
    "change_1d": -0.01,
    "change_1w": 0.015,
+   "fee": "yes"
+  },
+  {
+   "market": "8085129",
+   "question": "Will Bitcoin dip to $46,000 December 28-January 3?",
+   "yes_bid": 0.57,
+   "yes_ask": 0.59,
+   "days_left": 1.8,
+   "volume_24h": 80344,
+   "liquidity": 34414,
+   "change_1d": 0.49,
+   "change_1w": null,
    "fee": "yes"
   },
   {
@@ -2843,33 +2855,21 @@
    "yes_bid": 0.35,
    "yes_ask": 0.37,
    "days_left": 29.8,
-   "volume_24h": 81184,
-   "liquidity": 90481,
+   "volume_24h": 78913,
+   "liquidity": 91412,
    "change_1d": 0.135,
-   "change_1w": null,
-   "fee": "yes"
-  },
-  {
-   "market": "8085129",
-   "question": "Will Bitcoin dip to $46,000 December 28-January 3?",
-   "yes_bid": 0.6,
-   "yes_ask": 0.61,
-   "days_left": 1.8,
-   "volume_24h": 80272,
-   "liquidity": 31231,
-   "change_1d": 0.515,
    "change_1w": null,
    "fee": "yes"
   },
   {
    "market": "8094170",
    "question": "Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?",
-   "yes_bid": 0.767,
-   "yes_ask": 0.774,
+   "yes_bid": 0.77,
+   "yes_ask": 0.782,
    "days_left": 0.3,
-   "volume_24h": 67771,
-   "liquidity": 8562,
-   "change_1d": 0.6685,
+   "volume_24h": 67821,
+   "liquidity": 8766,
+   "change_1d": 0.674,
    "change_1w": null,
    "fee": "yes"
   },
@@ -2880,7 +2880,7 @@
    "yes_ask": 0.07,
    "days_left": 1.8,
    "volume_24h": 65528,
-   "liquidity": 53039,
+   "liquidity": 52470,
    "change_1d": -0.66,
    "change_1w": null,
    "fee": "yes"
@@ -2888,12 +2888,12 @@
   {
    "market": "8168304",
    "question": "Will Bitcoin dip to $27,500 in January?",
-   "yes_bid": 0.03,
-   "yes_ask": 0.032,
+   "yes_bid": 0.029,
+   "yes_ask": 0.031,
    "days_left": 29.8,
-   "volume_24h": 64204,
-   "liquidity": 70704,
-   "change_1d": 0.0035,
+   "volume_24h": 64016,
+   "liquidity": 70652,
+   "change_1d": 0.0025,
    "change_1w": null,
    "fee": "yes"
   },
@@ -2904,7 +2904,7 @@
    "yes_ask": 0.07,
    "days_left": 0.5,
    "volume_24h": 63825,
-   "liquidity": 542127,
+   "liquidity": 542030,
    "change_1d": 0.01,
    "change_1w": 0.005,
    "fee": "yes"
@@ -2912,13 +2912,13 @@
   {
    "market": "7277658",
    "question": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-   "yes_bid": 0.8,
-   "yes_ask": 0.81,
+   "yes_bid": 0.81,
+   "yes_ask": 0.82,
    "days_left": 29.8,
-   "volume_24h": 61948,
-   "liquidity": 36473,
-   "change_1d": 0.07,
-   "change_1w": -0.05,
+   "volume_24h": 61958,
+   "liquidity": 32492,
+   "change_1d": 0.08,
+   "change_1w": -0.04,
    "fee": "yes"
   },
   {
@@ -2928,21 +2928,9 @@
    "yes_ask": 0.79,
    "days_left": 6.8,
    "volume_24h": 60731,
-   "liquidity": 22397,
+   "liquidity": 108962,
    "change_1d": 0.01,
    "change_1w": null,
-   "fee": "no"
-  },
-  {
-   "market": "7155711",
-   "question": "US announces end of Iranian blockade by February 28, 2027?",
-   "yes_bid": 0.22,
-   "yes_ask": 0.24,
-   "days_left": 57.8,
-   "volume_24h": 59692,
-   "liquidity": 98915,
-   "change_1d": 0.045,
-   "change_1w": 0.015,
    "fee": "no"
   },
   {
@@ -2951,11 +2939,23 @@
    "yes_bid": 0.05,
    "yes_ask": 0.053,
    "days_left": 29.8,
-   "volume_24h": 59596,
-   "liquidity": 83068,
+   "volume_24h": 60249,
+   "liquidity": 83078,
    "change_1d": 0.0155,
    "change_1w": null,
    "fee": "yes"
+  },
+  {
+   "market": "7155711",
+   "question": "US announces end of Iranian blockade by February 28, 2027?",
+   "yes_bid": 0.22,
+   "yes_ask": 0.24,
+   "days_left": 57.8,
+   "volume_24h": 59692,
+   "liquidity": 97641,
+   "change_1d": 0.045,
+   "change_1w": 0.015,
+   "fee": "no"
   }
  ],
  "your_journal": [
