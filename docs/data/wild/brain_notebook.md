@@ -1,12 +1,12 @@
-# Notebook (updated 2027-01-02T07:21:00Z)
+# Notebook (updated 2027-01-02T09:21:05Z)
 
 ## Big picture
-Input 07:13Z Jan 2 (fresh): bear flag grinding lower. BTC 46,887 (low 46,342, h1 RSI 27, bounces capped ~47.3k), under h1 EMA20 47.78k and all h4 EMAs (48.6-48.7k); d1 EMA20 48.54k lost. Back in the 44-48k bear box; shelves 45.8k, 44k, 40.7k (30d low). ETH 1,524 (new low 1,511.3 poked under h4 EMA200 1,516, closed back above). Funding: BTC +6% APR now, ETH -26% APR = shorts crowded -> squeeze bounces likely; trail, don't chase.
+Input 09:13Z Jan 2 (fresh): bear flag, tight base. BTC 46,942 (24h low 46,342, h1 RSI 31, 4h candles 46.65-46.99k = coiling), under h1 EMA20 47.61k and all h4 EMAs (48.53-48.58k); d1 EMA20 48.54k lost. In the 44-48k bear box; shelves 45.8k, 44k, 40.7k (30d low). ETH 1,525 (low 1,511.3) sitting on h4 EMA200 1,515. Funding: BTC ~0% APR, ETH -18%, SOL -44%, ADA -55%, BONK -60% = alt shorts crowded -> squeeze bounces likely; trail, don't chase alts.
 Catalyst: US + Israel strikes on Iran since Jan 1, Iran vowing to break the US naval blockade; Polymarket Iran leadership change Jan 31 0.71, Fed Jan hike 0.92 = hawkish risk-off.
 Mind-changers: BTC h1 close > 47,700 = breakdown stalled (stop hits); long only on h4 close > 49.2k. Ceasefire/de-escalation headlines = squeeze risk.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $130.77 (548 PLN, -45.6%), peak $248. Futures 3W/13L (chop whipsaws; winners came from range breaks beyond wick+round number). Predictions 6/11 -> only genuine 10-pt mispricings.
+1,000 PLN -> 3,000 PLN. Equity $130.57 (547 PLN, -45.7%), peak $248. Futures 3W/13L (chop whipsaws; winners came from range breaks beyond wick+round number). Predictions 6/11 -> only genuine 10-pt mispricings.
 Futures: ONLY breaks of a range, triggers beyond the LATEST wick extreme AND the round number, stops ~3 h1 ATR beyond; risk 4-5%, one bet per idea. Pyramid only once the first leg is risk-free (NOW the case). Trail winners hard.
 Polymarket: 10-pt edges only (after fees); touch model with ~3-4%/day vol.
 Carry: only funding >50% APR positive on 3 looks; none now.
@@ -18,7 +18,7 @@ Carry: only funding >50% APR positive on 3 looks; none now.
 ## Watchlist
 - Squeeze long: if BTC reclaims 47.7k on an h1 close with funding still negative -> shorts trapped; long only after the short is stopped and above 48.3k.
 - WIF/DOGE/alts already RSI ~20, funding deeply negative - no alt short chasing.
-- Polymarket 07:13Z: BTC >46k Jan 2 ask 0.84 (~0.80 fair); >48k Jan 2 ask 0.11 (fair); dip-46k Dec28-Jan3 ask 0.64 (model ~0.69, <10 pts and same bet as the short); dip-44k by Jan 3 ask 0.171 (fair); BTC 50k by Jan 3 0.12 (fair); dip-40k Jan 0.37 fair; Iran leadership 0.72 unknowable, pass.
+- Polymarket 09:13Z: BTC >46k Jan 2 ask 0.91 (fair ~0.90 on 1.4% 8h sigma); >48k Jan 2 ask 0.07 (fair); dip-46k Dec28-Jan3 ask 0.54 (model ~0.60, <10 pts and same bet as the short); dip-44k by Jan 3 ask 0.139 (fair); BTC 50k by Jan 3 0.12 (fair); dip-40k Jan 0.37 fair; Iran leadership 0.72 unknowable, pass.
 - SOL 57.8 under h4 EMAs; long only back above 62.99 with BTC > 50k.
 
 ## Lessons
@@ -36,6 +36,7 @@ Carry: only funding >50% APR positive on 3 looks; none now.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2027-01-02T09:21:05Z | equity $130.57 (547 PLN) | No change: BTC short +$3.5 (46,942) risk-free stop 47,700, trail trigger 46,000 not hit; ETH short order <1,498 resting (ETH 1,525 on h4 EMA200). No new headline, no 10-pt Polymarket edge.
 - 2027-01-02T07:21:00Z | equity $130.77 (548 PLN) | No change: BTC short +$3.7 (46,887) risk-free stop 47,700, trail trigger 46,000 not hit; ETH short order <1,498 resting (ETH low 1,511). No new headline, no 10-pt Polymarket edge.
 - 2027-01-02T05:24:00Z | equity $130.41 (546 PLN) | No change: BTC short +$3.35 (46,986) risk-free stop 47,700, no trail trigger yet; ETH short order <1,498 resting. No fresh Iran headline; no 10-pt Polymarket edge.
 - 2027-01-02T03:24:00Z | equity $129.39 (542 PLN) | No change: BTC short +$2.3 (47,277) with risk-free stop 47,700, ETH short order <1,498 resting. No 10-pt Polymarket edge.
@@ -45,4 +46,3 @@ Carry: only funding >50% APR positive on 3 looks; none now.
 - 2027-01-01T19:22:00Z | equity $130.37 (546 PLN) | No change: NEAR long + BTC/ETH bracket (47,950 / 1,668). Ceasefire odds sliding, no bet.
 - 2027-01-01T17:22:00Z | equity $132.10 (553 PLN) | Engine fresh. No change: NEAR long + bracket; no Polymarket edge.
 - 2027-01-01T15:22:00Z | equity $132.40 (554 PLN) | ENGINE STALLED (input ~2h old). No change per stall rule.
-- 2027-01-01T13:22:00Z | equity $132.23 (554 PLN) | NEAR long breakout FILLED @2.716, holding plan. Bracket kept.
