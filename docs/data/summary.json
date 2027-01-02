@@ -1,34 +1,18 @@
 {
- "updated": "2027-01-02T00:49:51Z",
+ "updated": "2027-01-02T00:52:52Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
  "start_pln": 1000.0,
  "fx_usd_pln": 4.1874,
- "equity_pln": 1031.01,
- "return_pct": -4.25,
+ "equity_pln": 1030.73,
+ "return_pct": -4.27,
  "max_drawdown_pct": 13.94,
- "control_pln": 1420.24,
+ "control_pln": 1426.86,
  "control_trades": 32,
- "hodl_pln": 596.42,
+ "hodl_pln": 594.91,
  "spx_pln": 1008.52,
- "positions": [
-  {
-   "symbol": "NEARUSDT",
-   "side": "long",
-   "size": 15.089,
-   "entry": 2.6407920000000003,
-   "mark": 2.5722,
-   "upnl": -1.034984688000003,
-   "stop": 2.52,
-   "tp": 2.98,
-   "liq": null,
-   "leverage": null,
-   "opened": 1798836840000,
-   "reason": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R).",
-   "upnl_pln": -4.33
-  }
- ],
+ "positions": [],
  "closed_trades": [
   {
    "id": "t161",
@@ -687,22 +671,41 @@
  ],
  "trade_count": 47,
  "win_rate_pct": 29.8,
- "brain_calls_today": 0,
+ "brain_calls_today": 1,
  "last_decision": {
-  "time": "2027-01-01T20:51:33Z",
+  "time": "2027-01-02T00:52:52Z",
   "trigger": "brain session",
-  "decided_at": "2027-01-01T20:52:00Z",
+  "decided_at": "2027-01-02T00:55:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 247.29,
-  "equity_pln": 1035.49,
-  "events": [],
-  "market_view": "BTC 48,852 drifting lower inside the 47.6-51.7k range, now testing h4 ema50/200 (48.79-48.83k) and d1 ema20; middle-of-range, no clean perp setup. NEAR stays the relative-strength leader at 2.66 with crowded shorts; the 2.64 retest order stays.",
-  "watch_next": "Cancel NEAR order if BTC 4h-closes under 48,770 or breaks 48,345, or NEAR 1h-closes under 2.60 / 4h under 2.56. d1-trend short only after a 4h rejection at 49.6-50.25k; range long only after a 47.6-48.1k sweep and reclaim. Iran headlines.",
-  "news": "Israel on 'maximal alert' as Trump weighs Iran; Polymarket ceasefire odds collapsing (Jan 2: 0.70 -> 0.40) - escalation is a risk-off flush risk.",
-  "actions": []
+  "equity_usd": 246.09,
+  "equity_pln": 1030.49,
+  "events": [
+   {
+    "type": "order_filled",
+    "id": "o164",
+    "symbol": "NEARUSDT",
+    "side": "long",
+    "status": "filled",
+    "trigger": 2.64,
+    "time": 1798836840000,
+    "detail": "filled at 2.64079"
+   }
+  ],
+  "market_view": "Risk-off flush: US-Israel strikes on Iran resumed; BTC 4h closed 47,321 under the 48.7-48.8k h4 ema50/200 support, now 46,787 with h1 RSI 18. Whole market -3 to -7% 24h, funding negative everywhere (shorts crowded). NEAR long filled at 2.64 and its thesis (BTC not breaking down) is gone.",
+  "watch_next": "BTC: retest of 48.3-48.8k from below with a 4h rejection = d1-trend short setup; or capitulation sweep of 45-46k with a 4h reclaim. No chasing shorts at RSI 18 with negative funding.",
+  "news": "US and Israel launched renewed strikes on Iran (reportedly targeting the new supreme leader); Polymarket Iran leadership change Jan31 jumped to 0.70; crypto sold off on the headlines.",
+  "actions": [
+   {
+    "type": "close",
+    "symbol": "NEARUSDT",
+    "reason": "Plan's pre-set exit rules hit: BTC 4h closed 47,321 under 48,770 and NEAR 1h-closed under 2.60 (breakdown, not retest) on Iran war escalation. Thesis 'BTC not breaking down' is gone; cut before the 2.52 stop (-1.4 vs -1.85).",
+    "result": "done",
+    "detail": "closed 15.089 at ~2.5654"
+   }
+  ]
  },
  "brain_mode": "session",
- "cash_usd": 247.275023,
+ "cash_usd": 246.149821,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
@@ -948,7 +951,7 @@
  "income_pln": {
   "funding": 3.49,
   "carry": -0.55,
-  "interest": 7.55
+  "interest": 7.56
  },
  "cash_rate_pct": 4.101
 }

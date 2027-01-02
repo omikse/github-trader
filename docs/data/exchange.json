@@ -1,18 +1,6 @@
 {
- "cash": 247.2750228046788,
- "positions": {
-  "NEARUSDT": {
-   "side": "long",
-   "qty": 15.089,
-   "entry": 2.6407920000000003,
-   "stop": 2.52,
-   "tp": 2.98,
-   "opened": 1798836840000,
-   "entry_fee": 0.021915800768400006,
-   "mark": 2.5722,
-   "note": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R)."
-  }
- },
+ "cash": 246.14982103045855,
+ "positions": {},
  "closed": [
   {
    "id": "t5",
@@ -620,6 +608,19 @@
    "why": "stop",
    "opened": 1798731480000,
    "reason": "Breakout-retest long: 4h close 49,944 above the 49.2k range top and h4 ema200 49,335, ETH > 1,610 and full alt breadth (my written upside trigger). Don't chase 50.8k (h1 RSI 77); buy a pullback to the broken 50k zone. Stop 49,300 under h4 ema200 and back inside the old range; TP 52,300 under the 52.5k round number (~2.75R)."
+  },
+  {
+   "id": "t165",
+   "symbol": "NEARUSDT",
+   "side": "long",
+   "qty": 15.089,
+   "entry": 2.6407920000000003,
+   "exit": 2.56762948,
+   "pnl": -1.1472,
+   "time": 1798851172120,
+   "why": "manual close",
+   "opened": 1798836840000,
+   "reason": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R)."
   }
  ],
  "fills": [
@@ -632,8 +633,8 @@
    "fee": 0.22848688479338572
   }
  ],
- "last_ms": 1798850991960,
- "next_id": 165,
+ "last_ms": 1798851172120,
+ "next_id": 166,
  "orders": [],
  "order_events": [
   {
@@ -1782,6 +1783,6 @@
  "income": {
   "funding": 0.8327392280061451,
   "carry": -0.13041443135238606,
-  "interest": 1.8042219301366769
+  "interest": 1.8042780488694647
  }
 }
