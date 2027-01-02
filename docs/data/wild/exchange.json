@@ -1,15 +1,15 @@
 {
- "cash": 127.07178376053966,
+ "cash": 127.07184955607812,
  "positions": {
   "BTCUSDT": {
    "side": "short",
    "qty": 0.0035271,
    "entry": 47935.615,
-   "stop": 48300.0,
+   "stop": 47700.0,
    "tp": 45800.0,
    "opened": 1798838280000,
    "entry_fee": 0.09299053921657499,
-   "mark": 46930.9,
+   "mark": 46906.0,
    "note": "Range-breakdown short (re-sent; 17:22 copy dropped in engine stall): trigger 47,950 sits beyond the 48,179 24h low AND the 48k round number, so a fill means the Dec 30-31 rally is fully reversed back into the 44-48k bear box. Stop 49,400 (~3 h1 ATR, above h4 EMA200 49.15k reclaim). Target 45,800 near the Dec 25-27 shelf."
   }
  },
@@ -233,9 +233,23 @@
    "fee": 0.24284063140936168
   }
  ],
- "last_ms": 1798852485123,
- "next_id": 68,
- "orders": [],
+ "last_ms": 1798852905163,
+ "next_id": 69,
+ "orders": [
+  {
+   "id": "o68",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "qty": 0.107469,
+   "trigger": 1498,
+   "direction": "below",
+   "stop": 1545.0,
+   "tp": 1420.0,
+   "placed": 1798852905163,
+   "expires": 1799025705163,
+   "note": "Pyramid leg of the risk-off breakdown, allowed only because the BTC short is now risk-free: a trade below 1,498 = loss of h4 EMA200 1,516 AND the 1,500 round number beyond the 1,523.7 latest wick, first h4-EMA200 loss since the Dec rally. Stop 1,545 (~3 h1 ATR, back above h4 EMA200 / breakdown candle), target 1,420 (Dec consolidation shelf)."
+  }
+ ],
  "order_events": [
   {
    "id": "o2",
@@ -807,6 +821,6 @@
  "income": {
   "funding": 0.02197587526119291,
   "carry": 0.15276788021395937,
-  "interest": 0.21952861306105226
+  "interest": 0.21959440859949317
  }
 }
