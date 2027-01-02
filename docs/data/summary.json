@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:46:09Z",
+ "updated": "2027-01-02T04:51:09Z",
  "status": "live",
  "start": "2026-10-21T22:31:35Z",
  "end_at": "2030-12-31T21:00:00Z",
@@ -8,9 +8,9 @@
  "equity_pln": 1030.75,
  "return_pct": -4.27,
  "max_drawdown_pct": 13.94,
- "control_pln": 1413.06,
+ "control_pln": 1414.93,
  "control_trades": 32,
- "hodl_pln": 598.06,
+ "hodl_pln": 597.63,
  "spx_pln": 1008.52,
  "positions": [],
  "closed_trades": [
@@ -685,41 +685,37 @@
  ],
  "trade_count": 48,
  "win_rate_pct": 29.2,
- "brain_calls_today": 1,
+ "brain_calls_today": 2,
  "last_decision": {
-  "time": "2027-01-02T00:52:52Z",
+  "time": "2027-01-02T04:51:09Z",
   "trigger": "brain session",
-  "decided_at": "2027-01-02T00:55:00Z",
+  "decided_at": "2027-01-02T04:52:00Z",
   "model": "claude-opus-5-5",
-  "equity_usd": 246.09,
-  "equity_pln": 1030.49,
+  "equity_usd": 246.15,
+  "equity_pln": 1030.75,
   "events": [
    {
-    "type": "order_filled",
-    "id": "o164",
+    "type": "position_closed",
+    "id": "t165",
     "symbol": "NEARUSDT",
     "side": "long",
-    "status": "filled",
-    "trigger": 2.64,
-    "time": 1798836840000,
-    "detail": "filled at 2.64079"
+    "qty": 15.089,
+    "entry": 2.6407920000000003,
+    "exit": 2.56762948,
+    "pnl": -1.1472,
+    "time": 1798851172120,
+    "why": "manual close",
+    "opened": 1798836840000,
+    "reason": "NEAR breakout retest: 4h close 2.662 above the 2.65 watchlist level, 7d +20% leader, above h4 ema200 2.56, funding -49% (shorts crowded, longs paid). Limit at the broken level instead of chasing 2.71 (h4 RSI 71). Stop under retest zone, TP below 3.0 round (~2.8R)."
    }
   ],
-  "market_view": "Risk-off flush: US-Israel strikes on Iran resumed; BTC 4h closed 47,321 under the 48.7-48.8k h4 ema50/200 support, now 46,787 with h1 RSI 18. Whole market -3 to -7% 24h, funding negative everywhere (shorts crowded). NEAR long filled at 2.64 and its thesis (BTC not breaking down) is gone.",
-  "watch_next": "BTC: retest of 48.3-48.8k from below with a 4h rejection = d1-trend short setup; or capitulation sweep of 45-46k with a 4h reclaim. No chasing shorts at RSI 18 with negative funding.",
-  "news": "US and Israel launched renewed strikes on Iran (reportedly targeting the new supreme leader); Polymarket Iran leadership change Jan31 jumped to 0.70; crypto sold off on the headlines.",
-  "actions": [
-   {
-    "type": "close",
-    "symbol": "NEARUSDT",
-    "reason": "Plan's pre-set exit rules hit: BTC 4h closed 47,321 under 48,770 and NEAR 1h-closed under 2.60 (breakdown, not retest) on Iran war escalation. Thesis 'BTC not breaking down' is gone; cut before the 2.52 stop (-1.4 vs -1.85).",
-    "result": "done",
-    "detail": "closed 15.089 at ~2.5654"
-   }
-  ]
+  "market_view": "BTC 47,013 basing in a 46.3-47.3k box after breaking the 48.7k h4 ema50/200 support on the Iran strikes; h1 oversold, d1 trend down, funding less negative. No confirmed setup either way.",
+  "watch_next": "BTC bounce to 48,000-48,800 with a 4h rejection candle (short per plan) or sweep of 45-46k with 4h reclaim (small long); NEAR 4h close >2.68; re-price BTC weekly tail markets.",
+  "news": "No fresh Iran/ceasefire headline since the Jan 1 strikes resumed; weekend, thin liquidity.",
+  "actions": []
  },
  "brain_mode": "session",
- "cash_usd": 246.154302,
+ "cash_usd": 246.154398,
  "start_usd": 257.14,
  "start_btc": 84590.1,
  "control_live": {
