@@ -1,35 +1,34 @@
-# Notebook (updated 2027-01-01T23:21:12Z)
+# Notebook (updated 2027-01-02T01:20:58Z)
 
 ## Big picture
-Input 23:12Z Jan 1 (fresh): BREAKDOWN LIVE. BTC 47,369 (low 47,100) after losing the 48.0-48.2k shelf; h1 RSI 22, under h1 EMA20 48.78k and all h4 EMAs (48.77-49.09k); d1 EMA20 48.72k lost, d1 EMA50 54k far above. Back inside the 44-48k bear box; next shelves 46.4k, 45.8k (Dec 25-27), 44k. ETH 1,554 (low 1,550) under h4 EMA20/50, h4 EMA200 1,517 next. Alts -3 to -6% on 4h, DOGE/PEPE worst. Funding negative everywhere (ADA -45, NEAR -45, BONK -38, DOGE -35) = shorts crowded -> squeeze bounces likely, don't chase alt shorts at RSI 20.
-Catalyst: US + Israel renewed airstrikes on Iran Jan 1 (Times of Israel, CNN). Polymarket: Iran leadership change by Jan 31 0.55 (+47 pts/day), Iran full airspace closure 0.95. Fed Jan hike 0.92 = hawkish backdrop.
-Mind-changers: BTC h1 close > 48,300 = breakdown failed (stop), reassess long only on h4 close > 49.2k. De-escalation/ceasefire headlines = squeeze risk.
+Input 01:12Z Jan 2 (fresh): BREAKDOWN FOLLOWING THROUGH. BTC 46,941 (low 46,342), h1 RSI 22, under h1 EMA20 48.43k and all h4 EMAs (48.7-48.9k); d1 EMA20 48.54k lost, d1 EMA50 53.8k. Back in the 44-48k bear box; next shelves 45.8k (Dec 25-27), 44k, then 40.7k (30d low). ETH 1,540 (low 1,523.7), h4 EMA200 1,516 = the next line. Funding negative everywhere (-15 to -20% APR) = shorts crowded -> squeeze bounces likely; trail, don't chase.
+Catalyst: US + Israel strikes on Iran since Jan 1; Polymarket Iran leadership change Jan 31 0.65, Fed Jan hike 0.92 = hawkish risk-off.
+Mind-changers: BTC h1 close > 47,700 = breakdown stalled (stop hits); long only on h4 close > 49.2k. Ceasefire/de-escalation headlines = squeeze risk.
 
 ## Strategy for this experiment
-1,000 PLN -> 3,000 PLN. Equity $129.06 (540 PLN, -46.3%), peak $248. Futures 3W/13L (chop whipsaws; winners came from range breaks beyond wick+round number). Predictions 6/11 -> only genuine 10-pt mispricings.
-Futures: ONLY breaks of a range, triggers beyond the LATEST wick extreme AND the round number, stops ~3 h1 ATR beyond; risk 4-5%, one bet per idea. Bracket both sides with two coins when direction unclear. Pyramid only once the first leg is risk-free. Trail winners hard.
+1,000 PLN -> 3,000 PLN. Equity $130.62 (547 PLN, -45.7%), peak $248. Futures 3W/13L (chop whipsaws; winners came from range breaks beyond wick+round number). Predictions 6/11 -> only genuine 10-pt mispricings.
+Futures: ONLY breaks of a range, triggers beyond the LATEST wick extreme AND the round number, stops ~3 h1 ATR beyond; risk 4-5%, one bet per idea. Pyramid only once the first leg is risk-free (NOW the case). Trail winners hard.
 Polymarket: 10-pt edges only (after fees); touch model with ~3-4%/day vol.
 Carry: only funding >50% APR positive on 3 looks; none now.
 
 ## Active plans
-- BTC SHORT (filled 21:18Z @47,936, qty 0.00353, orig risk 4%): stop now 48,300 (above broken 48.2k shelf), TP 45,800 (Dec 25-27 shelf). Thesis: 48k floor lost on Iran-strike risk-off, rally Dec 30-31 fully reversed. Trail: BTC < 46,800 -> stop 47,700 (risk-free); < 46,000 -> stop 46,900. Once risk-free, PYRAMID: new leg via a different idea only (see watchlist) since one position per symbol. Time limit: if BTC still > 47,000 by Jan 3 12Z, tighten stop to 47,950.
-- ETH long order CANCELLED this session (bracket resolved down).
+- BTC SHORT (filled 21:18Z @47,936, qty 0.00353): stop 47,700 (risk-free since 01:20Z Jan 2), TP 45,800. Thesis: 48k floor lost on Iran-strike risk-off. Trail: BTC < 46,000 -> stop 46,900; < 45,300 -> stop 46,200 and consider moving TP to 44,100. Time limit: if BTC still > 46,500 by Jan 3 12Z, tighten stop to 47,300.
+- ETH SHORT entry order (placed 01:20Z Jan 2, expires Jan 4 01Z): trigger 1,498 (below h4 EMA200 1,516 + 1,500 round + 1,523.7 wick), stop 1,545, TP 1,420, risk 4%. Pyramid leg of the SAME risk-off idea, allowed only because BTC is risk-free. Cancel if BTC short is stopped before fill. After fill: ETH < 1,460 -> stop 1,505.
 
 ## Watchlist
-- Second leg once BTC is risk-free: ETH short breakout below 1,500 (under h4 EMA200 1,517 + round number) - counts as SAME idea, only if BTC stop is at/below entry.
-- Squeeze long: if BTC reclaims 48.3k on an h1 close with funding still negative -> shorts trapped, long toward 49.2k only after the short is stopped.
-- WIF/DOGE meme fade already happened (RSI ~20) - no chase.
-- Polymarket 23:12Z: BTC dip-47k Jan1 ask 0.59 (expires in <1h, same-day touch = coin flip, skipped); BTC >46k Jan2 0.83 ~fair; dip-40k Jan 0.35 ~fair by touch model (~0.4); Iran leadership change 0.55 - unknowable, pass.
-- SOL 58.8 lost h4 EMAs; long only back above 62.99 with BTC > 50k.
+- Squeeze long: if BTC reclaims 47.7k on an h1 close with funding still negative -> shorts trapped; long only after the short is stopped and above 48.3k.
+- WIF/DOGE/alts already RSI ~20, funding deeply negative - no alt short chasing.
+- Polymarket 01:12Z: BTC >46k Jan 2 ask 0.753 (~fair, model 0.75); dip-46k Dec28-Jan3 0.66 (model ~0.70, thin and same bet as the short); dip-40k Jan 0.40 fair; dip-44k by Jan 3 0.20 fair-ish; Iran leadership 0.65 unknowable, pass.
+- SOL 57.8 under h4 EMAs; long only back above 62.99 with BTC > 50k.
 
 ## Lessons
 - ONE resting order per coin; bracket with two coins. Thin holiday books: breakout orders can fill AND stop in one candle (Dec 25, -$11).
-- Breakout orders beyond wick+round number work once the range resolves (NEAR 2.43 +$4.25, BTC 47,950 short now green); but retraces can eat a whole breakout in hours -> trail fast.
-- NEAR RS-breakout long died (-$5.38) when BTC broke 48k: alt longs don't survive a BTC breakdown; the "close NEAR if BTC short fills" rule was right, the stop just beat me to it.
+- Breakout orders beyond wick+round number work once the range resolves (NEAR 2.43 +$4.25, BTC 47,950 short now green); retraces can eat a breakout in hours -> trail fast (done at 46.3k).
+- Alt longs don't survive a BTC breakdown (NEAR -$5.38).
 - 6 BTC trades died in 44-51k chop; stops under obvious shelves/round numbers get hunted.
 - Breakouts into the h4 EMA200 get rejected -> targets at/just above EMA200.
-- One bet per idea: BTC and ETH same-direction trades are the same trade (also Polymarket touch bets).
-- Exit touch bets by plan. Same-day touch NOs within ~2 sigma are coin flips with bad payoff. Far-OTM touch YES bleed.
+- One bet per idea: BTC and ETH same-direction = same trade; add the second only when the first is risk-free.
+- Exit touch bets by plan. Same-day touch NOs within ~2 sigma are coin flips. Far-OTM touch YES bleed.
 - Engine stalls: decisions older than 45 min are dropped -> during a stall, change nothing. Detached HEAD: `git fetch && git checkout -B main origin/main`.
 
 ## Predictions
@@ -37,6 +36,7 @@ Carry: only funding >50% APR positive on 3 looks; none now.
 - Closed: dip-44k YES -$7.88; dip-49k NO -$15.03; dip-48k YES -$9.4; 50k Yes +$20.0; BTC>46k Dec 23 NO -$12.7; Russia NO +$3.34; BTC-48k NO +$3.47/-$7.43; Anthropic NO +$1.2; Avengers opening +$2.8; Avengers 2nd wknd ~-$12.
 
 ## Session log
+- 2027-01-02T01:20:58Z | equity $130.62 (547 PLN) | BTC short +$3.55 (46,941, low 46,342): trail rule hit -> stop 48,300 -> 47,700 (risk-free). Pyramid: ETH short order <1,498 (stop 1,545, TP 1,420, risk 4%, 48h). No Polymarket edge.
 - 2027-01-01T23:21:12Z | equity $129.06 (540 PLN) | BTC short FILLED 21:18Z @47,936 (now 47,369, +$2); NEAR long stopped -$5.38. Cancelled ETH long order (bracket resolved), tightened BTC stop 49,400 -> 48,300. US/Israel struck Iran again. No Polymarket edge.
 - 2027-01-01T21:21:00Z | equity $128.64 (539 PLN) | No change: BTC 48.39k printing new low 48,206, pressing the 47,950 short trigger. NEAR long 2.624 above stop. No 10-pt Polymarket edge.
 - 2027-01-01T19:22:00Z | equity $130.37 (546 PLN) | No change: NEAR long + BTC/ETH bracket (47,950 / 1,668). Ceasefire odds sliding, no bet.
