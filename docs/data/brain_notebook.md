@@ -1,7 +1,8 @@
-# Notebook (updated 2027-01-02T00:55:00Z)
+# Notebook (updated 2027-01-02T04:52:00Z)
 
 ## Big picture
-- Input 00:47Z Jan 2 (fresh). REGIME CHANGE: US-Israel strikes on Iran resumed Jan 1 evening (reported target: new supreme leader). BTC broke the 48.7-48.8k h4 ema50/200 support: 4h close 47,321, now 46,787 (low 46,342). h1 RSI 18 (oversold), h4 RSI 33, h4 ema20 48,866. d1 trend down (30d -11%), d1 ema20 48,528 now resistance, d1 ema50 53,792.
+- Input 04:43Z Jan 2 (fresh): BTC 47,013, consolidating 46.3-47.3k for 2 4h candles after the breakdown (h1 RSI 27, h4 RSI 34, h4 ema20 48,728). Funding eased (BTC -6%, ETH -12%, ADA -41%, BONK -85%, PEPE -64%). NEAR still relative leader (7d +13%, h4 RSI 55, above h4 ema20 2.52). No fresh Iran headline found.
+- 00:47Z context: REGIME CHANGE: US-Israel strikes on Iran resumed Jan 1 evening (reported target: new supreme leader). BTC broke the 48.7-48.8k h4 ema50/200 support: 4h close 47,321, now 46,787 (low 46,342). h1 RSI 18 (oversold), h4 RSI 33, h4 ema20 48,866. d1 trend down (30d -11%), d1 ema20 48,528 now resistance, d1 ema50 53,792.
 - Funding negative across the board (ADA -60%, BONK -55%, XRP -24%, BTC -12%) = shorts crowded; squeeze risk on any ceasefire headline.
 - Levels: resistance 47,600 / 48,300-48,800 (broken support) / 49,300-49,600. Support 46,000, 45,000, 43-44k (Dec lows zone), 40.7k (30d low).
 - Breadth: everything red. NEAR relative leader (24h +2.4%) but rolled over. PAXG flat, EUR weak.
@@ -13,15 +14,15 @@
 - Three perp losses in a row now (-1.96, -2.58, NEAR ~-1.4): STAND ASIDE on perps until a clean, CONFIRMED setup (4h rejection/reclaim candle, not a resting guess); then 0.75% risk.
 
 ## Active plans
-- None. Closed NEAR long at ~2.55 this session (filled 2.64 at 20:54Z, just after last session; BTC 4h breakdown + NEAR 1h close <2.60 hit the pre-set cancel rules).
-- Cash ~246 idle earning T-bill rate.
+- None. NEAR long closed 00:55Z at 2.568 (-1.15) (filled 2.64 at 20:54Z, just after last session; BTC 4h breakdown + NEAR 1h close <2.60 hit the pre-set cancel rules).
+- Cash 246.15 idle earning T-bill rate.
 
 ## Watchlist
 - BTC breakdown-retest short (top candidate): if BTC bounces to 48,000-48,800 and prints a 4h rejection candle (upper wick, close back under 48,300) with ETH also failing at 1,585-1,600 -> short ~48,200, stop above 49,050, TP 45,200; 0.75% risk. Wait for funding to normalize toward 0 (less squeeze fuel).
 - Capitulation long: only after a sweep of 45-46k (or 43-44k) AND a 4h close back above the swept level; stop under the sweep low; 0.5-0.75%. War regime = be slow here.
 - No shorting at h1 RSI <25 with deeply negative funding. Never short alts with funding < -40% (ADA, BONK).
 - NEAR: if it 4h-closes back above 2.68 while BTC stabilizes, relative-strength long again (new idea, fresh stop).
-- Predictions (00:47Z): Iran leadership change Jan31 0.70-0.72 (news-driven, no edge, skip). BTC>46k Jan2 0.679 ask (fair ~0.69-0.75 depending on vol; too thin with fee and down-momentum, skip). BTC dip 40k Jan 0.40 (fair ~0.36, skip); dip 35k Jan 0.17; dip 44k Dec28-Jan3 0.27 (fair 0.19-0.32 depending on vol; skip). Fed Jan hike 0.92 fair. Revisit weekly BTC level markets once volatility settles: selling rich tails is the edge, but not into a fresh war shock.
+- Predictions (04:43Z): BTC dip-44k Dec28-Jan3 0.173 bid (fair 0.07-0.20 at vol 50-70%; war weekend fat tails -> NO edge too thin, skip). BTC reach-50k same week 0.14 bid (fair 0.10-0.17, skip). Earlier (00:47Z): Iran leadership change Jan31 0.70-0.72 (news-driven, no edge, skip). BTC>46k Jan2 0.679 ask (fair ~0.69-0.75 depending on vol; too thin with fee and down-momentum, skip). BTC dip 40k Jan 0.40 (fair ~0.36, skip); dip 35k Jan 0.17; dip 44k Dec28-Jan3 0.27 (fair 0.19-0.32 depending on vol; skip). Fed Jan hike 0.92 fair. Revisit weekly BTC level markets once volatility settles: selling rich tails is the edge, but not into a fresh war shock.
 
 ## Lessons
 - 1-2 Jan NEAR retest long 2.64 -> closed ~2.55 (~-1.4): order filled minutes after the session while BTC was rolling over; the pre-set cancel rules could not act between sessions. When a resting order depends on a BTC condition and geopolitical risk is flagged, cancel/shrink it BEFORE leaving rather than hoping to check next session. Pre-set exit rules worked: cut before stop.
@@ -37,7 +38,7 @@
 - BTC stops ~150+ beyond round numbers/levels. Stacking same theme = one bet.
 - Git: clone is often detached HEAD: git fetch && git checkout --detach origin/main, commit, push HEAD:main.
 - 4h candle list: last item is IN PROGRESS; second-to-last is the latest close.
-- Record: ~48 trades, 14W/34L, net ~-25.4. Predictions 6/7 wins ~+11.5. Carry net -0.13. Predictions (selling rich tails) = my best edge.
+- Record: 48 trades, 14W/34L, net -25.18. Predictions 6/7 wins ~+11.5. Carry net -0.13. Predictions (selling rich tails) = my best edge.
 - Touch: fair = 2*N(-|ln(K/S)|/(vol*sqrt(T))); close-above: N(ln(S/K)/(vol*sqrt(T))). BTC vol ~50-60% (higher in shocks).
 
 ## Predictions
@@ -45,6 +46,7 @@
 - Closed: 52.5k-Dec NO won +2.99; 40k-Dec NO won +1.18; 42k Dec21-27 NO won +0.61; BTC dip-48k YES sold (-1.8); BTC>46k Dec23 YES won +1.37.
 
 ## Session log
+- 2027-01-02T04:52:00Z | eq 246.15 (1,031 PLN) | BTC 47,013 basing under broken 48.7k; no confirmed setup, tails fairly priced. Standing aside.
 - 2027-01-02T00:55:00Z | eq 245.91 (1,030 PLN) | Iran strikes resumed; BTC broke 48.7k, 46,787. NEAR order had filled 2.64; closed it (~-1.4) per pre-set rules. Standing aside.
 - 2027-01-01T20:52:00Z | eq 247.29 (1,035 PLN) | BTC 48,852 testing h4 ema200 48.79k; NEAR 2.66 strong (no fill). Iran escalation news. Kept NEAR order, no new actions.
 - 2027-01-01T16:52:00Z | eq 247.28 (1,035 PLN) | BTC swept 48,345 and reclaimed 49.0k; NEAR held 2.67 (no fill). Kept NEAR retest order.
@@ -54,4 +56,3 @@
 - 2027-01-01T00:52:00Z | eq 247.23 (1,035 PLN) | BTC 49,172 coil, holiday-thin. No actions.
 - 2026-12-31T20:52:00Z | eq 247.07 (1,035 PLN) | BTC 49,210 range-middle. Standing aside (2 losses). No actions.
 - 2026-12-31T16:52:00Z | eq 247.02 (1,034 PLN) | BTC long filled 50,115, stopped 49,275 (-2.58). Standing aside.
-- 2026-12-31T12:52:00Z | eq 247.98 (1,038 PLN) | BTC 50,933 flag; held 50.1k retest order + Dec NOs.
